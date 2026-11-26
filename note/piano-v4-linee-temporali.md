@@ -102,7 +102,36 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 
 - **T0** non ha intestazioni: è narrato da un narratore onnisciente, non è un reperto.
 - **T3** non ha intestazioni, tranne il cap. 20, dove quella di Ka-Vin è la prima crepa visibile.
-- Da progettare: il formato della segnatura (prefisso per fonte, numerazione progressiva) in modo che la serie di Vince termini con `HON-Σ12-017` al cap. 19.
+### Formato delle segnature (proposta)
+
+**Vincolo dal canone.** In Abbaglio la segnatura è `HON-Σ12-017`: HON = olonastro, Σ12 = il Fondo Memoria Primaria che lo cataloga (non il luogo di registrazione), 017 = numero d'ordine; repertorio «Memoria Operativa/Registro», che comprende sorveglianza, log e diario dell'L-022. Il lettore di Abbaglio conosce `HON-Σ12-017` come il nastro copiato da Ka-Vin: se lo vede per intero già nel cap. 8, capisce subito che il narratore sta nell'epoca della Luce e l'inganno salta.
+
+**Soluzione: la segnatura si rivela per gradi.**
+
+1. **Capp. 4–15: solo il numero breve.** L'intestazione apre con `nastro·segmento`, poi fonte, utente e tempo, per esempio:
+   `[017·02 — OCCHIALI RA — VINCE_MARLOW_099 — 06:55–08:12]`
+   In prima lettura sembra il contatore di file degli occhiali. Nessun HON, nessun Σ12.
+2. **Cap. 16: il primo aggancio.** Ka-Vin, al presente del verbale, scrive di classificare il «frammento 017·06». In prima lettura è il tecnico che filtra un video per Mira; in seconda è l'archivista che cataloga.
+3. **Cap. 19, ultima riga: la segnatura intera.** Dopo `[ERRORE OTTICO. CHIUSURA LOG] [CLOUD SYNC]` compare il timbro d'archivio: `[VERSATO AL FONDO: HON-Σ12-017]`. Il lettore di Abbaglio ha lo schiaffo qui, un capitolo prima degli altri: è il suo premio.
+4. **Cap. 21: la chiusura del cerchio.** Ka-Vin copia `HON-Σ12-017`. Tutti i lettori capiscono che ogni intestazione `017·xx` era la sua catalogazione.
+
+**I nastri.** Quattro numeri, nell'ordine di presa in carico di Ka-Vin:
+
+| Nastro | Fonte | Capitoli e segmenti |
+| --- | --- | --- |
+| 014 | occhiali RA di Mira | cap. 4 = 014·01; cap. 5 fino alla consegna della sacca = 014·02 |
+| 015 | sorveglianza dell'alloggio, L-022 | cap. 5 dopo la consegna = 015·01; cap. 6 = 015·02; cap. 17 = 015·03; cap. 18 = 015·04 |
+| 016 | diario elettronico di Mira | citato dentro i capp. 6 e 18, senza intestazione propria |
+| 017 | occhiali RA di Vince | cap. 8 = 017·01; 9 = ·02; 10 = ·03; 12 = ·04; 14 = ·05; 15 = ·06; 19 = ·07 |
+
+**Il tempo nelle intestazioni.**
+- **T1:** ora del giorno, `06:55–08:12`. Vince non esce mai dal giovedì.
+- **T2:** giorno e ora dal sigillo dell'Arca, `G+00 07:02`, `G+04 …`, `G+3x …`. È la data leggibile a posteriori che l'inganno secondario richiede: il cap. 6 porta `G+0N` e arriva prima del cap. 8, che porta `06:13`.
+- Il cap. 5 cambia fonte a metà: la seconda intestazione, al momento della consegna della sacca, è essa stessa un indizio.
+
+**Cosa resta senza intestazione.** T0 (capp. 2, 3, 13), perché è onnisciente. T3, tranne il cap. 20, che apre con l'intestazione di Ka-Vin (`Custode Novizio – Laboratorio di Analisi Primaria – Ciclo 1.44.20`).
+
+**Cosa sparisce.** «LOG: T1» nel cap. 9; «File\_AML\_X-022» nel cap. 21 va allineato al formato canonico (AMLX-Σ12 è un'altra cosa: il log automatico di Abbaglio) oppure sostituito con `015·04`.
 
 ## Fase 3 — L'effetto Westworld
 
@@ -174,7 +203,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Regola dei sensi: T0 onnisciente e libero; in T1, T2 e T3 la regola vale.
 - [x] Data del cap. 20: Ciclo 1.44.20.
 - [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
-- [ ] Formato delle segnature d'archivio.
+- [ ] Formato delle segnature d'archivio: proposta in Fase 2 (numero breve `017·02`, aggancio nel cap. 16, segnatura intera `HON-Σ12-017` in fondo al cap. 19, giorni `G+0N` in T2).
 - [x] Geografia di Bedford, X-000 e L-022: verificata in `note/cronologia-v4.md`. Bedford, PA sta fra le due Arche (Washington a est, Pittsburgh a ovest): la partenza separata regge.
 - [x] Ora di chiusura dell'X-000: 18:00, come l'L-022. Contatore del cap. 12: `06:28:14` (ore 11:31:46).
 - [x] Orari delle sveglie: Mira 4:45, sveglia di Vince 5:45; lui si sveglia alle 6:13.
