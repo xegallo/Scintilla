@@ -11,6 +11,28 @@ La versione 4 fa due cose, in quest'ordine:
 
 Le due cose sono legate: l'inganno funziona solo se gli orologi sono rigorosi. Un errore di cronologia il lettore attento lo prende per un indizio, e smette di fidarsi.
 
+## Controllo permanente (regola dell'autore, 26 novembre 2026)
+
+Vale per ogni capitolo e ogni proposta, in qualunque passaggio, senza bisogno di richiamarla. Ogni proposta di revisione riporta l'esito dei tre test; se un passo del capitolo ne fallisce uno, va segnalato anche quando non riguarda il passaggio in corso.
+
+1. **Coerenza.** La frase non contraddice la cronologia maestra (`note/cronologia-v4.md`), le decisioni di questo piano, la regola dei sensi, la regola della prima persona e il canone di Abbaglio.
+2. **Occhio esterno (prima lettura).** Un lettore che non sa nulla non capisce né che l'«io» è Ka-Vin, né che Mira corre avanti a Vince, prima del capitolo della rivelazione (cap. 20; la chiave si chiude nel 21). Nessuna frase deve rendere la verità *l'unica* lettura possibile.
+3. **La cartolina di Westworld (seconda lettura).** Dopo la rivelazione, il lettore che torna indietro trova indizi in piena vista che *avrebbero potuto* farglielo capire. Ogni capitolo T3 e ogni capitolo T2 deve lasciarne almeno uno. Un indizio senza spiegazione di superficie è troppo forte; un capitolo senza indizi è un trucco disonesto.
+
+### Registro delle cartoline
+
+Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo rivisto.
+
+| Cap. | Indizio | Prima lettura | Seconda lettura | Stato |
+| --- | --- | --- | --- | --- |
+| 1 | «Registrai un picco anomalo di battiti», «recettori della mia pelle» | tecnico freddo e disciplinato | lessico clinico di Ka-Vin, l'unico che ha un corpo che sente | nel testo |
+| 1 | la busta «quasi anacronistica», contro «le nostre abituali comunicazioni digitali» | la carta è rara in un mondo digitale | la carta è un reperto dell'Era Antica per un uomo della Luce | nel testo |
+| 1 | «prendere in carico i registri di sorveglianza, e poi azzerarli» | il tecnico salva i dati prima della bonifica | l'archivista cataloga i reperti: origine delle segnature `017·xx` | nel testo (v4) |
+| 1 | «La Signora arriverà a breve» | Mira sta per entrare nell'Arca | arriva la supervisore di Ka-Vin | nel testo |
+| 1 | la spilla a L sul bavero di un uomo del vertice | il Collegio del cap. 3, lo stesso di Sterling | il simbolo è sopravvissuto alla catastrofe: secoli dopo, lo stesso potere | nel testo |
+
+**Cap. 1, esito dei test:** coerenza sì; occhio esterno sì (tolto «primo ciclo effettivo», l'unico passo che rivelava l'epoca); cartoline: cinque.
+
 ## Le quattro linee (nuova definizione)
 
 Rispetto alla v2 cambia il criterio: le linee si dividono per **personaggio**, non più per luogo.
