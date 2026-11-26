@@ -74,7 +74,7 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 
 **Vincolo.** Mira deve poter sembrare fredda in prima lettura (arco della scheda v2: «sembra un'egoista viziata», poi si rivela), ma il lettore non deve mai avere in mano un tradimento. La freddezza è nel modo; la ragione dev'essere nei fatti.
 
-**Proposta: la separazione è il piano, deciso insieme la sera prima.**
+**Deciso (26 novembre 2026): la separazione è il piano, deciso insieme la sera prima.**
 
 1. **Cap. 3, fine (T0).** Dopo «Lord Vader lo tiene d'occhio per me», una breve scena in cui decidono. Le due Arche stanno in direzioni opposte rispetto a Bedford: l'X-000 verso Washington, l'L-022 verso Pittsburgh. Andare insieme a riprendere il bracciale significa portare Mira, incinta, due volte attraverso il caos. Il piano lo detta Vince, l'architetto, con la sua sicurezza abituale: lei parte all'alba per l'L-022 col suo bracciale; lui punta la sveglia un'ora dopo, passa dall'X-000, riprende il bracciale e la raggiunge ben prima delle 18:00. Mira non è d'accordo e cede per il figlio. È Vince a chiederle di non svegliarlo: «Vai e basta. Non voltarti indietro», che raccoglie il «Promettimelo» di lei.
 2. **Cap. 4 (T2).** Resta quasi com'è, compreso il silenzio: Mira esegue il piano. Cambiano tre cose:
@@ -152,7 +152,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 ## Decisioni aperte
 
 - [x] L'inganno secondario (T2 che corre avanti a T1) è voluto: sì, si tiene (26 novembre 2026).
-- [ ] La partenza di Mira: piano concordato la sera prima, con il biglietto sul comodino (proposta)?
+- [x] La partenza di Mira: piano concordato la sera prima, con il biglietto sul comodino. Approvato (26 novembre 2026); resta da verificare la geografia.
 - [ ] Le sigle T0–T3 sono visibili nel testo o diventano segnature d'archivio?
 - [ ] Il viaggio fra i capp. 15 e 19: nuova scena, o il messaggio del cap. 15 parte già vicino a Pittsburgh?
 - [ ] Causa del ritardo del messaggio nel tempo di Mira: il tecnico grigio?
