@@ -58,7 +58,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 
 | # | Tempo interno | Scena | Luogo | Fonte | Cap. |
 | --- | --- | --- | --- | --- | --- |
-| 2.1 | giovedì, *4:45* | si sveglia prima della sveglia, prepara la borsa, lascia il biglietto | casa, Bedford | occhiali RA di Mira (da dichiarare) | 4 |
+| 2.1 | giovedì, **4:45** | si sveglia prima della sveglia, prepara la borsa, lascia il biglietto | casa, Bedford | occhiali RA di Mira (da dichiarare) | 4 |
 | 2.2 | giovedì, *5:00–6:45* | il viaggio verso Pittsburgh, il checkpoint, il bracciale | Turnpike verso ovest | occhiali RA di Mira | 4 |
 | 2.3 | giovedì, *6:45* | la discesa nel pozzo; l'auto grigia di Vance già parcheggiata da ieri | L-022, piazzale | occhiali RA di Mira | 4 |
 | 2.4 | giovedì, *7:00* | l'ingresso, l'uomo grigio, la consegna della sacca (gli occhiali entrano con i vestiti) | L-022 | occhiali, poi sorveglianza dell'Arca | 5 |
@@ -69,7 +69,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 2.9 | settimane dopo | il diario, la profezia | L-022 | diario | 18 |
 | 2.10 | settimane dopo | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
 
-**Ordine delle sveglie (proposta).** Mira si sveglia alle 4:45, prima della sveglia di lui puntata alle 5:45 («un'ora dopo di lei», come dice il cap. 17). Vince, con la febbre, non la sente e si sveglia alle 6:13: 28 minuti di ritardo sul piano. Mira arriva al pozzo verso le 6:45, cioè mentre Vince è ancora in casa a cercare i jeans. Il lettore attento che confronta i capp. 4–5 con il cap. 8 lo può ricostruire.
+**Ordine delle sveglie (deciso).** Mira si sveglia alle 4:45, prima della sveglia di lui puntata alle 5:45 («un'ora dopo di lei», come dice il cap. 17). Vince, con la febbre, non la sente e si sveglia alle 6:13: 28 minuti di ritardo sul piano. Mira arriva al pozzo verso le 6:45, cioè mentre Vince è ancora in casa a cercare i jeans. Il lettore attento che confronta i capp. 4–5 con il cap. 8 lo può ricostruire.
 
 ## T3 — Ka-Vin
 
@@ -134,6 +134,6 @@ Nuove rispetto alla scheda v2 e al piano.
 ## Decisioni aperte emerse
 
 - ~~Ora di chiusura dell'X-000~~: alle 18:00 (deciso).
-- Orari delle sveglie: confermare 4:45 per Mira e 5:45 per Vince.
+- ~~Orari delle sveglie~~: Mira 4:45, sveglia di Vince 5:45 (deciso).
 - Cicli dei capitoli T3 prima dell'1.44.20 (capp. 1, 7, 11, 16, 18).
 - Il passaggio di Vance da Bedford: dirlo o tacerlo.
