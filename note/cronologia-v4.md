@@ -43,14 +43,14 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 1.1 | **6:13–6:52** | si sveglia in ritardo con la febbre; trova il biglietto di Mira; il piano in tre fasi | casa, Bedford | occhiali RA, vlog | 8 |
 | 1.2 | **6:55–8:12** | in auto verso Washington sulla I-70; l'IA di bordo; il checkpoint che chiude chi esce | I-70 verso est | occhiali RA | 9 |
 | 1.3 | *8:30–10:30* | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (cornice da aggiungere) | 10 |
-| 1.4 | *11:30* (oggi **~14:31** dal contatore `LOCKDOWN 03:28:14`) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
+| 1.4 | **11:31:46** (contatore `06:28:14`; oggi `03:28:14`, cioè 14:31) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
 | 1.5 | *12:00–13:00* | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
 | 1.6 | *13:00–17:30* | **fuori scena:** il viaggio di circa 250 miglia verso Pittsburgh | I-70 ovest, Turnpike | — | — |
 | 1.7 | *~17:40* | il messaggio d'addio «fuori Pittsburgh»; la carica verso il checkpoint | strada per l'L-022 | occhiali RA, telecamera d'abitacolo per il volto | 15 |
 | 1.8 | **17:56** | il checkpoint, il finto arretramento, la morte; gli occhiali a terra | 1 km dall'L-022 | occhiali RA, poi inquadratura fissa | 19 |
 
 **Calcoli da fare nel testo.**
-- **Cap. 12.** Il contatore va ricalcolato rispetto all'ora del lockdown dell'X-000. Se l'X-000 chiude anch'esso alle 18:00, alle 11:30 il contatore segna `06:30:00` circa. Se l'X-000 chiude prima (più plausibile: è la sede del governo), il contatore può restare corto e l'ora cambiare. **Da decidere: ora di chiusura dell'X-000.**
+- **Cap. 12.** L'X-000 chiude alle **18:00**, come l'L-022 (deciso). Il contatore `TEMPO AL LOCKDOWN DEFINITIVO: 03:28:14` diventa **`06:28:14`**: la scena cade alle 11:31:46. Cambia solo l'ora, minuti e secondi restano. Le due Arche si sigillano nello stesso istante: alle 17:56 del cap. 19 mancano quattro minuti a entrambe.
 - **Viaggio 1.6.** Quattro ore e mezza per 250 miglia nel caos sono strette ma possibili con le corsie prioritarie del suo badge di Livello 4, o impossibili senza. Va scelto: Vince parte al più tardi alle 13:00.
 - **Cap. 15.** «fuori Washington» → «fuori Pittsburgh»; l'ora del messaggio dev'essere compatibile con «non ce la faccio per le 18:00».
 
@@ -133,7 +133,7 @@ Nuove rispetto alla scheda v2 e al piano.
 
 ## Decisioni aperte emerse
 
-- Ora di chiusura dell'X-000 (serve per il contatore del cap. 12).
+- ~~Ora di chiusura dell'X-000~~: alle 18:00 (deciso).
 - Orari delle sveglie: confermare 4:45 per Mira e 5:45 per Vince.
 - Cicli dei capitoli T3 prima dell'1.44.20 (capp. 1, 7, 11, 16, 18).
 - Il passaggio di Vance da Bedford: dirlo o tacerlo.

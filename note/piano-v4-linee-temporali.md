@@ -176,7 +176,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
 - [ ] Formato delle segnature d'archivio.
 - [x] Geografia di Bedford, X-000 e L-022: verificata in `note/cronologia-v4.md`. Bedford, PA sta fra le due Arche (Washington a est, Pittsburgh a ovest): la partenza separata regge.
-- [ ] Ora di chiusura dell'X-000 (contatore del cap. 12).
+- [x] Ora di chiusura dell'X-000: 18:00, come l'L-022. Contatore del cap. 12: `06:28:14` (ore 11:31:46).
 - [ ] Orari delle sveglie: Mira 4:45, Vince 5:45 (proposta).
 - [ ] Cicli dei capitoli T3 prima dell'1.44.20.
 - [ ] Il passaggio di Vance da Bedford nel cap. 13: dirlo o tacerlo.
