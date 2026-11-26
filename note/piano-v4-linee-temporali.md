@@ -17,7 +17,7 @@ Rispetto alla v2 cambia il criterio: le linee si dividono per **personaggio**, n
 
 | Linea | Cosa copre | Orologio | Fonte per Ka-Vin | Capitoli |
 | --- | --- | --- | --- | --- |
-| **T0** | prima della mattina del risveglio: Bedford, il premio, lo scarto di Vance | giorni prima → sera prima del Sigillo | nessuna: narratore onnisciente (deciso); eccezione da risolvere per il 13 | 2, 3, 13 |
+| **T0** | prima della mattina del risveglio: Bedford, il premio, lo scarto di Vance | giorni prima → sera prima del Sigillo | nessuna: narratore onnisciente (deciso), anche per il 13 | 2, 3, 13 |
 | **T1** | Vince, dal risveglio alla morte | giorno del Sigillo, 6:13 → 17:56 | occhiali RA di Vince | 8, 9, 10, 12, 14, 15, 19 |
 | **T2** | Mira, dal risveglio alla criogenia | alba del Sigillo → settimane dopo | occhiali RA di Mira, poi sorveglianza e diario dell'L-022 | 4, 5, 6, 17, 18 (prima parte) |
 | **T3** | Ka-Vin | Ciclo 1.44.x, prima dell'1.44.21 | narrazione diretta | 1, 7, 11, 16, 18 (finale), 20, 21 |
@@ -141,7 +141,8 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - **T1, T2, T3: la regola vale.** In T1 e T2 esiste solo ciò che un monitor restituisce (immagine, audio, dati); un odore esiste solo se un personaggio lo dice. In T3 Ka-Vin sente con il corpo.
 - **Effetto in più.** Il lettore ha tre registri: T0 caldo e pieno, T1 e T2 filtrati da uno schermo, T3 sensoriale ma freddo. Il passaggio da T0 a T2 nel cap. 4 diventa percepibile: Mira perde odori e sapori appena entra nella sua linea.
 - **Conseguenze da verificare.**
-  - **Cap. 13 (T0) è anche un reperto:** è il log di Vance, e nel cap. 20 Ka-Vin ne cita la battuta «Mi chiami Kevin». Va deciso se resta un reperto (allora segue la regola, e il problema dei «gesti non registrabili» resta) o se diventa onnisciente con una sola frase registrata che Ka-Vin ritrova.
+  - **Cap. 13 (T0): onnisciente (deciso).** Cadono le intestazioni `[FONTE A: LOG OCCHIALI RA…]` e il presente dei log; il capitolo passa al passato remoto del narratore onnisciente, come i capp. 2 e 3. Il problema dei «gesti non registrabili» sparisce. Ka-Vin ha in mano una sola traccia audio con la battuta «Mi chiami Kevin» (cap. 20): lo scarto, la moglie, il bracciale buttato restano fatti che nessuno ha registrato interi. Da verificare nel cap. 20 che Ka-Vin citi solo quella frase e nient'altro del cap. 13.
+  - **Il narratore di T0 non usa mai il lessico di Ka-Vin** (cicli, tono clinico, Custodi visti dall'interno): altrimenti il lettore attento attribuisce anche T0 a Ka-Vin e la distinzione fra fatto, registrazione e interpretazione crolla.
   - **Cap. 4 (T2):** la lavanda, il tatto della borsa e la polvere sul cofano vanno ridotti a ciò che gli occhiali di Mira vedono o sentono.
   - **Cap. 3:** la scena nuova della sera (il piano della partenza) è T0, quindi onnisciente: può entrare nei pensieri di Mira.
 
@@ -170,6 +171,6 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Chiave: contatore `[T:]` nel cap. 20, lavanda nel cap. 21.
 - [x] Regola dei sensi: T0 onnisciente e libero; in T1, T2 e T3 la regola vale.
 - [x] Data del cap. 20: Ciclo 1.44.20.
-- [ ] Cap. 13: reperto (log di Vance) o onnisciente come il resto di T0?
+- [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
 - [ ] Formato delle segnature d'archivio.
 - [ ] Geografia di Bedford, X-000 e L-022 (verifica, Fase 1).
