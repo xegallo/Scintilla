@@ -28,6 +28,8 @@ Rispetto alla v2 cambia il criterio: le linee si dividono per **personaggio**, n
 
 ## Fase 1 — Cronologia maestra
 
+**Stato: prima stesura fatta** in `note/cronologia-v4.md` (geografia, tabelle per linea, ordine di lettura, nuove incoerenze). Le tabelle qui sotto restano come sintesi; la fonte di verità per gli orari è quel file.
+
 Prima di toccare il testo, un file `note/cronologia-v4.md` con una riga per ogni scena: linea, ora o data interna, luogo, fonte, capitolo. È lo strumento di controllo per tutto il resto.
 
 **Orologio di T1 (Vince), da fissare.**
@@ -173,4 +175,8 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Data del cap. 20: Ciclo 1.44.20.
 - [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
 - [ ] Formato delle segnature d'archivio.
-- [ ] Geografia di Bedford, X-000 e L-022 (verifica, Fase 1).
+- [x] Geografia di Bedford, X-000 e L-022: verificata in `note/cronologia-v4.md`. Bedford, PA sta fra le due Arche (Washington a est, Pittsburgh a ovest): la partenza separata regge.
+- [ ] Ora di chiusura dell'X-000 (contatore del cap. 12).
+- [ ] Orari delle sveglie: Mira 4:45, Vince 5:45 (proposta).
+- [ ] Cicli dei capitoli T3 prima dell'1.44.20.
+- [ ] Il passaggio di Vance da Bedford nel cap. 13: dirlo o tacerlo.
