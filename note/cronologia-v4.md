@@ -16,7 +16,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 **Esito: la geografia regge la partenza di Mira.** Da Bedford le due Arche stanno in direzioni opposte. Andare insieme all'X-000 a riprendere il bracciale vorrebbe dire per Mira quasi 400 miglia nel caos invece di 100. Il piano concordato è la scelta razionale.
 
 **Effetti collaterali utili.**
-- Il viaggio di Vance verso Pittsburgh sulla I-70 ovest (cap. 13) passa da Bedford, il giorno prima: lo scarto passa sotto casa di Vince senza che nessuno lo sappia. Il narratore onnisciente può dirlo con mezza riga, o tacerlo.
+- Il viaggio di Vance verso Pittsburgh sulla I-70 ovest (cap. 13) passa da Bedford, il giorno prima: lo scarto passa sotto casa di Vince senza che nessuno lo sappia. Il narratore onnisciente lo tace (deciso): resta un fatto che nessuno sa.
 - Il titolo del cap. 9, «Centoventi miglia», è compatibile con il tratto Bedford–Washington percorso fino al blocco.
 - Minneapolis (cap. 2) è lontana da Bedford circa 900 miglia: «non era poi così distante» va letto come distanza percepita della rivolta, oppure va sostituita con una città più vicina. Problema censito nella scheda v2.
 
@@ -75,11 +75,11 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 
 | # | Ciclo | Scena | Luogo | Cap. |
 | --- | --- | --- | --- | --- |
-| 3.1 | *da fissare, ≤ 1.44.19* | la busta, la riassegnazione all'L-022, «la Signora arriverà a breve» | sala di smistamento | 1 |
-| 3.2 | *primo giorno d'incarico* | dietro la Signora; la traccia classificata VIVO; contatore **`[T: 12:47:03]`** | Laboratorio di Analisi Primaria, L-022 | 7 |
-| 3.3 | *da fissare* | Mira in crisi sul monitor; la lavanda; contatore **`[T: 14:08:22]`** | Laboratorio | 11 |
-| 3.4 | *da fissare* | il verbale sul messaggio di Vince | Laboratorio | 16 |
-| 3.5 | *da fissare* | la prima lacrima | Laboratorio | 18 (finale) |
+| 3.1 | **1.44.14** | la busta, la riassegnazione all'L-022, «la Signora arriverà a breve» | sala di smistamento | 1 |
+| 3.2 | **1.44.15** (primo giorno d'incarico) | dietro la Signora; la traccia classificata VIVO; contatore **`[T: 12:47:03]`** | Laboratorio di Analisi Primaria, L-022 | 7 |
+| 3.3 | **1.44.16** | Mira in crisi sul monitor; la lavanda; contatore **`[T: 14:08:22]`** | Laboratorio | 11 |
+| 3.4 | **1.44.17** | il verbale sul messaggio di Vince | Laboratorio | 16 |
+| 3.5 | **1.44.19** | la prima lacrima | Laboratorio | 18 (finale) |
 | 3.6 | **1.44.20** (deciso; oggi **1.45.07**) | il volto familiare, «Mi chiami Kevin», il verbale ortodosso | Cella di Decrittazione | 20 |
 | 3.7 | **1.44.21** (canone: giorno dei fatti) | la copia, Mi-Ran alla mensa, la partizione fantasma; il turno scaduto da oltre venti minuti | Laboratorio, Nodo Sigma | 21 |
 
@@ -91,24 +91,24 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 
 | Cap. | Linea | Tempo interno | Salto rispetto al capitolo precedente |
 | --- | --- | --- | --- |
-| 1 | T3 | ciclo 1.44.x | — |
+| 1 | T3 | 1.44.14 | — |
 | 2 | T0 | martedì sera | all'indietro di secoli (creduto: nessun salto) |
 | 3 | T0 | mercoledì | avanti di un giorno |
 | 4 | T2 | giovedì 4:45–6:45 | avanti di una notte |
 | 5 | T2 | giovedì mattina | avanti |
 | 6 | T2 | giorno N | **avanti di giorni** |
-| 7 | T3 | ciclo 1.44.x | avanti di secoli (creduto: stesso giorno di Mira) |
+| 7 | T3 | 1.44.15 | avanti di secoli (creduto: stesso giorno di Mira) |
 | 8 | T1 | giovedì 6:13 | **all'indietro**: inganno secondario |
 | 9 | T1 | 6:55–8:12 | avanti |
 | 10 | T1 | tarda mattina | avanti |
-| 11 | T3 | ciclo | avanti di secoli |
+| 11 | T3 | 1.44.16 | avanti di secoli |
 | 12 | T1 | *11:30* | all'indietro |
 | 13 | T0 | mercoledì | **all'indietro di un giorno** (flashback) |
 | 14 | T1 | *12:00–13:00* | avanti |
 | 15 | T1 | *~17:40* | avanti di ore (viaggio fuori scena) |
-| 16 | T3 | ciclo | avanti di secoli |
+| 16 | T3 | 1.44.17 | avanti di secoli |
 | 17 | T2 | settimane dopo | all'indietro rispetto a T3, avanti di settimane rispetto a T1 |
-| 18 | T2 → T3 | settimane dopo → ciclo | avanti |
+| 18 | T2 → T3 | settimane dopo → 1.44.19 | avanti |
 | 19 | T1 | **17:56** | **all'indietro di settimane**: la morte arriva dopo la criogenia |
 | 20 | T3 | 1.44.20 | avanti |
 | 21 | T3 | 1.44.21 | avanti di un giorno |
@@ -135,5 +135,5 @@ Nuove rispetto alla scheda v2 e al piano.
 
 - ~~Ora di chiusura dell'X-000~~: alle 18:00 (deciso).
 - ~~Orari delle sveglie~~: Mira 4:45, sveglia di Vince 5:45 (deciso).
-- Cicli dei capitoli T3 prima dell'1.44.20 (capp. 1, 7, 11, 16, 18).
-- Il passaggio di Vance da Bedford: dirlo o tacerlo.
+- ~~Cicli dei capitoli T3~~: 1.44.14 (cap. 1), .15 (7), .16 (11), .17 (16), .19 (18). Tutta la vicenda di Ka-Vin in otto giorni. Nel testo compare solo la data del cap. 20 (deciso).
+- ~~Il passaggio di Vance da Bedford~~: si tace (deciso).
