@@ -59,7 +59,7 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 | Cerniera | Linee | Capitoli | Da sistemare |
 | --- | --- | --- | --- |
 | La sveglia di Bedford | T1 ↔ T2 | 4 ↔ 8 | Mira esce prima delle 6:13; nel cap. 8 Vince trova i segni della sua partenza |
-| Le 18:00 del Sigillo | T1 ↔ T2 | 15, 19 ↔ 5–6 | cosa fa Mira alle 18:00? Oggi T2 salta l'ora. Basta un dato (log di chiusura stagna) in 5 o 6 |
+| Le 18:00 del Sigillo | T1 ↔ T2 | 15, 19 ↔ 5–6 | resta fuori scena in T2, di proposito (vedi inganno secondario): nessun ancoraggio comune prima del cap. 19 |
 | Il messaggio di Vince | T1 → T2 | 15 → 17 | il ritardo di settimane ha bisogno di una causa nel tempo di Mira (proposta: il tecnico grigio lo trattiene per «purezza», da seminare nel cap. 6) |
 | Il bracciale su Vader | T0 → T1, T2 | 3 → 8, 17, 20 | chi sa del bracciale e quando (errore censito in v2) |
 | «Mi chiami Kevin» | T0 → T3 | 13 → 20 | — |
@@ -80,7 +80,15 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 **I due inganni.**
 
 1. **T3 travestito da T2 (l'inganno principale).** Il lettore crede che l'«io» sia il tecnico grigio dell'L-022 al tempo di Mira. È lo specchio Ka-Vin ↔ tecnico e Signora ↔ Mira.
-2. **T1 e T2 non sono paralleli (l'inganno secondario).** Il lettore crede che Vince e Mira vivano lo stesso giorno, ma T2 corre avanti: il cap. 6 (giorni dopo) arriva prima del cap. 8 (6:13 del Sigillo). Nella v2 era un'osservazione; nella v4 si decide se usarlo come inganno voluto. È l'equivalente delle due linee di William, che lo spettatore crede contemporanee.
+2. **T1 e T2 non sono paralleli (l'inganno secondario, voluto: deciso il 26 novembre 2026).** Il lettore crede che Vince e Mira vivano lo stesso giorno, ma T2 corre avanti: il cap. 6 (giorni dopo) arriva prima del cap. 8 (6:13 del Sigillo). È l'equivalente delle due linee di William, che lo spettatore crede contemporanee. Funziona da allenamento: chi se ne accorge impara che le linee del libro non sono parallele ed è pronto a sospettare di Ka-Vin; chi non se ne accorge viene ingannato due volte.
+
+   **Cosa serve perché si legga come voluto e non come errore:**
+   - **Nessuna menzogna.** Nessuna frase dei capp. 4–6 deve dire o suggerire che si tratti dello stesso giorno di Vince: niente «intanto», «nello stesso momento», «a Bedford Vince dormiva ancora» dopo il cap. 4.
+   - **Una data leggibile a posteriori in ogni capitolo di T2.** Il cap. 6 deve contenere un dato che misura i giorni passati (log di sorveglianza, contatore del diario, «giorno 4 di permanenza»), discreto in prima lettura e inequivocabile in seconda. Lo stesso per i capp. 17 e 18 (settimane).
+   - **L'orologio di T1 resta in ore.** Vince non esce mai dal giorno del Sigillo: le ore precise (6:13, 8:12, 17:56) fanno da contrasto con i giorni di Mira.
+   - **Il salto all'indietro è dichiarato dal cap. 8.** L'apertura del cap. 8 (Vince che si sveglia e trova il letto vuoto) è il punto in cui il lettore attento può accorgersi di essere tornato indietro. Va controllato che l'intestazione e il primo paragrafo lo rendano possibile senza segnalarlo.
+   - **Le 18:00 del Sigillo non compaiono in T2.** Mira vive la chiusura stagna fuori scena (fra i capp. 5 e 6): così il lettore non ha un momento comune a cui ancorare le due linee prima del cap. 19.
+   - **I due inganni si sostengono.** L'inganno secondario va reso percepibile *prima* del cap. 20, perché prepara il lettore al ribaltamento principale; non va spiegato da nessuno.
 
 **Gli orologi come strumento.** I contatori dei capitoli T3 (`[T: 12:47:03]` nel cap. 7, `[T: 14:08:22]` nel cap. 11) sono contatori di riproduzione, ma in prima lettura sembrano l'ora del giorno del Sigillo. È un doppio perfetto: va reso sistematico e mai smentito prima del cap. 20. Bisogna controllare che non entrino in conflitto con l'orologio di T1 in modo che il lettore attento noti l'errore prima del tempo.
 
@@ -116,7 +124,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 
 ## Decisioni aperte
 
-- [ ] L'inganno secondario (T2 che corre avanti a T1) è voluto?
+- [x] L'inganno secondario (T2 che corre avanti a T1) è voluto: sì, si tiene (26 novembre 2026).
 - [ ] Le sigle T0–T3 sono visibili nel testo o diventano segnature d'archivio?
 - [ ] Il viaggio fra i capp. 15 e 19: nuova scena, o il messaggio del cap. 15 parte già vicino a Pittsburgh?
 - [ ] Causa del ritardo del messaggio nel tempo di Mira: il tecnico grigio?
