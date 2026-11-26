@@ -17,7 +17,7 @@ Rispetto alla v2 cambia il criterio: le linee si dividono per **personaggio**, n
 
 | Linea | Cosa copre | Orologio | Fonte per Ka-Vin | Capitoli |
 | --- | --- | --- | --- | --- |
-| **T0** | prima della mattina del risveglio: Bedford, il premio, lo scarto di Vance | giorni prima → sera prima del Sigillo | da creare per 2 e 3; log di Vance per 13 | 2, 3, 13 |
+| **T0** | prima della mattina del risveglio: Bedford, il premio, lo scarto di Vance | giorni prima → sera prima del Sigillo | nessuna: narratore onnisciente (deciso); eccezione da risolvere per il 13 | 2, 3, 13 |
 | **T1** | Vince, dal risveglio alla morte | giorno del Sigillo, 6:13 → 17:56 | occhiali RA di Vince | 8, 9, 10, 12, 14, 15, 19 |
 | **T2** | Mira, dal risveglio alla criogenia | alba del Sigillo → settimane dopo | occhiali RA di Mira, poi sorveglianza e diario dell'L-022 | 4, 5, 6, 17, 18 (prima parte) |
 | **T3** | Ka-Vin | Ciclo 1.44.x, prima dell'1.44.21 | narrazione diretta | 1, 7, 11, 16, 18 (finale), 20, 21 |
@@ -39,7 +39,7 @@ Prima di toccare il testo, un file `note/cronologia-v4.md` con una riga per ogni
 | tarda mattina | il blocco, 1200 yarde | 10 | manca la cornice degli occhiali |
 | oggi ~14:31 | X-000 blindata (`LOCKDOWN 03:28:14`) | 12 | deciso di anticiparlo alla tarda mattina: va ricalcolato il contatore |
 | pomeriggio | Matthews, «Lei non sa chi sono io» | 14 | tutto in corsivo, senza cornice |
-| tardo pomeriggio | messaggio a Mira «fuori Washington… non ce la faccio per le 18:00» | 15 | se alle 17:56 è a 1 km dall'L-022 (Pittsburgh), il messaggio deve partire da più vicino, oppure serve un viaggio di ~250 miglia fra 15 e 19 |
+| tardo pomeriggio | messaggio a Mira «fuori Washington… non ce la faccio per le 18:00» | 15 | deciso: il viaggio verso Pittsburgh (~250 miglia) avviene fuori scena fra i capp. 14 e 15; il messaggio parte già dalla strada vicino a Pittsburgh («fuori Pittsburgh»), e l'HUD lo rende leggibile |
 | 17:56 | morte al checkpoint dell'L-022 | 19 | — |
 
 Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e dove sta Bedford.
@@ -60,7 +60,7 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 | --- | --- | --- | --- |
 | La sveglia di Bedford | T1 ↔ T2 | 4 ↔ 8 | Mira esce prima delle 6:13; nel cap. 8 Vince trova i segni della sua partenza |
 | Le 18:00 del Sigillo | T1 ↔ T2 | 15, 19 ↔ 5–6 | resta fuori scena in T2, di proposito (vedi inganno secondario): nessun ancoraggio comune prima del cap. 19 |
-| Il messaggio di Vince | T1 → T2 | 15 → 17 | il ritardo di settimane ha bisogno di una causa nel tempo di Mira (proposta: il tecnico grigio lo trattiene per «purezza», da seminare nel cap. 6) |
+| Il messaggio di Vince | T1 → T2 | 15 → 17 | deciso: quarantena automatica dell'Arca più protocollo Air-Gap. I messaggi esterni entrano solo a lotti, dopo un periodo di isolamento. Da seminare nel cap. 5 o 6 come dato di sistema; l'Air-Gap è già citato nel cap. 17 («ne parlava sempre a cena»). Attenzione: è un'altra regola scritta da Vince, e quell'ironia è già troppo ripetuta (capp. 9, 12, 14, 17, 19, 20): qui va lasciata implicita |
 | Il bracciale su Vader | T0 → T1, T2 | 3 → 8, 17, 20 | chi sa del bracciale e quando (errore censito in v2) |
 | «Mi chiami Kevin» | T0 → T3 | 13 → 20 | — |
 | Il volto di Mira | T2 → T3 | 7, 11 → 21 | Mi-Ran riflessa sul vetro |
@@ -92,13 +92,15 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 
 **Da verificare.** La geografia (Bedford, X-000, L-022) deve reggere la scelta: se l'X-000 non è nella direzione opposta, serve un'altra ragione per separarsi (per esempio una finestra d'ingresso all'alba riservata alle gestanti, prevista dalle istruzioni di Sterling).
 
-**Errori di cronologia da chiudere** (dal registro della v2): cap. 12 da anticipare; viaggio fra 15 e 19; Task 134 approvato dopo la convocazione (3 → 13); data del cap. 20 da portare prima dell'1.44.21; cornici mancanti nei capp. 2, 3, 4, 5, 10, 14; «Archivista Settore Storico» nel cap. 20 contro il canone «Custode Novizio, Laboratorio di Analisi Primaria».
+**Errori di cronologia da chiudere** (dal registro della v2): cap. 12 da anticipare; viaggio fra 15 e 19; Task 134 approvato dopo la convocazione (3 → 13); data del cap. 20 da portare prima dell'1.44.21; cornici mancanti nei capp. 4, 5, 10, 14 (i capp. 2 e 3 sono T0, onniscienti, e non ne hanno bisogno); «Archivista Settore Storico» nel cap. 20 contro il canone «Custode Novizio, Laboratorio di Analisi Primaria».
 
 ## Fase 2 — Intestazioni delle fonti
 
-Ogni capitolo-reperto apre con un'intestazione fra parentesi quadre, come i capp. 8 e 9 (`[LOG: T1 – 6:55 – 8:12]`). Proposta: la sigla della linea compare **solo** in forma di segnatura d'archivio, decifrabile a posteriori. I capitoli T3 non hanno intestazione, tranne il 20, dove l'intestazione di Ka-Vin è la prima crepa visibile.
+**Deciso: segnature d'archivio.** Ogni capitolo-reperto di T1 e T2 apre con un'intestazione fra parentesi quadre, come i capp. 8 e 9, che contiene fonte, orario e una segnatura del Fondo Memoria Primaria sul modello di `HON-Σ12-017`. In prima lettura sembra un metadato tecnico; si capisce solo quando si scopre che Ka-Vin cataloga i reperti. Le sigle T0–T3 restano negli appunti e spariscono dal testo: va tolto «T1» dall'intestazione del cap. 9.
 
-Il cap. 9 oggi scrive già «T1» nell'intestazione: va deciso se le sigle T0–T3 restano visibili al lettore (sono un indizio forte: chi numera le linee sta fuori da tutte) o se diventano segnature tipo `HON-Σ12-017`.
+- **T0** non ha intestazioni: è narrato da un narratore onnisciente, non è un reperto.
+- **T3** non ha intestazioni, tranne il cap. 20, dove quella di Ka-Vin è la prima crepa visibile.
+- Da progettare: il formato della segnatura (prefisso per fonte, numerazione progressiva) in modo che la serie di Vince termini con `HON-Σ12-017` al cap. 19.
 
 ## Fase 3 — L'effetto Westworld
 
@@ -129,10 +131,19 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 | 11 | T3 | la lavanda «gradevole» per l'«io»: semina della chiave |
 | 16 | T3 | «stringa fonetica senza corrispondenza» e «il suo stato richiede calma» restano doppi |
 | 18 | T2→T3 | il passaggio di linea non deve rivelare: il tecnico che finalizza la criogenia è un errore censito (nel cap. 18 è automatica) |
-| 20 | T3 | la rivelazione deve **ribaltare**, non solo rivelare: legare «Mi chiami Kevin» all'«io» dei capitoli precedenti; tagliare «Noi eravamo i figli del buio…» |
-| 21 | T3 | la chiave mostrata: la lavanda ritrovata su Mi-Ran (proposta); tagliare il paragrafo «avevo fuso la mia identità con la sua» |
+| 20 | T3 | data: **Ciclo 1.44.20**, il giorno prima della copia (deciso). La rivelazione deve **ribaltare**, non solo rivelare: legare «Mi chiami Kevin» all'«io» dei capitoli precedenti; prima metà della chiave: il contatore `[T:]` si mostra per ciò che è, tempo di riproduzione; tagliare «Noi eravamo i figli del buio…»; «Archivista Settore Storico» → titolo canonico |
+| 21 | T3 | seconda metà della chiave: la lavanda ritrovata su Mi-Ran; tagliare il paragrafo «avevo fuso la mia identità con la sua» |
 
-**Regola dei sensi.** Proposta dalla lettura del 26 novembre: nei capitoli T0–T2 i sensi restano, ma sono quelli che Ka-Vin conosce (ozono, metallo, Sintesi-44 precisi; zenzero e Champagne generici, presi in prestito). Va decisa prima di riscrivere, perché tocca quasi ogni capitolo.
+**La chiave (decisa): contatore e lavanda.** In due tempi. Nel cap. 20 il contatore `[T:]` si rivela tempo di riproduzione: il lettore capisce che le «ore» dei capp. 7 e 11 non erano ore del Sigillo, e che l'«io» guardava uno schermo. Nel cap. 21 la lavanda su Mi-Ran: il lettore capisce chi la annusava nel cap. 11. Il primo colpo è logico, il secondo sensoriale. Nessuno dei due va spiegato dal narratore.
+
+**Regola dei sensi (decisa).**
+- **T0: narratore onnisciente, la regola non vale.** Nessuno ha potuto registrare Bedford, il premio o lo scarto, quindi non c'è un reperto da cui Ka-Vin ricostruisca: la voce è un'altra. Zenzero, Champagne e lavanda di Bedford restano come sono.
+- **T1, T2, T3: la regola vale.** In T1 e T2 esiste solo ciò che un monitor restituisce (immagine, audio, dati); un odore esiste solo se un personaggio lo dice. In T3 Ka-Vin sente con il corpo.
+- **Effetto in più.** Il lettore ha tre registri: T0 caldo e pieno, T1 e T2 filtrati da uno schermo, T3 sensoriale ma freddo. Il passaggio da T0 a T2 nel cap. 4 diventa percepibile: Mira perde odori e sapori appena entra nella sua linea.
+- **Conseguenze da verificare.**
+  - **Cap. 13 (T0) è anche un reperto:** è il log di Vance, e nel cap. 20 Ka-Vin ne cita la battuta «Mi chiami Kevin». Va deciso se resta un reperto (allora segue la regola, e il problema dei «gesti non registrabili» resta) o se diventa onnisciente con una sola frase registrata che Ka-Vin ritrova.
+  - **Cap. 4 (T2):** la lavanda, il tatto della borsa e la polvere sul cofano vanno ridotti a ciò che gli occhiali di Mira vedono o sentono.
+  - **Cap. 3:** la scena nuova della sera (il piano della partenza) è T0, quindi onnisciente: può entrare nei pensieri di Mira.
 
 ## Fase 4 — Verifica
 
@@ -153,9 +164,12 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 
 - [x] L'inganno secondario (T2 che corre avanti a T1) è voluto: sì, si tiene (26 novembre 2026).
 - [x] La partenza di Mira: piano concordato la sera prima, con il biglietto sul comodino. Approvato (26 novembre 2026); resta da verificare la geografia.
-- [ ] Le sigle T0–T3 sono visibili nel testo o diventano segnature d'archivio?
-- [ ] Il viaggio fra i capp. 15 e 19: nuova scena, o il messaggio del cap. 15 parte già vicino a Pittsburgh?
-- [ ] Causa del ritardo del messaggio nel tempo di Mira: il tecnico grigio?
-- [ ] La chiave del cap. 20–21: la lavanda?
-- [ ] Regola dei sensi: alla lettera o «presi in prestito»?
-- [ ] Nuova data del cap. 20, prima dell'1.44.21.
+- [x] Sigle: segnature d'archivio; T0–T3 solo negli appunti.
+- [x] Viaggio fra i capp. 15 e 19: fuori scena, fra 14 e 15; il messaggio parte «fuori Pittsburgh».
+- [x] Ritardo del messaggio: quarantena automatica e Air-Gap.
+- [x] Chiave: contatore `[T:]` nel cap. 20, lavanda nel cap. 21.
+- [x] Regola dei sensi: T0 onnisciente e libero; in T1, T2 e T3 la regola vale.
+- [x] Data del cap. 20: Ciclo 1.44.20.
+- [ ] Cap. 13: reperto (log di Vance) o onnisciente come il resto di T0?
+- [ ] Formato delle segnature d'archivio.
+- [ ] Geografia di Bedford, X-000 e L-022 (verifica, Fase 1).
