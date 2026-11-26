@@ -102,7 +102,7 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 
 - **T0** non ha intestazioni: è narrato da un narratore onnisciente, non è un reperto.
 - **T3** non ha intestazioni, tranne il cap. 20, dove quella di Ka-Vin è la prima crepa visibile.
-### Formato delle segnature (proposta)
+### Formato delle segnature (deciso, 26 novembre 2026)
 
 **Vincolo dal canone.** In Abbaglio la segnatura è `HON-Σ12-017`: HON = olonastro, Σ12 = il Fondo Memoria Primaria che lo cataloga (non il luogo di registrazione), 017 = numero d'ordine; repertorio «Memoria Operativa/Registro», che comprende sorveglianza, log e diario dell'L-022. Il lettore di Abbaglio conosce `HON-Σ12-017` come il nastro copiato da Ka-Vin: se lo vede per intero già nel cap. 8, capisce subito che il narratore sta nell'epoca della Luce e l'inganno salta.
 
@@ -203,7 +203,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Regola dei sensi: T0 onnisciente e libero; in T1, T2 e T3 la regola vale.
 - [x] Data del cap. 20: Ciclo 1.44.20.
 - [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
-- [ ] Formato delle segnature d'archivio: proposta in Fase 2 (numero breve `017·02`, aggancio nel cap. 16, segnatura intera `HON-Σ12-017` in fondo al cap. 19, giorni `G+0N` in T2).
+- [x] Formato delle segnature d'archivio: approvato, vedi Fase 2 (numero breve `017·02`, aggancio nel cap. 16, segnatura intera `HON-Σ12-017` in fondo al cap. 19, giorni `G+0N` in T2).
 - [x] Geografia di Bedford, X-000 e L-022: verificata in `note/cronologia-v4.md`. Bedford, PA sta fra le due Arche (Washington a est, Pittsburgh a ovest): la partenza separata regge.
 - [x] Ora di chiusura dell'X-000: 18:00, come l'L-022. Contatore del cap. 12: `06:28:14` (ore 11:31:46).
 - [x] Orari delle sveglie: Mira 4:45, sveglia di Vince 5:45; lui si sveglia alle 6:13.
