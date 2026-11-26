@@ -65,6 +65,33 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 | «Mi chiami Kevin» | T0 → T3 | 13 → 20 | — |
 | Il volto di Mira | T2 → T3 | 7, 11 → 21 | Mi-Ran riflessa sul vetro |
 
+### La partenza di Mira (cerniera T1 ↔ T2)
+
+**Problema.** Oggi nel cap. 4 Mira si sveglia, decide da sola («meglio prepari tutto io»), fa i bagagli e parte lasciando Vince addormentato. Sa che il bracciale di lui è in ufficio (fine del cap. 3) e non dice niente. Si legge come un tradimento. Ci sono anche tre contraddizioni collegate:
+- nel cap. 17 Mira ricorda che Vince «era partito un'ora prima di lei», l'opposto del cap. 4;
+- nel cap. 8 Vince «scopre» che il bracciale manca, come se non lo sapesse (errore «Chi sa del bracciale», già censito in v2);
+- nel cap. 17 Mira «capisce» che il bracciale era in ufficio, ma lo sapeva dalla sera prima.
+
+**Vincolo.** Mira deve poter sembrare fredda in prima lettura (arco della scheda v2: «sembra un'egoista viziata», poi si rivela), ma il lettore non deve mai avere in mano un tradimento. La freddezza è nel modo; la ragione dev'essere nei fatti.
+
+**Proposta: la separazione è il piano, deciso insieme la sera prima.**
+
+1. **Cap. 3, fine (T0).** Dopo «Lord Vader lo tiene d'occhio per me», una breve scena in cui decidono. Le due Arche stanno in direzioni opposte rispetto a Bedford: l'X-000 verso Washington, l'L-022 verso Pittsburgh. Andare insieme a riprendere il bracciale significa portare Mira, incinta, due volte attraverso il caos. Il piano lo detta Vince, l'architetto, con la sua sicurezza abituale: lei parte all'alba per l'L-022 col suo bracciale; lui punta la sveglia un'ora dopo, passa dall'X-000, riprende il bracciale e la raggiunge ben prima delle 18:00. Mira non è d'accordo e cede per il figlio. È Vince a chiederle di non svegliarlo: «Vai e basta. Non voltarti indietro», che raccoglie il «Promettimelo» di lei.
+2. **Cap. 4 (T2).** Resta quasi com'è, compreso il silenzio: Mira esegue il piano. Cambiano tre cose:
+   - Il respiro pesante di Vince lei lo attribuisce allo Champagne, il calice che gli ha riempito fino all'orlo. Non vede la febbre (ironia drammatica: il lettore ha visto lo starnuto alla fine del cap. 3).
+   - «Meglio prepari tutto io» diventa un gesto di cura, non di esclusione: prepara anche la borsa di lui, o gli lascia tutto pronto.
+   - Prima di uscire lascia un biglietto sul comodino, dove lui posa sempre il bracciale. Il lettore non ne legge il testo.
+3. **Cap. 8 (T1).** Vince si sveglia alle 6:13: la sveglia è suonata e lui, con la febbre, non l'ha sentita. Sul comodino non trova il vuoto ma il biglietto di Mira. Il panico non nasce più dalla scoperta del bracciale mancante (lo sapeva) ma dall'ora: è in ritardo sul piano. Il biglietto, letto attraverso gli occhiali, si legge solo qui. Per il lettore attento è anche il segnale che il tempo è tornato indietro rispetto ai capp. 5–6 (vedi inganno secondario).
+4. **Cap. 17 (T2).** «Era partito un'ora prima di lei» diventa coerente col piano: sarebbe dovuto partire un'ora dopo di lei, aveva tutta la giornata. La rabbia di Mira cambia oggetto: non scopre che il bracciale era in ufficio (lo sapeva), ma si chiede perché non sia arrivato. Arriva alla risposta giusta, la regola che ha scritto lui, e anche a una colpa sua: è stata lei a lasciarlo dormire.
+
+**Cosa guadagna il libro.**
+- Mira non tradisce: obbedisce a un piano che non voleva, per il figlio. È più dolorosa, non più antipatica.
+- Il senso di colpa di Mira nel cap. 17 diventa il motore della sua rabbia e della profezia del cap. 18.
+- Il biglietto è un reperto in più nella catena di trasmissione: esiste, Vince lo legge, nessuno lo ricorderà.
+- Il «Non voltarti indietro» diventa un filo che lega i capp. 3, 4 e 19: Vince muore davanti all'L-022 senza essersi voltato.
+
+**Da verificare.** La geografia (Bedford, X-000, L-022) deve reggere la scelta: se l'X-000 non è nella direzione opposta, serve un'altra ragione per separarsi (per esempio una finestra d'ingresso all'alba riservata alle gestanti, prevista dalle istruzioni di Sterling).
+
 **Errori di cronologia da chiudere** (dal registro della v2): cap. 12 da anticipare; viaggio fra 15 e 19; Task 134 approvato dopo la convocazione (3 → 13); data del cap. 20 da portare prima dell'1.44.21; cornici mancanti nei capp. 2, 3, 4, 5, 10, 14; «Archivista Settore Storico» nel cap. 20 contro il canone «Custode Novizio, Laboratorio di Analisi Primaria».
 
 ## Fase 2 — Intestazioni delle fonti
@@ -125,6 +152,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 ## Decisioni aperte
 
 - [x] L'inganno secondario (T2 che corre avanti a T1) è voluto: sì, si tiene (26 novembre 2026).
+- [ ] La partenza di Mira: piano concordato la sera prima, con il biglietto sul comodino (proposta)?
 - [ ] Le sigle T0–T3 sono visibili nel testo o diventano segnature d'archivio?
 - [ ] Il viaggio fra i capp. 15 e 19: nuova scena, o il messaggio del cap. 15 parte già vicino a Pittsburgh?
 - [ ] Causa del ritardo del messaggio nel tempo di Mira: il tecnico grigio?
