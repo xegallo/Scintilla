@@ -31,6 +31,10 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 1 | «La Signora arriverà a breve» | Mira sta per entrare nell'Arca | arriva la supervisore di Ka-Vin | nel testo |
 | 1 | la spilla a L sul bavero di un uomo del vertice | il Collegio del cap. 3, lo stesso di Sterling | il simbolo è sopravvissuto alla catastrofe: secoli dopo, lo stesso potere | nel testo |
 
+| 2 | la lavanda dello shampoo di Mira (T0, narratore onnisciente) | dettaglio di casa, intimità | prima apparizione dell'odore che Ka-Vin troverà «gradevole» (cap. 11) e ritroverà su Mi-Ran (cap. 21) | nel testo |
+
+**Cap. 2, esito dei test:** coerenza sì (Minneapolis a quasi mille miglia, eco via notiziari; livello quattro come autorizzazione; Sorriso canonico «cerchio, due punti, arco»; tolto il sorriso «che non arriva agli occhi», firma dell'uomo dell'ologramma); occhio esterno sì (nessun lessico di Ka-Vin); cartoline: T0, non obbligatorie, una semina.
+
 **Cap. 1, esito dei test:** coerenza sì; occhio esterno sì (tolto «primo ciclo effettivo», l'unico passo che rivelava l'epoca); cartoline: cinque.
 
 ## Le quattro linee (nuova definizione)
