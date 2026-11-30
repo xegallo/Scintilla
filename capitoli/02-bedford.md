@@ -5,9 +5,9 @@ Bedford era una di quelle città che i notiziari sfioravano appena, quando capit
 
 Niente Settore, niente Muro, nessuna stazione di polizia abbastanza grande da meritare un servizio: solo un punto incerto a nord-ovest, appena fuori dal raggio d’azione delle grandi corporazioni e degli eserciti. Una macchia tranquilla sulle mappe, abbastanza lontana dai corridoi di potere da non interessare a nessuno.
 
-Eppure Minneapolis non era poi così distante.
+Eppure Minneapolis, a quasi mille miglia, non sembrava poi così distante.
 
-Nelle notti limpide arrivava fin lì il suo eco — sirene lunghe, tirate come fili di metallo nell’aria fredda, frammenti di voci spezzate nei collegamenti radio, parole che si dissolvevano nel fruscio statico prima di diventare comprensibili. Bedford le ascoltava da lontano, come si ascolta un temporale che rotola oltre l’orizzonte.
+Ogni sera arrivava fin lì la sua eco, dalle radio e dai notiziari — sirene lunghe, tirate come fili di metallo nell’aria fredda, frammenti di voci spezzate nei collegamenti radio, parole che si dissolvevano nel fruscio statico prima di diventare comprensibili. Bedford le ascoltava da lontano, come si ascolta un temporale che rotola oltre l’orizzonte.
 
 Abbastanza vicina da sentirne il rombo.
 
@@ -109,11 +109,11 @@ La domanda aleggiava in casa da settimane, sempre presente e mai davvero pronunc
 
 Vince scosse lentamente la testa.
 
-«Niente.» Accennò un mezzo sorriso che non arrivò agli occhi. «Sono il Lead Architect della sicurezza perimetrale. Conosco ogni bullone delle porte dell’ARK\_X-000, ogni protocollo di chiusura, ogni punto in cui il sistema deve reggere quando fuori tutto il resto cede.»
+«Niente.» Accennò un mezzo sorriso, storto e stanco. «Sono il Lead Architect della sicurezza perimetrale. Conosco ogni bullone delle porte dell’ARK\_X-000, ogni protocollo di chiusura, ogni punto in cui il sistema deve reggere quando fuori tutto il resto cede.»
 
 Si strinse appena nelle spalle.
 
-«Ma per l’amministrazione resto un livello quattro, Personale Essenziale Non Residenziale.»
+«Ma per l’amministrazione ho un’autorizzazione di livello quattro e nessun posto in lista: Personale Essenziale Non Residenziale.»
 
 Lasciò che la definizione restasse sospesa tra loro, con quel sapore secco e burocratico che la rendeva quasi più offensiva di un insulto.
 
@@ -153,7 +153,7 @@ Un calore umano, fragile.
 
 In netto contrasto con il freddo che gli stava scavando dentro.
 
-Il neon scattò con un colpo secco e metallico, e la luce bianca si accese di colpo sopra il piano di lavoro. Illuminò la polvere sottile posata sul laminato, le macchie opache lasciate dal tempo e, sul pavimento, lo scatolone grigio che odorava ancora di cartone fresco e plastica nuova. Sul lato del cartone qualcuno aveva attaccato un piccolo adesivo pubblicitario: un volto stilizzato, troppo sorridente, con denti bianchi e perfettamente allineati. Sotto, in lettere larghe e amichevoli, si leggeva: *Smile, and Obey!*
+Il neon scattò con un colpo secco e metallico, e la luce bianca si accese di colpo sopra il piano di lavoro. Illuminò la polvere sottile posata sul laminato, le macchie opache lasciate dal tempo e, sul pavimento, lo scatolone grigio che odorava ancora di cartone fresco e plastica nuova. Sul lato del cartone qualcuno aveva attaccato un adesivo satirico, di quelli che ormai giravano ovunque: un cerchio, due punti e un arco, un sorriso ridotto all’osso. Sotto, in lettere larghe e amichevoli, si leggeva: *Smile, and Obey!*
 
 Mira comparve sulla soglia della porta. I suoi passi sul linoleum furono quasi silenziosi, ma il profumo di lavanda del suo shampoo arrivò fino a Vince con una chiarezza improvvisa, un odore familiare che, in quel momento, sembrava quasi doloroso nella sua normalità.
 
