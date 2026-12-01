@@ -33,6 +33,11 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 | 2 | la lavanda dello shampoo di Mira (T0, narratore onnisciente) | dettaglio di casa, intimità | prima apparizione dell'odore che Ka-Vin troverà «gradevole» (cap. 11) e ritroverà su Mi-Ran (cap. 21) | nel testo |
 
+| 3 | la spilla a L sul bavero di Sterling | il simbolo del Collegio; l'uomo del cap. 1 sembra Sterling | lo stesso simbolo secoli dopo: l'uomo del cap. 1 non è Sterling | nel testo |
+| 3 | la busta bianca col sigillo, «quasi anacronistica» | il premio di Vince | lo stesso oggetto che Ka-Vin riceve nel cap. 1, in un'altra epoca | nel testo |
+
+**Cap. 3, esito dei test:** coerenza sì (Lum-Dat canonico; Task 134 eseguito di notte; scena nuova del piano della partenza: chiude gli errori «Task 134» e «La lettera», prepara capp. 4, 5, 8, 14, 17); occhio esterno sì; cartoline: T0, due semine.
+
 **Cap. 2, esito dei test:** coerenza sì (Minneapolis a quasi mille miglia, eco via notiziari; livello quattro come autorizzazione; Sorriso canonico «cerchio, due punti, arco»; tolto il sorriso «che non arriva agli occhi», firma dell'uomo dell'ologramma); occhio esterno sì (nessun lessico di Ka-Vin); cartoline: T0, non obbligatorie, una semina.
 
 **Cap. 1, esito dei test:** coerenza sì; occhio esterno sì (tolto «primo ciclo effettivo», l'unico passo che rivelava l'epoca); cartoline: cinque.

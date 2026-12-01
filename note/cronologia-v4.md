@@ -32,7 +32,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 0.6 | giorno prima, **12:00** | Sterling offre l'L-022, due bracciali e la busta; «Giovedì all'alba» | ufficio di Sterling | 3 |
 | 0.7 | giorno prima, subito dopo | l'allarme; il bracciale sul collo di Vader | ufficio di Vince | 3 |
 | 0.8 | sera prima del Sigillo | ritorno a Bedford, lo Champagne, il bracciale mancante, lo starnuto | casa, Bedford | 3 |
-| 0.9 | sera prima del Sigillo, *dopo 0.8* | **scena nuova:** il piano della partenza separata; «Vai e basta. Non voltarti indietro» | casa, Bedford | 3 |
+| 0.9 | sera prima del Sigillo, dopo 0.8 | **scena nuova (scritta in v4):** Vince apre la busta (ordine di assegnazione per sé, cartoncino con coordinate e istruzioni per Mira), disegna la mappa sul retro di una bolletta; la sveglia «un'ora dopo di te»; «Vai e basta. Non voltarti indietro»; secondo starnuto, «la polvere degli scatoloni»; Mira gli riempie di nuovo il bicchiere | casa, Bedford | 3 |
 
 **Nota sui giorni.** Il cap. 2 dice «domani chiedi al Direttore», e nel cap. 3 Vince va dal Direttore: quindi il cap. 2 è la sera di due giorni prima del Sigillo. Il cap. 3 dice «Giovedì all'alba» e «Domani, a quell'ora»: il Sigillo è giovedì, il cap. 3 è mercoledì, il cap. 2 martedì sera. Oggi la scheda v2 dice «pochi giorni prima»: va corretta in «martedì sera».
 
@@ -129,6 +129,9 @@ Nuove rispetto alla scheda v2 e al piano.
 | 6 | «Non è previsto accesso a reti esterne fino alla riapertura dei canali»: esclude che il messaggio arrivi dopo settimane | «fino al termine della quarantena»: semina della quarantena e dell'Air-Gap |
 | 9 | L'intestazione dice «LOG: T1» | segnatura d'archivio (deciso) |
 | 15 | «fuori Washington» | «fuori Pittsburgh» (deciso) |
+| 4 | Mira parte senza biglietto e senza il cartoncino | lascia il biglietto sul comodino; porta il cartoncino del cap. 3; il respiro pesante di Vince lo attribuisce allo Champagne |
+| 5 | «la lettera che Vince le aveva consegnato»; il ricordo della conversazione | diventa il cartoncino; il ricordo si riduce a un'eco (la scena ora è nel cap. 3) |
+| 14 | Vince estrae «la busta sigillata» e ne strappa il lembo | la busta è già aperta dal cap. 3: ne tira fuori l'ordine di assegnazione |
 | 20 | «ARCHIVISTA SETTORE STORICO», «CICLO 1.45.07» | «Custode Novizio – Laboratorio di Analisi Primaria», «Ciclo 1.44.20» |
 
 ## Decisioni aperte emerse
