@@ -5,7 +5,7 @@ L’aria all’interno del complesso non somigliava a quella di Bedford. Era pi�
 
 Si sedette alla scrivania con il respiro ancora leggermente corto per i tre controlli biometrici superati all’ingresso. Scanner oculare, impronta, analisi respiratoria: la piccola liturgia quotidiana dell’Arca.
 
-Dalla tasca estrasse il Lum-Dat, un parallelepipedo compatto dagli angoli smussati, rivestito di un polimero nero opaco che sembrava assorbire la luce artificiale dell’ufficio invece di rifletterla. Dentro quell’oggetto minuscolo era archiviata tutta la sua vita professionale.
+Dalla tasca estrasse il Lum-Dat, una barretta nera e liscia, lunga quanto un dito, con una linea di giuntura quasi invisibile; sembrava assorbire la luce artificiale dell’ufficio invece di rifletterla. Dentro quell’oggetto minuscolo era archiviata tutta la sua vita professionale.
 
 Lo innestò nell’alloggiamento del PC.
 
@@ -71,7 +71,7 @@ La testa di Lord Vader rimase immobile sulla scrivania mentre un nuovo task appa
 
 Task 134: Test di stress sui sensori biometrici del Livello 1. *Approvato.*
 
-Vince approvò il log quasi senza guardarlo, lasciando che il dito scorresse sul comando con un gesto automatico, mentre la sua mente era già altrove.
+Vince approvò il log del test notturno quasi senza guardarlo, lasciando che il dito scorresse sul comando con un gesto automatico, mentre la sua mente era già altrove.
 
 A Bedford.
 
@@ -328,3 +328,53 @@ Forzò un sorriso.
 Fece un piccolo gesto con la mano, come se la cosa fosse insignificante.
 
 «Lord Vader lo tiene d’occhio per me.»
+
+Mira non rispose al sorriso.
+
+«Torniamo a prenderlo. Adesso.»
+
+«Adesso il settore è in quarantena fino a domattina.» Vince posò il calice accanto alla busta. «E domattina non c’è tempo per andarci in due.»
+
+Ruppe il sigillo di cera con il pollice. Dentro c’erano due fogli: l’ordine di assegnazione, con gli stemmi in rilievo e la firma di Sterling in calce, e un cartoncino con poche righe. Le coordinate di un pozzo alla periferia di Pittsburgh. Sotto, in stampatello: *Avvicina il bracciale. Attendi l’apertura.*
+
+Vince girò una bolletta sul retro e ci segnò un punto con la penna.
+
+«Noi siamo qui.» Una linea verso destra, lunga. «L’ufficio è a Washington, due ore e mezza a est.» Una linea verso sinistra, più corta. «L’Arca è a Pittsburgh, meno di due ore a ovest.» Alzò gli occhi sul ventre di lei. «Se venite con me, vi porto due volte in mezzo al caos. Quattrocento miglia invece di cento.»
+
+«Non mi interessa.»
+
+«A me sì.»
+
+Mira lo fissò. Era la voce che Vince usava con i fornitori, quella dei progetti già chiusi.
+
+«Tu parti all’alba, col tuo bracciale, come ha detto Sterling. Io punto la sveglia un’ora dopo di te.» Picchiettò la linea di destra. «Passo in ufficio, sbrigo due cosucce — cinque minuti, davvero — e lo prendo. Poi guido fino a voi. Le porte chiudono alle diciotto: ho tutta la giornata.»
+
+«E se non ci riesci?»
+
+«Quelle porte le ho progettate io, piccola. Le apro anche bendato.»
+
+Lei non rise.
+
+Vince le mise in mano il cartoncino. L’ordine di assegnazione lo ripiegò nella busta e se lo infilò nella tasca della giacca.
+
+«Questo lo tengo io. Se qualcuno mi ferma, c’è la firma di Sterling.»
+
+Poi le prese la mano, quella che non stava sul ventre.
+
+«Domattina non svegliarmi.»
+
+«Vince…»
+
+«Se mi svegli, mi saluti. E se mi saluti, non parti più.» Provò a sorridere. «Vai e basta. Non voltarti indietro.»
+
+Era la sua stessa promessa, restituita.
+
+Mira abbassò gli occhi sulla bolletta: due linee che partivano dallo stesso punto e andavano in direzioni opposte. Rimase a lungo in silenzio. Poi appoggiò la mano sul ventre, e Vince capì che non stava rispondendo a lui.
+
+«Ci vediamo più tardi nell’Arca,» disse.
+
+Uno starnuto lo piegò di nuovo in avanti.
+
+«La polvere degli scatoloni,» si affrettò a dire, prima che lei potesse chiedere.
+
+Mira non disse niente. Gli riempì di nuovo il bicchiere.
