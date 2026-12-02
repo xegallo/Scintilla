@@ -1,15 +1,17 @@
 <etichetta>Capitolo 5</etichetta>
 # Battito nel vuoto
 
+**\[014·02 — OCCHIALI RA — MIRA\_MARLOW\_100 — G+00 06:52–07:04\]**
+
 Mira sollevò il polso e avvicinò il bracciale allo scanner ellittico. Il dispositivo era incastonato nella parete, bianco candido, della stessa purezza sterile che ricopriva ogni superficie intorno a lei.
 
-Per un attimo esitò. Nella mente riaffiorarono le istruzioni della lettera che Vince le aveva consegnato: poche righe precise, quasi fredde. *Avvicina il bracciale. Attendi l’apertura.*
+Per un attimo esitò. Tirò fuori dalla tasca il cartoncino della busta e lo tenne davanti agli occhi: poche righe precise, quasi fredde. *Avvicina il bracciale. Attendi l’apertura.*
 
 «E va bene…» mormorò tra sé, appena udibile.
 
 Il sensore emise un lampo lattiginoso.
 
-Subito dopo, la porta scivolò di lato con un sibilo lungo e morbido, come un respiro trattenuto troppo a lungo. Una massa d’aria stagnante le sfiorò il viso: tiepida, pesante, immobile. Non era vento. Sembrava più il respiro di una stanza chiusa da anni.
+Subito dopo, la porta scivolò di lato con un sibilo lungo e morbido, come un respiro trattenuto troppo a lungo. L’HUD degli occhiali registrò un salto di pressione e di temperatura. Sembrava il respiro di una stanza chiusa da anni.
 
 Mira fece un passo avanti.
 
@@ -23,7 +25,7 @@ Il mondo esterno — già ridotto a un ronzio lontano nella sua memoria — si s
 
 Rimase solo l’aria dell’Arca.
 
-Aveva un odore sottile, quasi impercettibile: ozono freddo, metallo pulito… e qualcosa di più difficile da nominare.
+Sull’HUD, l’analisi dell’aria scorreva in una riga sola: ozono, tracce metalliche, nessun particolato. E qualcosa di più difficile da nominare.
 
 Solitudine.
 
@@ -47,7 +49,7 @@ Non perché temesse di svegliare qualcuno — l’Arca sembrava vuota come lo sp
 
 Inspirò lentamente.
 
-L’aria le riempì i polmoni con la sua freddezza metallica, e per un istante Mira avvertì il bisogno quasi fisico di rompere quella quiete assoluta, solo per ricordare a se stessa che la voce umana esisteva ancora.
+Nel microfono degli occhiali il respiro si fece più profondo. Sembrava che Mira avesse bisogno di rompere quella quiete assoluta, solo per ricordare a se stessa che la voce umana esisteva ancora.
 
 «C’è qualcuno…?» sussurrò.
 
@@ -57,7 +59,7 @@ Il silenzio la accolse.
 
 E la cancellò.
 
-Mira portò lentamente una mano al ventre, quasi senza accorgersene, come se quel gesto fosse diventato ormai un riflesso naturale del suo corpo, e quando il palmo si posò sul tessuto liscio della tuta sentì subito quel movimento lieve che conosceva così bene: prima una pressione timida, poi un piccolo calcetto, seguito da un lento capovolgersi interno, come se la minuscola creatura stesse cercando la posizione più comoda dentro il suo guscio caldo e protetto.
+Mira portò lentamente una mano al ventre, quasi senza accorgersene, come se quel gesto fosse diventato ormai un riflesso naturale del suo corpo, e quando il palmo si posò sul tessuto del vestito, la stoffa si sollevò appena sotto le dita: prima una pressione timida, poi un piccolo calcetto, seguito da un lento capovolgersi interno, come se la minuscola creatura stesse cercando la posizione più comoda dentro il suo guscio caldo e protetto.
 
 Nel silenzio assoluto dell’Arca quel movimento sembrava amplificarsi, trasformandosi in qualcosa di più di una semplice sensazione fisica: era quasi un ritmo segreto, una presenza discreta ma insistente che si opponeva alla vastità muta dello spazio che li circondava.
 
@@ -89,9 +91,11 @@ Quando rialzò lo sguardo, l’estraneo aveva leggermente chinato il capo.
 
 Il gesto era piccolo, ma preciso — poteva essere deferenza, oppure una forma di scusa anticipata — e quando parlò la sua voce uscì bassa, controllata, neutra come un tono registrato.
 
-«Signora, deve cambiarsi, e consegnarmi la borsa.»
+«Deve cambiarsi, signora, e consegnarmi la borsa.»
 
 *Mira provò ad obbiettare* alzando il dito indice, ma il grigio continuò «Non è possibile introdurre oggetti nell’Ark.»
+
+L’uomo prese la borsa dalle sue mani. Dalla zip spuntava appena il nastro rosso del pacchetto.
 
 Non era un ordine pronunciato con durezza, eppure nella frase non c’era spazio per una risposta diversa.
 
@@ -117,9 +121,11 @@ Il silenzio che seguì sembrò espandersi nella stanza.
 
 Mira abbassò lo sguardo sulla tuta che teneva tra le mani e comprese lentamente la natura del gesto che le veniva richiesto: non era soltanto cambiarsi d’abito, ma attraversare una soglia invisibile, partecipare a una specie di rituale di spoliazione in cui ogni oggetto del mondo di prima — il tessuto che aveva scelto quella mattina, le scarpe consumate dal camminare, i piccoli effetti personali che portavano ancora tracce della sua vita — doveva essere lasciato indietro, piegato e chiuso in quella borsa come qualcosa che non le apparteneva più.
 
+**\[015·01 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+00 07:04–07:41\]**
+
 Quando iniziò a muoversi, la stanza sembrò amplificare ogni gesto.
 
-Il fruscio della stoffa che scivolava via dalle spalle.  Il leggero tonfo delle scarpe sul pavimento liscio.  Il suono del tessuto ripiegato.
+Il fruscio della stoffa che scivolava via dalle spalle. Il leggero tonfo delle scarpe sul pavimento liscio. Il suono del tessuto ripiegato.
 
 Perfino il ritmo del suo respiro sembrava più forte, come se l’aria stessa dell’Arca ascoltasse.
 
@@ -147,11 +153,11 @@ Il secondo era qualcosa di ancora più inatteso.
 
 Il profumo.
 
-Quando mosse appena la testa, Mira avvertì la fragranza familiare che si sollevava dai suoi capelli: una nota fresca di lavanda, leggera ma persistente, che apparteneva chiaramente a un altro luogo e a un altro tempo, come il ricordo sensoriale di una mattina lontana, forse l’ultima davvero normale.
+Quando Mira mosse appena la testa, il sensore ambientale della stanza aggiunse una riga al registro: \[COMPOSTO ORGANICO ESTERNO – LINALOLO – ORIGINE: CAPELLI\].
 
-Inspirò piano.
+Mira si portò una ciocca al viso e chiuse gli occhi, come per trattenere qualcosa.
 
-La dolcezza erbacea della lavanda si mescolò immediatamente con l’odore metallico dell’Arca — ozono, superfici sterili, aria filtrata — creando un contrasto strano, quasi dissonante, come se due mondi diversi si fossero incontrati nello stesso respiro.
+Lavanda, doveva essere. L’ultima cosa rimasta del mondo di prima.
 
 L’uomo grigio, poco distante, la osservò per un istante.
 
@@ -165,7 +171,7 @@ Ma Mira non poté fare a meno di pensare che, nonostante tutto quel bianco, qual
 
 Mira lasciò vagare lo sguardo nella stanza finché non ritrovò la figura grigia dell’uomo che l’aveva accompagnata lì dentro, ma quando i loro occhi rischiarono di incrociarsi si rese conto improvvisamente di non sapere come rivolgersi a lui, e quella consapevolezza arrivò come una piccola fitta di imbarazzo che le attraversò lo stomaco.
 
-Lui l’aveva chiamata *Signora*.
+Lui l’aveva chiamata *signora*.
 
 Solo quello.
 
@@ -195,42 +201,18 @@ Era come cercare di gridare nello spazio.
 
 Il pensiero cominciò a correre più veloce.
 
-*Perché siamo separati?*
+«Dove sei?» sussurrò, rivolta al portello chiuso.
 
-*Perché non è qui?*
+Le labbra si mossero di nuovo. Il microfono della stanza raccolse poche parole, dette a nessuno.
 
-*E se qualcosa fosse andato storto?*
+«Cinque minuti, davvero.» Una pausa. «Ci vediamo più tardi nell’Arca.»
 
-Sentì il cuore accelerare appena mentre la memoria le restituiva l’ultima conversazione.
+Sembrava che stesse ripetendo una frase non sua.
 
-La voce di Vince era ancora vivida.
-
-«Io devo fare una cosa, piccola. Passare in ufficio, sbrigare due cosucce — cinque minuti, davvero — e poi lo prendo.»
-
-Aveva indicato la statuetta con la testa a molla che teneva sempre sulla scrivania.
-
-Il suo piccolo Darth Vader.
-
-«Non posso lasciarlo qui fuori. È lui il custode del bracciale.»
-
-Poi aveva sorriso con quella leggerezza che sembrava rendere tutto semplice.
-
-«Ci vediamo più tardi nell’Arca.»
-
-Più tardi.
-
-Mira rivide la mattina con una chiarezza improvvisa: la luce grigia che filtrava dalla finestra, Vince addormentato sul letto con un braccio abbandonato sul cuscino, il respiro lento e regolare di chi dorme troppo profondamente per accorgersi che il mondo sta finendo.
-
-Aveva pensato, con un mezzo sorriso, che nemmeno l’apocalisse sarebbe riuscita a svegliarlo in anticipo.
-
-Così si era mossa per prima.
-
-Si era vestita in fretta, aveva raccolto la borsa con le poche cose che Vince le aveva imposto di portare, e prima di uscire si era fermata un istante sulla soglia per guardarlo ancora una volta, disteso nel sonno, sperando che quel riposo fosse ancora ignaro di ciò che stava accadendo là fuori.
-
-Adesso però quell’ultima immagine le tornava addosso con un peso diverso.
+Adesso però quelle parole sembravano pesare in modo diverso.
 
 Perché lei era arrivata.
 
 Ma Vince no.
 
-E quel *più tardi*, pronunciato con tanta sicurezza poche ore prima, si stava allargando dentro di lei come un vuoto sempre più difficile da ignorare.
+E quel *più tardi*, pronunciato con tanta sicurezza la sera prima, si stava allargando dentro di lei come un vuoto sempre più difficile da ignorare.
