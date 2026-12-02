@@ -64,7 +64,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 2.4 | giovedì, *7:00* | l'ingresso, l'uomo grigio, la consegna della sacca (gli occhiali entrano con i vestiti) | L-022 | occhiali, poi sorveglianza dell'Arca | 5 |
 | 2.5 | giovedì, *mattina* | l'attesa; il pensiero di Vince («Ci vediamo più tardi») | L-022 | sorveglianza | 5 |
 | 2.6 | giovedì, **18:00** | **fuori scena:** la chiusura stagna | L-022 | — | — |
-| 2.7 | *giorno N* (da dichiarare nel log) | il corridoio, il tecnico, la capsula, il diario, la richiesta di assistenza («nessun flusso dati esterno») | L-022 | sorveglianza, diario | 6 |
+| 2.7 | **G+04, 12:20–12:58** (segmento `015·02` = registro dell'intera giornata dalla mezzanotte: il contatore `[T: 12:47:03]` del cap. 7 coincide con l'ora) | il corridoio, il tecnico, la capsula, il diario, la richiesta di assistenza («nessun flusso dati esterno») | L-022 | sorveglianza, diario | 6 |
 | 2.8 | **settimane dopo**: fine della quarantena | il messaggio di Vince arriva nel primo lotto rilasciato | L-022 | sorveglianza | 17 |
 | 2.9 | settimane dopo | il diario, la profezia | L-022 | diario | 18 |
 | 2.10 | settimane dopo | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
@@ -76,7 +76,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | # | Ciclo | Scena | Luogo | Cap. |
 | --- | --- | --- | --- | --- |
 | 3.1 | **1.44.14** | la busta, la riassegnazione all'L-022, «la Signora arriverà a breve» | sala di smistamento | 1 |
-| 3.2 | **1.44.15** (primo giorno d'incarico) | dietro la Signora; la traccia classificata VIVO; contatore **`[T: 12:47:03]`** | Laboratorio di Analisi Primaria, L-022 | 7 |
+| 3.2 | **1.44.15** (primo giorno d'incarico) | dietro la Signora; la traccia classificata VIVO; guarda il nastro `015·02` del cap. 6, contatore **`[T: 12:47:03]`**; la chiamata operativa è la Signora che interroga il novizio | Laboratorio di Analisi Primaria, L-022 | 7 |
 | 3.3 | **1.44.16** | Mira in crisi sul monitor; la lavanda; contatore **`[T: 14:08:22]`** | Laboratorio | 11 |
 | 3.4 | **1.44.17** | il verbale sul messaggio di Vince | Laboratorio | 16 |
 | 3.5 | **1.44.19** | la prima lacrima | Laboratorio | 18 (finale) |

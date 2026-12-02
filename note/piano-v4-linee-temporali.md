@@ -46,6 +46,16 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 5 | `[COMPOSTO ORGANICO ESTERNO – LINALOLO – ORIGINE: CAPELLI]` | registro sanitario dell'Arca | il linalolo torna come Sintesi-44 nel cap. 11, sentito col corpo dall'«io» | nel testo (v4) |
 | 5 | «come una promessa che nessuno stava ascoltando» | lirismo | qualcuno ascoltava, secoli dopo | nel testo |
 
+| 6–7 | lo specchio: «Le strutture erano intatte» / «risultavano intatte»; il tecnico dietro Mira / l'«io» dietro la Signora; il terminale portatile | stesso luogo e stesso giorno, visto da Mira e poi dal tecnico | stesso luogo, secoli dopo: Ka-Vin ripete i gesti del tecnico senza saperlo | nel testo |
+| 6–7 | `015·02 … G+04 12:20–12:58` e `[T: 12:47:03]` | l'ora del giorno: il tecnico guarda in diretta | il contatore del nastro, che parte dalla mezzanotte del G+04 e quindi coincide con l'ora | nel testo (v4) |
+| 6 | «Sembrava che lui comparisse sempre senza essere chiamato… come se guardasse ogni cosa prima ancora che lei decidesse di farla» | il tecnico è inquietante | chi guarda ogni cosa «prima» è Ka-Vin davanti al nastro | nel testo (v4) |
+| 6 | «studente diligente», «un codice con un volto» | ritratto del tecnico | ritratto di Ka-Vin | nel testo |
+| 7 | la Signora pallida, capelli raccolti, mai detta incinta; nel video la donna è incinta | la stessa donna in due momenti | due donne | nel testo |
+| 7 | «La posizione della parete corrisponde alla struttura presente nella stanza in cui mi trovo» | il tecnico è nella stanza accanto | Ka-Vin siede, secoli dopo, nella stanza dove Mira toccò il muro | nel testo (v4) |
+| 7 | la chiamata: domande «più serrate rispetto alle simulazioni» contro le due sole domande di Mira nel cap. 6 | percezione ansiosa del tecnico | non è la stessa scena: è la Signora che interroga il novizio al primo giorno (verità di Ka-Vin, decisa il 2/12/2026) | nel testo |
+
+**Capp. 6–7, esito dei test:** coerenza sì (regola dei sensi nel cap. 6, Air-Gap e quarantena seminati per il cap. 17, gravidanza «evidente» al quinto mese, parete della stanza); occhio esterno sì; cartoline: sette.
+
 **Cap. 5, esito dei test:** coerenza sì (cartoncino, tuta non ancora indossata, pacchetto requisito, ricordo ridotto a eco, «la sera prima»); occhio esterno sì; cartoline: quattro.
 
 **Cap. 4, esito dei test:** coerenza sì (sveglie 4:45/5:45, piano della partenza eseguito, cartoncino, Citi Car); occhio esterno sì (nessuna frase sincronizza Mira con Vince); cartoline: quattro.
