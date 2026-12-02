@@ -58,6 +58,11 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 8 | la sveglia: 6:21, allarme impostato 5:45 | Vince è in ritardo | il lettore che viene dal `G+04` del cap. 6 può accorgersi di essere tornato al giorno zero (inganno secondario) | nel testo (v4) |
 | 8 | intestazione `017·01` | contatore di file degli occhiali | primo segmento del nastro `HON-Σ12-017` (cap. 19) | nel testo (v4) |
 
+| 9 | «Nota per l'archivio», «Aggiornamento per l'archivio» (vlog) | vezzo di Vince | l'archivio esiste: è il Fondo dove Ka-Vin lo ascolta | nel testo (v4) |
+| 9 | il dialogo con l'auto: «Non dispongo di sensori per la sabbia» / «Io sento, tu conti» | Vince scherza per non avere paura | la regola dei sensi detta da un personaggio: nei capitoli T1/T2 c'è solo chi conta; l'unico che sente col corpo è l'«io» | nel testo (v4) |
+
+**Cap. 9, esito dei test:** coerenza sì (intestazione `017·02`, «quasi un'ora» invece di «ore», Bedford non metropoli, febbre 38.9 → 39.2 → 39.6); occhio esterno sì; regola dei sensi: le sensazioni passano dal vlog e dal dialogo con l'auto; il «pensiero interno» diventa voce; l'ironia sul protocollo scritto da Vince resta implicita.
+
 **Cap. 8, esito dei test:** coerenza sì (biglietto, ritardo sul piano, regola dei sensi; chiuso l'errore «Chi sa del bracciale»); occhio esterno sì; cartoline: tre.
 
 **Capp. 6–7, esito dei test:** coerenza sì (regola dei sensi nel cap. 6, Air-Gap e quarantena seminati per il cap. 17, gravidanza «evidente» al quinto mese, parete della stanza); occhio esterno sì; cartoline: sette.
