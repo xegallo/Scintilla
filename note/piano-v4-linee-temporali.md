@@ -41,6 +41,13 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 4 | il biglietto scritto con la mano sopra la carta | pudore di Mira | chi guarda dagli occhiali non lo può leggere: Ka-Vin lo leggerà solo dagli occhiali di Vince (cap. 8) | nel testo (v4) |
 | 4 | i marcatori «forse», «come chi» | prudenza del narratore | un osservatore che deduce da uno schermo | nel testo (v4) |
 
+| 5 | «Deve cambiarsi, signora»; «Lui l'aveva chiamata *signora*» (minuscola) | cortesia dell'uomo grigio | la «s» minuscola è Mira, la «S» maiuscola dei capp. 1, 7, 11, 16 è un'altra donna | nel testo (v4) |
+| 5 | il cambio di intestazione a metà capitolo, da `014·02` (occhiali) a `015·01` (sorveglianza) | gli occhiali finiscono nella sacca | qualcuno monta i reperti di fonti diverse | nel testo (v4) |
+| 5 | `[COMPOSTO ORGANICO ESTERNO – LINALOLO – ORIGINE: CAPELLI]` | registro sanitario dell'Arca | il linalolo torna come Sintesi-44 nel cap. 11, sentito col corpo dall'«io» | nel testo (v4) |
+| 5 | «come una promessa che nessuno stava ascoltando» | lirismo | qualcuno ascoltava, secoli dopo | nel testo |
+
+**Cap. 5, esito dei test:** coerenza sì (cartoncino, tuta non ancora indossata, pacchetto requisito, ricordo ridotto a eco, «la sera prima»); occhio esterno sì; cartoline: quattro.
+
 **Cap. 4, esito dei test:** coerenza sì (sveglie 4:45/5:45, piano della partenza eseguito, cartoncino, Citi Car); occhio esterno sì (nessuna frase sincronizza Mira con Vince); cartoline: quattro.
 
 **Cap. 3, esito dei test:** coerenza sì (Lum-Dat canonico; Task 134 eseguito di notte; scena nuova del piano della partenza: chiude gli errori «Task 134» e «La lettera», prepara capp. 4, 5, 8, 14, 17); occhio esterno sì; cartoline: T0, due semine.
