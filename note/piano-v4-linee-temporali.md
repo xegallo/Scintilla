@@ -54,6 +54,12 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 7 | «La posizione della parete corrisponde alla struttura presente nella stanza in cui mi trovo» | il tecnico è nella stanza accanto | Ka-Vin siede, secoli dopo, nella stanza dove Mira toccò il muro | nel testo (v4) |
 | 7 | la chiamata: domande «più serrate rispetto alle simulazioni» contro le due sole domande di Mira nel cap. 6 | percezione ansiosa del tecnico | non è la stessa scena: è la Signora che interroga il novizio al primo giorno (verità di Ka-Vin, decisa il 2/12/2026) | nel testo |
 
+| 8 | il biglietto di Mira letto dagli occhiali di Vince («Sono partita alle cinque meno un quarto… ti aspettiamo prima delle sei») | addio pratico, Mira esegue il piano | nel cap. 4 la mano copriva la carta; qui si legge: chi ha montato i due nastri li ha visti entrambi | nel testo (v4) |
+| 8 | la sveglia: 6:21, allarme impostato 5:45 | Vince è in ritardo | il lettore che viene dal `G+04` del cap. 6 può accorgersi di essere tornato al giorno zero (inganno secondario) | nel testo (v4) |
+| 8 | intestazione `017·01` | contatore di file degli occhiali | primo segmento del nastro `HON-Σ12-017` (cap. 19) | nel testo (v4) |
+
+**Cap. 8, esito dei test:** coerenza sì (biglietto, ritardo sul piano, regola dei sensi; chiuso l'errore «Chi sa del bracciale»); occhio esterno sì; cartoline: tre.
+
 **Capp. 6–7, esito dei test:** coerenza sì (regola dei sensi nel cap. 6, Air-Gap e quarantena seminati per il cap. 17, gravidanza «evidente» al quinto mese, parete della stanza); occhio esterno sì; cartoline: sette.
 
 **Cap. 5, esito dei test:** coerenza sì (cartoncino, tuta non ancora indossata, pacchetto requisito, ricordo ridotto a eco, «la sera prima»); occhio esterno sì; cartoline: quattro.
