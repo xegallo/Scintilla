@@ -42,7 +42,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | --- | --- | --- | --- | --- | --- |
 | 1.1 | **6:13–6:52** | si sveglia in ritardo con la febbre; alle 6:21 legge il biglietto di Mira (scritto in v4); il piano in tre fasi | casa, Bedford | occhiali RA, vlog | 8 |
 | 1.2 | **6:55–8:12** | in auto verso Washington sulla I-70; l'IA di bordo; il checkpoint che chiude chi esce | I-70 verso est | occhiali RA | 9 |
-| 1.3 | *8:30–10:30* | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (cornice da aggiungere) | 10 |
+| 1.3 | **08:34–10:41** | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (`017·03`, v4) | 10 |
 | 1.4 | **11:31:46** (contatore `06:28:14`; oggi `03:28:14`, cioè 14:31) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
 | 1.5 | *12:00–13:00* | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
 | 1.6 | *13:00–17:30* | **fuori scena:** il viaggio di circa 250 miglia verso Pittsburgh | I-70 ovest, Turnpike | — | — |

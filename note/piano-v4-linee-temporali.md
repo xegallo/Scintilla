@@ -61,6 +61,10 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 9 | «Nota per l'archivio», «Aggiornamento per l'archivio» (vlog) | vezzo di Vince | l'archivio esiste: è il Fondo dove Ka-Vin lo ascolta | nel testo (v4) |
 | 9 | il dialogo con l'auto: «Non dispongo di sensori per la sabbia» / «Io sento, tu conti» | Vince scherza per non avere paura | la regola dei sensi detta da un personaggio: nei capitoli T1/T2 c'è solo chi conta; l'unico che sente col corpo è l'«io» | nel testo (v4) |
 
+| 10 | il vlog come diario parlato: «L'aria qui fuori… è uno schiaffo», «Sono un forno», «Vedo doppio», «Mira… ci sono quasi» | Vince parla a sé stesso e a Mira | l'unico che lo ascolterà è Ka-Vin | nel testo (v4) |
+
+**Cap. 10, esito dei test:** coerenza sì (intestazione `017·03` 08:34–10:41; 0.7 MI ≈ 1200 yarde); occhio esterno sì; regola dei sensi: odori, febbre e bruciore passano dal vlog di Vince (regola dell'autore: in T1 tutto passa dal vlog).
+
 **Cap. 9, esito dei test:** coerenza sì (intestazione `017·02`, «quasi un'ora» invece di «ore», Bedford non metropoli, febbre 38.9 → 39.2 → 39.6); occhio esterno sì; regola dei sensi: le sensazioni passano dal vlog e dal dialogo con l'auto; il «pensiero interno» diventa voce; l'ironia sul protocollo scritto da Vince resta implicita.
 
 **Cap. 8, esito dei test:** coerenza sì (biglietto, ritardo sul piano, regola dei sensi; chiuso l'errore «Chi sa del bracciale»); occhio esterno sì; cartoline: tre.
