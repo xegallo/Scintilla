@@ -1,17 +1,17 @@
 <etichetta>Capitolo 8</etichetta>
 # La febbre
 
-**\[registrazione in corso – occhiali RA – utente: VINCE\_MARLOW\_099\]**
+**\[017·01 — OCCHIALI RA — VINCE\_MARLOW\_099 — 06:13–06:52\]**
 
 Si trascinò giù dal letto con uno sforzo che gli strappò subito il fiato, come se il corpo fosse diventato improvvisamente più pesante durante la notte. Le gambe cedettero quasi subito e dovette fermarsi con una mano sul materasso per non cadere di nuovo, mentre la stanza oscillava lenta attorno a lui come se il pavimento avesse deciso di inclinarsi.
 
 «Andiamo…» borbottò a denti stretti.
 
-Fece un passo incerto, poi un altro, avanzando verso l’armadio con la determinazione ostinata di chi sa che ogni secondo perso potrebbe diventare irreparabile. Quando lo raggiunse vi si appoggiò con la spalla e rimase qualche istante fermo a respirare, lasciando che il legno freddo gli sostenesse il peso mentre il cuore martellava nel petto.
+Fece un passo incerto, poi un altro, avanzando verso l’armadio con la determinazione ostinata di chi sa che ogni secondo perso potrebbe diventare irreparabile. Quando lo raggiunse vi si appoggiò con la spalla e rimase qualche istante fermo a respirare, lasciando che il legno gli sostenesse il peso, mentre sull’HUD il battito saliva oltre i cento.
 
 Aprì lo sportello.
 
-In quel momento l’interno dell’armadio sembrò un caveau pieno di ricchezze inestimabili, e la prima camicia pulita che trovò tra i vestiti piegati gli parve un premio sufficiente per continuare a muoversi. La infilò in fretta, con gesti scoordinati, poi pescò la giacca che odorava ancora di chiuso e afferrò dal pavimento le prime scarpe disponibili: due anfibi pesanti e inadatti, ma abbastanza semplici da infilare anche con la testa in fiamme.
+In quel momento l’interno dell’armadio sembrò un caveau pieno di ricchezze inestimabili, e la prima camicia pulita che trovò tra i vestiti piegati gli parve un premio sufficiente per continuare a muoversi. La infilò in fretta, con gesti scoordinati, poi pescò la giacca dalla sedia e afferrò dal pavimento le prime scarpe disponibili: due anfibi pesanti e inadatti, ma abbastanza semplici da infilare anche con la testa in fiamme.
 
 Non c’era tempo per pensare all’eleganza. L’obiettivo era semplice: uscire di casa. Il resto si sarebbe sistemato lungo la strada.
 
@@ -39,7 +39,7 @@ Liberò il piede con uno strattone, afferrò un paio di jeans dal pavimento e li
 
 Subito qualcosa non tornò.
 
-Le cuciture erano nel posto sbagliato. La patta premeva contro la schiena.
+Le cuciture erano nel posto sbagliato. La patta era finita dietro.
 
 Abbassò lo sguardo e sospirò.
 
@@ -53,51 +53,43 @@ Quando si raddrizzò era finalmente vestito, più o meno: jeans stropicciati, un
 
 Ma Godzilla era coperto. La missione poteva iniziare.
 
-Nel bagno si sciacquò la faccia con due manciate d’acqua fredde e rimase qualche secondo a fissarsi nello specchio, cercando di riconoscere quell’uomo con gli occhi rossi, la barba di due giorni e la pelle lucida che tradiva la febbre.
+Nel bagno si sciacquò la faccia con due manciate d’acqua e rimase qualche secondo a fissarsi nello specchio, cercando di riconoscere quell’uomo con gli occhi rossi, la barba di due giorni e la pelle lucida che tradiva la febbre.
 
 \[Vlog\]
 
 «Mira, se stai guardando questo…» cominciò, ma si interruppe subito, passandosi una mano sul viso bagnato. «No. Niente. Ti prego, non guardare questo.»
 
-Fece per uscire dal bagno, con i muscoli ancora intorpiditi e la testa pesante, ma sulla soglia qualcosa gli tirò improvvisamente il freno a mano nella mente: una sensazione stonata, un vuoto che non riusciva a ignorare.
+Fece per uscire dal bagno, ma sulla soglia si fermò.
 
-Si fermò.
+Tornò verso il comodino, nel punto dove lasciava le cose la sera.
 
-Poi tornò indietro di scatto.
+Il piano non era vuoto.
 
-Lo sguardo corse subito verso il comodino, il punto preciso dove lasciava sempre il bracciale quando rientrava la sera.
+C’era un foglio piegato in due.
 
-Il piano liscio era vuoto.
+Lo aprì davanti agli occhiali. La grafia di Mira era piccola, ordinata, inclinata appena a destra.
 
-Per un attimo rimase immobile, come se il cervello si rifiutasse di accettare l’informazione, poi il panico iniziò a salire. Sollevò il lenzuolo, frugò tra le pieghe stropicciate, infilò la mano sotto il cuscino dove la testa aveva premuto per ore nel sonno febbrile, ma non trovò nulla; passò alle tasche della giacca appesa alla sedia, tastando la stoffa con movimenti sempre più nervosi.
+*Sono partita alle cinque meno un quarto. Non ti ho svegliato, come mi hai chiesto. Passa da Lord Vader e vieni da noi: ti aspettiamo prima delle sei. Non voltarti indietro.*
 
-Solo tessuto.
+*M.*
 
-Aprì il cassetto del comodino con dita tremanti e lo rovesciò quasi sul piano: dentro c’erano soltanto due batterie AAA scariche e una vecchia spilla commemorativa del Dipartimento.
+Vince rimase a guardare il foglio. Poi lo sguardo scivolò sul display della sveglia.
+
+6:21.
+
+Sotto, in piccolo, l’allarme impostato: 5:45.
 
 Il colpo allo stomaco arrivò subito dopo.
 
-Non era la nausea della febbre, ma qualcosa di più netto: la consapevolezza improvvisa di aver commesso una negligenza enorme.
-
-Il bracciale non c’era.
-
-Il lasciapassare per l’Arca — l’oggetto che in quel momento valeva quanto la sua stessa vita — era sparito.
-
-Poi la memoria si accese.
-
-Vide la scrivania dell’ufficio, il monitor spento, e la bobblehead di Darth Vader con la testa oscillante che lo fissava con quell’aria plastica e giudicante.
-
-E sopra, proprio lì, il bracciale.
-
-Dove lo lasciava sempre per non rovinarlo con il caffè.
+Non era la nausea della febbre, ma qualcosa di più netto: la consapevolezza di essere già in ritardo sul piano.
 
 \[Vlog\]
 
-«No, no, no…» mormorò con la voce incrinata. «È in ufficio. È ancora lì. Sul pupazzo.»
+«No, no, no…» mormorò con la voce incrinata. «Mezz’ora. Ho perso mezz’ora.»
 
 Si passò una mano sulla fronte sudata.
 
-«…che idiota sei, Vince. Mira te l’aveva pure detto.»
+«…che idiota sei, Vince. “Non svegliarmi.” Bravo.»
 
 Aprì la porta di casa e uscì nel mattino ancora immobile mentre un drone passava sopra i tetti con un ronzio breve.
 
