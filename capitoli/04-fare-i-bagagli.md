@@ -1,13 +1,15 @@
 <etichetta>Capitolo 4</etichetta>
 # Fare i bagagli
 
+**\[014·01 — OCCHIALI RA — MIRA\_MARLOW\_100 — G+00 04:45–06:50\]**
+
 Mira si svegliò prima che suonasse la sveglia, ma non fu il silenzio a destarla: fu il respiro di Vince, profondo, irregolare, assolutamente inconsapevole.
 
-Restò immobile per qualche secondo, gli occhi aperti nel chiarore incerto della stanza, ad ascoltare quel suono familiare che riempiva l’aria con una normalità ostinata, quasi offensiva. Vince dormiva su un fianco, la bocca appena dischiusa, un braccio rovesciato sul cuscino in un abbandono senza grazia.
+Restò immobile per qualche secondo, gli occhi aperti nel chiarore incerto della stanza, ad ascoltare quel suono familiare che riempiva l’aria con una normalità ostinata, quasi offensiva. Vince dormiva su un fianco, la bocca appena dischiusa, un braccio rovesciato sul cuscino in un abbandono senza grazia. Sul comodino, accanto a lui, c’era ancora un calice vuoto.
 
-Non si sarebbe svegliato, non presto.
+Non si sarebbe svegliato, non presto: forse era lo Champagne.
 
-Mira lo guardò ancora un istante, poi il pensiero le attraversò la mente con la nitidezza di qualcosa già deciso: meglio prepari tutto io. Lui avrebbe dormito fino all’ultimo secondo utile.
+Mira lo guardò ancora un istante, come chi esegue qualcosa di già deciso. Sul display della sveglia, dal lato di lui, brillava l’orario impostato: 5:45.
 
 Si mosse con cautela, scivolando fuori dal letto senza fare peso; quando i piedi toccarono il pavimento evitarono d’istinto il punto che avrebbe scricchiolato. Non accese la luce, non serviva.
 
@@ -30,6 +32,10 @@ Poi lo infilò nella borsa.
 Quella volta non controllò.
 
 Chiuse.
+
+Prese dal tavolo il cartoncino della busta e lo infilò nella tasca interna della giacca.
+
+Poi scrisse qualcosa su un foglio, la mano piegata sopra la carta come per non farsela leggere, e tornò in camera. Lo lasciò piegato in due sul comodino di Vince, nel punto dove lui posava le cose la sera.
 
 —
 
@@ -71,11 +77,11 @@ Mira accennò appena con il capo, come se la cosa fosse prevista; il finestrino 
 
 Nello specchietto, il checkpoint si richiuse alle sue spalle come se non fosse mai esistito.
 
-Rallentò, non per incertezza ma perché sapeva di essere arrivata.
+Rallentò, non per incertezza: come chi sa di essere arrivato.
 
 Il pozzo, perfettamente circolare, incassato nel suolo come un taglio netto aperto nella pelle del mondo.
 
-Mira parcheggiò la City Car rossa a distanza da una vettura grigio scuro che non conosceva, e spense il motore. Restò seduta qualche secondo con le mani sul volante, poi si voltò verso la borsa.
+Mira parcheggiò la Citi Car rossa a distanza da una vettura grigio scuro che non conosceva, e spense il motore. Restò seduta qualche secondo con le mani sul volante, poi si voltò verso la borsa.
 
 La aprì e controllò tutto con la stessa precisione di prima.
 
