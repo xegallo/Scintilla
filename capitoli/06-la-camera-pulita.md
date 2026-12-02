@@ -1,17 +1,19 @@
 <etichetta>Capitolo 6</etichetta>
 # La camera pulita
 
+**\[015·02 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+04 12:20–12:58\]**
+
 Le strutture erano intatte, sorprendentemente stabili, come se il tempo avesse deciso di ignorarle del tutto, lasciandole sospese in una specie di eternità silenziosa in cui nulla sembrava consumarsi davvero.
 
 Le pareti curve e bianche continuavano a sembrare vive, lucide come gusci d’uovo appena levigati, e avevano una freddezza così assoluta da non restituire neppure il vapore del respiro; la luce artificiale scivolava su quelle superfici senza trovare appigli, diffondendosi in modo uniforme e cancellando ogni ombra.
 
-L’aria aveva un odore preciso.
+Il registro ambientale riportava i valori di sempre.
 
-Metallo secco.
+Ozono. Metallo. Nessuna variazione.
 
-Una nota sottile, quasi invisibile, che Mira ormai riconosceva subito, e che con il passare dei giorni aveva iniziato ad associare a qualcosa di più grande della stanza stessa, qualcosa che somigliava all’eternità.
+Gli stessi valori che, con il passare dei giorni, Mira sembrava aver iniziato ad associare a qualcosa di più grande della stanza stessa, qualcosa che somigliava all’eternità.
 
-Camminava lentamente lungo il corridoio, con una mano appoggiata al ventre gonfio, sentendo sotto le dita il peso vivo del bambino mentre ogni passo si spegneva subito nel pavimento lucido, assorbito dalla superficie liscia come se il luogo avesse deciso di cancellare qualsiasi traccia di presenza umana.
+Camminava lentamente lungo il corridoio, con una mano appoggiata al ventre gonfio, mentre ogni passo si spegneva subito nel pavimento lucido, assorbito dalla superficie liscia come se il luogo avesse deciso di cancellare qualsiasi traccia di presenza umana.
 
 Il rumore dei suoi movimenti non durava mai più di un istante.
 
@@ -29,7 +31,7 @@ Mentre avanzava lentamente lungo il corridoio, Mira si rese conto ancora una vol
 
 Perché lì dentro non c’erano ombre.
 
-E dove non esistono ombre, pensò con una strana sensazione di freddo sotto la pelle, non esiste neppure il disordine necessario perché qualcosa possa davvero vivere.
+E dove non esistono ombre, sembrava pensare, non esiste neppure il disordine necessario perché qualcosa possa davvero vivere.
 
 Alle sue spalle, il tecnico prendeva appunti su un terminale portatile con una concentrazione silenziosa che sembrava escludere tutto il resto della stanza, e mentre le dita scorrevano sullo schermo con piccoli tocchi regolari, Mira si accorse che quell’uomo — se davvero era il termine giusto — non produceva quasi alcun segno della propria presenza.
 
@@ -41,19 +43,15 @@ Non si muoveva più del necessario.
 
 L’unico suono che tradiva la sua esistenza era il ticchettio sporadico delle dita sul terminale, un ritmo breve e discreto che si dissolveva subito nell’aria sterile del corridoio, mentre gli occhi restavano fissi sullo schermo come se la realtà intorno avesse un’importanza secondaria.
 
-Mira sentì scivolare lungo la schiena un brivido sottile.
+Le spalle di Mira si irrigidirono appena.
 
-*Quando ne ho bisogno compare sempre senza chiamarlo,* pensò, mentre continuava a camminare lentamente lungo il corridoio bianco.
-
-*È come se sapesse già cosa sto per fare.*
-
-*Come se stesse guardando ogni cosa prima ancora che io decida di farla.*
+Sembrava che lui comparisse sempre senza essere chiamato. Come se sapesse già che cosa lei stava per fare. Come se guardasse ogni cosa prima ancora che lei decidesse di farla.
 
 Provò a osservarlo con maggiore attenzione, cercando qualcosa che potesse restituirgli una dimensione più umana, ma la sua età rimaneva difficile da definire: sembrava giovane, eppure non era chiaro da quale dettaglio derivasse quella impressione, perché il volto era troppo pulito, troppo regolare, privo di qualsiasi piega espressiva che potesse suggerire stanchezza, ironia o distrazione.
 
 Aveva l’aria di uno studente diligente, uno di quelli che cercano di apparire efficienti anche quando nessuno li osserva, e proprio quella compostezza impeccabile contribuiva a renderlo vagamente irreale.
 
-Mira si chiese, con una curiosità che aveva qualcosa di inquieto, se quell’uomo possedesse davvero un nome.
+Mira sembrava chiedersi, con una curiosità che aveva qualcosa di inquieto, se quell’uomo possedesse davvero un nome.
 
 O se la sua identità fosse stata semplicemente assegnata insieme al compito che stava svolgendo.
 
@@ -109,7 +107,7 @@ Ipnotico.
 
 Qualcosa che si insinuava nell’orecchio senza chiedere attenzione e che, proprio per questo, diventava impossibile ignorare.
 
-Mira sentì una tensione improvvisa nelle spalle e si strinse le braccia attorno al ventre, come se il gesto potesse creare una barriera invisibile tra il suo corpo e quella macchina silenziosa.
+Le spalle di Mira si tesero d’improvviso e lei si strinse le braccia attorno al ventre, come se il gesto potesse creare una barriera invisibile tra il suo corpo e quella macchina silenziosa.
 
 «È lì che nascerà?» chiese, senza staccare gli occhi dalla capsula.
 
@@ -123,11 +121,9 @@ Mira distolse lo sguardo.
 
 Si avvicinò lentamente alla parete opposta e posò una mano sulla superficie bianca.
 
-Non restituiva calore.
+Il pannello registrò il contatto, senza variazioni di temperatura.
 
-Non vibrava.
-
-Sotto il palmo c’era soltanto quella levigatezza assoluta, una pelle artificiale troppo liscia per sembrare vera e troppo perfettamente simmetrica per ricordare qualcosa di umano.
+Sotto il palmo, soltanto quella levigatezza assoluta, una pelle artificiale troppo liscia per sembrare vera e troppo perfettamente simmetrica per ricordare qualcosa di umano.
 
 Per un attimo rimase immobile, poi alzò lo sguardo verso il riflesso opaco che la parete restituiva.
 
@@ -181,7 +177,7 @@ Il tecnico non sollevò lo sguardo dal proprio schermo.
 
 Le dita si muovevano rapide sul terminale, controllando dati invisibili con una sicurezza che faceva pensare che quella risposta fosse già pronta prima ancora che lei formulasse la domanda.
 
-«L’Arca è un sistema sigillato,» disse con il suo tono neutro. «Quando il protocollo di chiusura viene completato, nessun flusso dati esterno può entrare o uscire.»
+«L’Arca è in protocollo Air-Gap,» disse con il suo tono neutro. «Dalla chiusura, nessun flusso dati esterno può entrare o uscire.»
 
 Mira lo fissò con attenzione.
 
@@ -191,7 +187,7 @@ Mira lo fissò con attenzione.
 
 La pausa che seguì fu breve ma densa.
 
-«Non è previsto accesso a reti esterne fino alla riapertura dei canali.»
+«I messaggi in arrivo restano in quarantena. Vengono rilasciati a lotti, al termine dell’isolamento.»
 
 Il tecnico smise di digitare e sollevò finalmente lo sguardo.
 
