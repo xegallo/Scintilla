@@ -69,6 +69,10 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 11 | la lavanda sentita dall'«io»: «a me era parsa gradevole»; il «sentore freddo di ozono» | il tecnico ha un gusto personale | l'unico corpo che sente nel libro; prima metà della chiave del cap. 21 | nel testo |
 | 11 | «Raccomandazione del sistema: accelerazione della procedura di stasi» | il tecnico registra la proposta automatica | Ka-Vin trascrive una raccomandazione vecchia di secoli | nel testo (v4) |
 
+| 12 | «Il mio Air-Gap» (vlog) | Vince riconosce il protocollo che blocca le porte | il protocollo che nel cap. 6 trattiene i messaggi in quarantena è suo: anche il ritardo del suo ultimo messaggio nasce da lì | nel testo (v4) |
+
+**Cap. 12, esito dei test:** coerenza sì (intestazione `017·04` 11:31–12:04, contatore `06:28:14`, «Sei ore e mezza», Miller → Matthews, bracciale di metallo brunito); occhio esterno sì; regola dei sensi via vlog; ironia sulla regola scritta da Vince ridotta a «Il mio Air-Gap».
+
 **Cap. 11, esito dei test:** coerenza sì (chiusi gli errori «il soggetto femminile la signora», «il palliativo aveva funzionato», «Stasi raccomandata dall'io»; «ospite» → «Signora»; Sintesi-44 uniforme); occhio esterno sì; cartoline: cinque.
 
 **Cap. 10, esito dei test:** coerenza sì (intestazione `017·03` 08:34–10:41; 0.7 MI ≈ 1200 yarde); occhio esterno sì; regola dei sensi: odori, febbre e bruciore passano dal vlog di Vince (regola dell'autore: in T1 tutto passa dal vlog).
