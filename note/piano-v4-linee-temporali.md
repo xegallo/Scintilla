@@ -95,6 +95,13 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 18 | la nicchia numero 1 «già sigillata» | un altro residente | Vance, entrato in stasi il giorno prima (cap. 13): lo scarto e il premio uno accanto all'altro | nel testo |
 | 18 | «Il calendario interno segna l'Anno Zero» | il calendario dell'Arca | i cicli 0.x di Abbaglio | nel testo |
 
+| 19 | `[VERSATO AL FONDO: HON-Σ12-017]`, ultima riga | codice di sistema | il nastro che Ka-Vin copierà (Verbale TVL-007): schiaffo anticipato per il lettore di Abbaglio | nel testo (v4) |
+| 19 | «Ti amo,» sussurrò, a nessuno — e muore nella scena dopo | addio | la Regola d'Oro del cap. 17 («Mai dire ti amo nel terzo atto») | nel testo (v4) |
+| 19 | «passarono accanto al corpo dell'Architetto» (maiuscola) | enfasi del narratore | Ka-Vin venera l'uomo che la folla ignora | nel testo |
+| 19 | «SINCRONIZZAZIONE CONTINUA SERVER L-022» | Vince vuole lasciare una traccia | è così che il nastro arriva a Ka-Vin | nel testo |
+
+**Cap. 19, esito dei test:** coerenza sì (intestazione `017·07` 17:51–17:58; Citi Car lontana accanto al pozzo, Vince oltre il blocco; bracciale brunito; titolo «Lead Architect»; ironia sulla regola ridotta alla risata su «Zero Trust»); occhio esterno sì per il lettore comune; cartoline: quattro.
+
 **Cap. 18, esito dei test:** coerenza sì (intestazione `015·05` G+31 16:02–16:31; regola dei sensi; «il caos di fuori» in bocca a Mira; lo stoccaggio prima della scena dell'«io», che chiude la finestra sulla stanza vuota); occhio esterno sì (niente dice che Vince sia morto da settimane); cartoline: quattro.
 
 **Cap. 17, esito dei test:** coerenza sì (quarantena; «un'ora dopo di me»; «lasciato addormentato»; colpa di Mira; via le telefonate e il bracciale «nero» «sempre» su Vader); occhio esterno sì; regola dei sensi: i pensieri di Mira detti alla stanza; la Regola d'Oro resta, con la voce di lei.

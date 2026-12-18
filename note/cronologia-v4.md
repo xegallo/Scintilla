@@ -133,7 +133,7 @@ Nuove rispetto alla scheda v2 e al piano.
 | 4 (fatto) | Mira parte senza biglietto e senza il cartoncino | lascia il biglietto sul comodino; porta il cartoncino del cap. 3; il respiro pesante di Vince lo attribuisce allo Champagne |
 | 5 (fatto) | «la lettera che Vince le aveva consegnato»; il ricordo della conversazione | diventa il cartoncino; il ricordo si riduce a un'eco (la scena ora è nel cap. 3) |
 | 14 (fatto) | Vince estrae «la busta sigillata» e ne strappa il lembo | la busta è già aperta dal cap. 3: ne tira fuori l'ordine di assegnazione |
-| 19 | il corpo di Vince giace «a poca distanza dalla City Car rossa di Mira», ma l'auto di Mira è parcheggiata al pozzo, oltre il checkpoint, e Vince muore al checkpoint a un chilometro dall'Arca | da risolvere al cap. 19: salvare l'immagine (per esempio, il checkpoint del cap. 19 è quello che Mira ha superato nel cap. 4, e l'auto si vede in fondo, oltre la barriera); grafia «Citi Car» |
+| 19 (fatto) | il corpo di Vince giace «a poca distanza dalla City Car rossa di Mira», ma l'auto di Mira è parcheggiata al pozzo, oltre il checkpoint, e Vince muore al checkpoint a un chilometro dall'Arca | da risolvere al cap. 19: salvare l'immagine (per esempio, il checkpoint del cap. 19 è quello che Mira ha superato nel cap. 4, e l'auto si vede in fondo, oltre la barriera); grafia «Citi Car» |
 | 20 | «ARCHIVISTA SETTORE STORICO», «CICLO 1.45.07» | «Custode Novizio – Laboratorio di Analisi Primaria», «Ciclo 1.44.20» |
 
 ## Decisioni aperte emerse
