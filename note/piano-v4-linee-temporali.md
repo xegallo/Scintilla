@@ -100,6 +100,12 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 19 | «passarono accanto al corpo dell'Architetto» (maiuscola) | enfasi del narratore | Ka-Vin venera l'uomo che la folla ignora | nel testo |
 | 19 | «SINCRONIZZAZIONE CONTINUA SERVER L-022» | Vince vuole lasciare una traccia | è così che il nastro arriva a Ka-Vin | nel testo |
 
+| 20 | intestazione «KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA – CICLO 1.44.20» e, subito sotto, il contatore fermo `[T: 17:56:12]` | — (capitolo della rivelazione) | prima metà della chiave: i `[T:]` dei capp. 7 e 11 erano tempi di riproduzione | nel testo (v4) |
+| 20 | «mentendo al mio stesso supervisore, la Signora» | — | ribalta capp. 7, 11, 16: la Signora non era Mira | nel testo (v4) |
+| 20 | `015·00` (Vance nella sala di stasi) e `HON-Σ12-017 · seg. 07` nel reperto | — | le segnature di tutti i capitoli-reperto erano la catalogazione di Ka-Vin | nel testo (v4) |
+
+**Cap. 20, esito dei test:** coerenza sì (data 1.44.20, titolo canonico, «il giorno prima», fonte del volto di Vance, voce di Vance distinta da quella di Mi-Ran, reperto = timbro del cap. 19, «dizionario dell'Era Antica»; tagliato «Noi eravamo i figli del buio…»; verbale al presente); rivelazione in tre colpi mostrati: nome, contatore, Signora.
+
 **Cap. 19, esito dei test:** coerenza sì (intestazione `017·07` 17:51–17:58; Citi Car lontana accanto al pozzo, Vince oltre il blocco; bracciale brunito; titolo «Lead Architect»; ironia sulla regola ridotta alla risata su «Zero Trust»); occhio esterno sì per il lettore comune; cartoline: quattro.
 
 **Cap. 18, esito dei test:** coerenza sì (intestazione `015·05` G+31 16:02–16:31; regola dei sensi; «il caos di fuori» in bocca a Mira; lo stoccaggio prima della scena dell'«io», che chiude la finestra sulla stanza vuota); occhio esterno sì (niente dice che Vince sia morto da settimane); cartoline: quattro.
@@ -297,7 +303,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - **T1, T2, T3: la regola vale.** In T1 e T2 esiste solo ciò che un monitor restituisce (immagine, audio, dati); un odore esiste solo se un personaggio lo dice. In T3 Ka-Vin sente con il corpo.
 - **Effetto in più.** Il lettore ha tre registri: T0 caldo e pieno, T1 e T2 filtrati da uno schermo, T3 sensoriale ma freddo. Il passaggio da T0 a T2 nel cap. 4 diventa percepibile: Mira perde odori e sapori appena entra nella sua linea.
 - **Conseguenze da verificare.**
-  - **Cap. 13 (T0): onnisciente (deciso).** Cadono le intestazioni `[FONTE A: LOG OCCHIALI RA…]` e il presente dei log; il capitolo passa al passato remoto del narratore onnisciente, come i capp. 2 e 3. Il problema dei «gesti non registrabili» sparisce. Ka-Vin ha in mano una sola traccia audio con la battuta «Mi chiami Kevin» (cap. 20): lo scarto, la moglie, il bracciale buttato restano fatti che nessuno ha registrato interi. Da verificare nel cap. 20 che Ka-Vin citi solo quella frase e nient'altro del cap. 13.
+  - **Cap. 13 (T0): onnisciente (deciso).** Cadono le intestazioni `[FONTE A: LOG OCCHIALI RA…]` e il presente dei log; il capitolo passa al passato remoto del narratore onnisciente, come i capp. 2 e 3. Il problema dei «gesti non registrabili» sparisce. Ka-Vin ha in mano un solo frammento, la sorveglianza della sala di stasi (`015·00`), con il volto di Vance e la battuta «Mi chiami Kevin» (cap. 20): lo scarto, la moglie, il bracciale buttato restano fatti che nessuno ha registrato interi. Da verificare nel cap. 20 che Ka-Vin citi solo quella frase e nient'altro del cap. 13.
   - **Il narratore di T0 non usa mai il lessico di Ka-Vin** (cicli, tono clinico, Custodi visti dall'interno): altrimenti il lettore attento attribuisce anche T0 a Ka-Vin e la distinzione fra fatto, registrazione e interpretazione crolla.
   - **Cap. 4 (T2):** la lavanda, il tatto della borsa e la polvere sul cofano vanno ridotti a ciò che gli occhiali di Mira vedono o sentono.
   - **Cap. 3:** la scena nuova della sera (il piano della partenza) è T0, quindi onnisciente: può entrare nei pensieri di Mira.
@@ -327,7 +333,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 - [x] Chiave: contatore `[T:]` nel cap. 20, lavanda nel cap. 21.
 - [x] Regola dei sensi: T0 onnisciente e libero; in T1, T2 e T3 la regola vale.
 - [x] Data del cap. 20: Ciclo 1.44.20.
-- [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin resta solo la traccia audio di «Mi chiami Kevin».
+- [x] Cap. 13: onnisciente come il resto di T0; a Ka-Vin arriva solo un frammento della sorveglianza della sala di stasi dell'L-022 (segmento `015·00`, giorno prima del Sigillo): il volto di Vance e la battuta «Mi chiami Kevin» (precisato al cap. 20).
 - [x] Formato delle segnature d'archivio: approvato, vedi Fase 2 (numero breve `017·02`, aggancio nel cap. 16, segnatura intera `HON-Σ12-017` in fondo al cap. 19, giorni `G+0N` in T2).
 - [x] Geografia di Bedford, X-000 e L-022: verificata in `note/cronologia-v4.md`. Bedford, PA sta fra le due Arche (Washington a est, Pittsburgh a ovest): la partenza separata regge.
 - [x] Ora di chiusura dell'X-000: 18:00, come l'L-022. Contatore del cap. 12: `06:28:14` (ore 11:31:46).
