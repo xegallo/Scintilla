@@ -66,7 +66,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 2.6 | giovedì, **18:00** | **fuori scena:** la chiusura stagna | L-022 | — | — |
 | 2.7 | **G+04, 12:20–12:58** (segmento `015·02` = registro dell'intera giornata dalla mezzanotte: il contatore `[T: 12:47:03]` del cap. 7 coincide con l'ora) | il corridoio, il tecnico, la capsula, il diario, la richiesta di assistenza («nessun flusso dati esterno») | L-022 | sorveglianza, diario | 6 |
 | 2.7b | **G+09, 14:08** (registro `015·03`, guardato da Ka-Vin nel cap. 11) | la Sintesi-44 alla lavanda: Mira piange; il sistema raccomanda di accelerare la stasi | L-022 | sorveglianza | 11 (sul monitor) |
-| 2.8 | **settimane dopo**: fine della quarantena | il messaggio di Vince arriva nel primo lotto rilasciato | L-022 | sorveglianza | 17 |
+| 2.8 | **G+31, 10:14–10:41** (`015·04`): fine della quarantena | il messaggio di Vince arriva nel primo lotto rilasciato | L-022 | sorveglianza | 17 |
 | 2.9 | settimane dopo | il diario, la profezia | L-022 | diario | 18 |
 | 2.10 | settimane dopo | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
 
