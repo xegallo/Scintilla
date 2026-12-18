@@ -74,6 +74,10 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 13 | il tecnico in divisa grigia, «ragazzo», chino col terminale (T0, onnisciente) | il tecnico dei capp. 5–6 | l'originale che Ka-Vin ripeterà senza saperlo | nel testo |
 | 13 | «mi chiami Kevin» | il capriccio di un miliardario | l'unica frase del capitolo che arriva fino a Ka-Vin (cap. 20): la sua origine | nel testo |
 
+| 14 | «Il mio log visivo ha appena registrato i tuoi dati e li sta archiviando nel buffer crittografato» | bluff di Vince | il log finirà davvero in un archivio, nelle mani di Ka-Vin | nel testo |
+
+**Cap. 14, esito dei test:** coerenza sì (tolto il corsivo; intestazione `017·05` 12:04–12:51; Matthews; la busta aperta nel cap. 3, dalla giacca; partenza per Pittsburgh alle 12:51); occhio esterno sì; regola dei sensi via vlog; l'ironia sullo Zero Trust detta una volta sola, da Matthews.
+
 **Cap. 13, esito dei test:** coerenza sì (riscritto onnisciente al passato, senza log; tre bracciali: chiuso l'errore «uno scarto, due bracciali»; «Autorizzazione: Livello 4»; «domani»; «giacca su misura»); occhio esterno sì; cartoline: T0, due semine.
 
 **Cap. 12, esito dei test:** coerenza sì (intestazione `017·04` 11:31–12:04, contatore `06:28:14`, «Sei ore e mezza», Miller → Matthews, bracciale di metallo brunito); occhio esterno sì; regola dei sensi via vlog; ironia sulla regola scritta da Vince ridotta a «Il mio Air-Gap».

@@ -44,7 +44,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 1.2 | **6:55–8:12** | in auto verso Washington sulla I-70; l'IA di bordo; il checkpoint che chiude chi esce | I-70 verso est | occhiali RA | 9 |
 | 1.3 | **08:34–10:41** | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (`017·03`, v4) | 10 |
 | 1.4 | **11:31:46** (contatore `06:28:14`, corretto in v4) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
-| 1.5 | *12:00–13:00* | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
+| 1.5 | **12:04–12:51** (`017·05`; alle 12:51 parte verso Pittsburgh) | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
 | 1.6 | *13:00–17:30* | **fuori scena:** il viaggio di circa 250 miglia verso Pittsburgh | I-70 ovest, Turnpike | — | — |
 | 1.7 | *~17:40* | il messaggio d'addio «fuori Pittsburgh»; la carica verso il checkpoint | strada per l'L-022 | occhiali RA, telecamera d'abitacolo per il volto | 15 |
 | 1.8 | **17:56** | il checkpoint, il finto arretramento, la morte; gli occhiali a terra | 1 km dall'L-022 | occhiali RA, poi inquadratura fissa | 19 |
@@ -132,7 +132,7 @@ Nuove rispetto alla scheda v2 e al piano.
 | 15 | «fuori Washington» | «fuori Pittsburgh» (deciso) |
 | 4 (fatto) | Mira parte senza biglietto e senza il cartoncino | lascia il biglietto sul comodino; porta il cartoncino del cap. 3; il respiro pesante di Vince lo attribuisce allo Champagne |
 | 5 (fatto) | «la lettera che Vince le aveva consegnato»; il ricordo della conversazione | diventa il cartoncino; il ricordo si riduce a un'eco (la scena ora è nel cap. 3) |
-| 14 | Vince estrae «la busta sigillata» e ne strappa il lembo | la busta è già aperta dal cap. 3: ne tira fuori l'ordine di assegnazione |
+| 14 (fatto) | Vince estrae «la busta sigillata» e ne strappa il lembo | la busta è già aperta dal cap. 3: ne tira fuori l'ordine di assegnazione |
 | 19 | il corpo di Vince giace «a poca distanza dalla City Car rossa di Mira», ma l'auto di Mira è parcheggiata al pozzo, oltre il checkpoint, e Vince muore al checkpoint a un chilometro dall'Arca | da risolvere al cap. 19: salvare l'immagine (per esempio, il checkpoint del cap. 19 è quello che Mira ha superato nel cap. 4, e l'auto si vede in fondo, oltre la barriera); grafia «Citi Car» |
 | 20 | «ARCHIVISTA SETTORE STORICO», «CICLO 1.45.07» | «Custode Novizio – Laboratorio di Analisi Primaria», «Ciclo 1.44.20» |
 
