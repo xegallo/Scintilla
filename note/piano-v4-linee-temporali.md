@@ -71,6 +71,11 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 | 12 | «Il mio Air-Gap» (vlog) | Vince riconosce il protocollo che blocca le porte | il protocollo che nel cap. 6 trattiene i messaggi in quarantena è suo: anche il ritardo del suo ultimo messaggio nasce da lì | nel testo (v4) |
 
+| 13 | il tecnico in divisa grigia, «ragazzo», chino col terminale (T0, onnisciente) | il tecnico dei capp. 5–6 | l'originale che Ka-Vin ripeterà senza saperlo | nel testo |
+| 13 | «mi chiami Kevin» | il capriccio di un miliardario | l'unica frase del capitolo che arriva fino a Ka-Vin (cap. 20): la sua origine | nel testo |
+
+**Cap. 13, esito dei test:** coerenza sì (riscritto onnisciente al passato, senza log; tre bracciali: chiuso l'errore «uno scarto, due bracciali»; «Autorizzazione: Livello 4»; «domani»; «giacca su misura»); occhio esterno sì; cartoline: T0, due semine.
+
 **Cap. 12, esito dei test:** coerenza sì (intestazione `017·04` 11:31–12:04, contatore `06:28:14`, «Sei ore e mezza», Miller → Matthews, bracciale di metallo brunito); occhio esterno sì; regola dei sensi via vlog; ironia sulla regola scritta da Vince ridotta a «Il mio Air-Gap».
 
 **Cap. 11, esito dei test:** coerenza sì (chiusi gli errori «il soggetto femminile la signora», «il palliativo aveva funzionato», «Stasi raccomandata dall'io»; «ospite» → «Signora»; Sintesi-44 uniforme); occhio esterno sì; cartoline: cinque.

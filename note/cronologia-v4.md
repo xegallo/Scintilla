@@ -124,8 +124,8 @@ Nuove rispetto alla scheda v2 e al piano.
 | --- | --- | --- |
 | 5 | Il piano concordato c'è già, ma come ricordo di Mira («Io devo fare una cosa, piccola… Ci vediamo più tardi nell'Arca»). Arriva dopo il cap. 4, quando il lettore ha già letto la partenza come un tradimento; e un ricordo in T2 viola la regola dei sensi (nessuna fonte registra i pensieri) | spostare la conversazione nella scena nuova del cap. 3 (T0, onnisciente) usando lo stesso dialogo; nel cap. 5 resta un'eco parlata o un gesto, non il flashback |
 | 4 ↔ 5 | Il respiro di Vince è «profondo, irregolare» nel cap. 4 e «lento e regolare» nel cap. 5 | tenere l'irregolare (è la febbre), e Mira lo attribuisce allo Champagne |
-| 13 | «uffici che tra qualche giorno saranno gusci vuoti»: il Sigillo è il giorno dopo | «che domani saranno gusci vuoti» |
-| 13 | Vance «lascia il motore acceso» e l'auto la ritrova Mira la mattina dopo | togliere «motore acceso» o tenerlo come dettaglio (un'auto elettrica accesa tutta la notte) |
+| 13 (fatto) | «uffici che tra qualche giorno saranno gusci vuoti»: il Sigillo è il giorno dopo | «che domani saranno gusci vuoti» |
+| 13 (fatto) | Vance «lascia il motore acceso» e l'auto la ritrova Mira la mattina dopo | togliere «motore acceso» o tenerlo come dettaglio (un'auto elettrica accesa tutta la notte) |
 | 3 ↔ 13 | Il Task 134 è approvato dopo la convocazione (riga «10:42», poi Task 134), ma Sterling lo cita come motivo della scelta | spostare l'approvazione del Task 134 prima del messaggio di Sterling, o al giorno prima |
 | 6 | «Non è previsto accesso a reti esterne fino alla riapertura dei canali»: esclude che il messaggio arrivi dopo settimane | «fino al termine della quarantena»: semina della quarantena e dell'Air-Gap |
 | 9 | L'intestazione dice «LOG: T1» | segnatura d'archivio (deciso) |
