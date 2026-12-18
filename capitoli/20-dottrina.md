@@ -1,15 +1,15 @@
 <etichetta>Capitolo 20</etichetta>
 # Dottrina
 
-L'aria all'interno della Cella di Decrittazione sapeva di ozono e polvere antica. Sullo schermo del mio terminale, l'ultimo fotogramma del file **\[CLOUD SYNC\]** pulsava, tingendo le pareti metalliche della stanza di un rosso denso e innaturale.
+L'aria all'interno della Cella di Decrittazione sapeva di ozono e polvere antica. Sullo schermo del mio terminale, l'ultimo fotogramma del segmento **017·07** pulsava, tingendo le pareti metalliche della stanza di un rosso denso e innaturale.
 
-Osservai quel velo scarlatto che copriva l'obiettivo per un tempo indefinito. Mi passai di nuovo la mano sullo zigomo, proprio nel punto in cui, poche ore prima, avevo avvertito l'inspiegabile anomalia del mio corpo: quella secrezione salina e calda scaturita dalla visione della destinataria ibernata. Ora la mia pelle era asciutta. Il mio battito cardiaco era tornato sotto la soglia di guardia. La logica aveva ripreso il controllo.
+Osservai quel velo scarlatto che copriva l'obiettivo per un tempo indefinito. Mi passai di nuovo la mano sullo zigomo, proprio nel punto in cui, il giorno prima, avevo avvertito l'inspiegabile anomalia del mio corpo: quella secrezione salina e calda scaturita dalla visione della destinataria ibernata. Ora la mia pelle era asciutta. Il mio battito cardiaco era tornato sotto la soglia di guardia. La logica aveva ripreso il controllo.
 
-Prima di procedere all'archiviazione, il sistema richiamò un frammento correlato, un log di origine prioritaria che aveva viaggiato sugli stessi canali crittografati .
+Prima di procedere all'archiviazione, il sistema richiamò un frammento correlato, un frammento della sorveglianza dell'L-022, segmento 015·00, datato al giorno prima del Sigillo .
 
 Sullo schermo apparve un volto.
 
-Era un uomo fermo davanti a una capsula medica, ripreso dai suoi stessi occhiali RA pochi istanti prima della stasi. Non era l'Architetto Marlow. Quest'uomo emanava un'autorità fredda, un controllo assoluto che sembrava ignorare il caos del mondo esterno . I suoi lineamenti erano nitidi, la mascella serrata in un'espressione di distaccata indifferenza.
+Era un uomo fermo davanti a una capsula medica, ripreso dalla telecamera della sala di stasi pochi istanti prima che il portello si chiudesse. Non era l'Architetto Marlow. Quest'uomo emanava un'autorità fredda, un controllo assoluto che sembrava ignorare il caos del mondo esterno . I suoi lineamenti erano nitidi, la mascella serrata in un'espressione di distaccata indifferenza.
 
 Mi fermai. Un glitch nel mio processore cognitivo mi costrinse a fissare quell'immagine più a lungo del previsto.
 
@@ -17,34 +17,34 @@ C'era qualcosa in quella fisionomia che mi risultava fastidiosamente familiare .
 
 *«Dimentichi i titoli, ragazzo. Da qui in poi, mi chiami Kevin»*.
 
-La voce nel log risuonò nella cella, limpida e priva di spigoli. Trattenni il respiro. Non era una certezza, ma una vibrazione sottile: quel nome, quel volto... sembravano pezzi di un puzzle di cui io ero l'incastro finale .
+La voce nel log risuonò nella cella, fredda e scandita. Trattenni il respiro. Non era una certezza, ma una vibrazione sottile: quel nome, quel volto... sembravano pezzi di un puzzle di cui io ero l'incastro finale .
 
 Scossi la testa, forzando il terminale a tornare al compito principale. Inserii i miei codici per stabilizzare la sessione.
 
-**\[UTENTE IDENTIFICATO: KA-VIN – ARCHIVISTA SETTORE STORICO\] \[DATA: CICLO 1.45.07\]**
+**\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\] \[DATA: CICLO 1.44.20\]**
 
-L'uomo nel video successivo, l'Architetto Marlow, apparteneva a un'era remota, un mondo distrutto dall'irrazionalità di cui noi avevamo ereditato soltanto le rovine . Noi eravamo i figli del buio e della disciplina . L'Arca in cui vivevamo non era un rifugio temporaneo, era tutto ciò che restava . E io avevo il compito di preservarne i testi sacri .
+Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato: **\[T: 17:56:12\]**.
 
-Iniziai a digitare il verbale per l'Alto Supervisore, allegando il nuovo frammento visivo appena estratto dai server sommersi .
+L'uomo nel video successivo, l'Architetto Marlow, apparteneva a un'era remota, un mondo distrutto dall'irrazionalità di cui noi avevamo ereditato soltanto le rovine .
 
-**REPERTO**: A-0046/Video (Log Sicurezza RA - Obiettivo a terra) **SOGGETTO**: Architetto V. Marlow (Creatore Livello 4) **ESITO**: Decesso volontario per trauma cinetico.
+Inizio a digitare il verbale per l'Alto Supervisore, allegando il nuovo frammento visivo appena estratto dai server sommersi .
+
+**REPERTO**: HON-Σ12-017 · seg. 07 (Log occhiali RA – obiettivo a terra) **SOGGETTO**: Architetto V. Marlow (Creatore Livello 4) **ESITO**: Decesso volontario per trauma cinetico.
 
 Fissai le parole che avevo appena scritto. *Decesso volontario*. Riavvolsi il video, guardando per la decima volta l'impatto. L'Architetto accelerava intenzionalmente contro la barriera di cemento. Si lanciava contro la morte. E la folla — un'orda caotica, sporca e priva di qualsiasi ordine logico — lo calpestava, ignorandolo.
 
 Cosa avevo appena visto? La mia mente, addestrata fin dalla nascita a riconoscere i pattern e a scartare le anomalie, faticava a elaborare l'assurdità di quegli eventi.
 
-Incrociai i dati con il file precedente, quello in cui la destinataria (Mira) distruggeva il suo alloggio e urlava contro le telecamere. Lei aveva detto che l'Architetto si era condannato "per un bracciale dimenticato sulla testa di un ridicolo bobble-head". Cercai la parola *bobble-head* nel dizionario pre-bellico. Nessun risultato logico. Probabilmente un antico idolo, un feticcio religioso o un manufatto di vitale importanza contenente i codici primari. L'Architetto doveva essere tornato indietro per proteggere quell'idolo, perdendo così il suo bracciale biometrico.
+Incrociai i dati con il file precedente, quello in cui la destinataria (Mira) distruggeva il suo alloggio e urlava contro le telecamere. Lei aveva detto che l'Architetto si era condannato "per un bracciale dimenticato sulla testa di un ridicolo bobble-head". Cercai la parola *bobble-head* nel dizionario dell’Era Antica. Nessun risultato logico. Probabilmente un antico idolo, un feticcio religioso o un manufatto di vitale importanza contenente i codici primari. L'Architetto doveva essere tornato indietro per proteggere quell'idolo, perdendo così il suo bracciale biometrico.
 
 E poi era arrivato al checkpoint. L'Architetto — colui che aveva disegnato i portelloni, che aveva scritto i firewall, che possedeva l'autorizzazione di Livello 4 — era stato respinto da un semplice soldato a causa del Protocollo Zero Trust. Avrebbe potuto usare la sua autorità. Avrebbe potuto aggirare il sistema. Avrebbe potuto implorare, o corrompere la guardia. Invece, aveva scelto di schiantarsi.
 
 Perché? Il mio addestramento mi suggeriva una sola via d'uscita logica. L'insegnamento supremo. L'Architetto si era immolato per lasciarci la Dottrina. Sapeva che se avesse violato la sua stessa regola, l'intero sistema sarebbe crollato.
 
-Digitai le parole richieste dalla forma, riempiendo il verbale con le uniche conclusioni che il sistema avrebbe accettato.
+Digito le parole richieste dalla forma, riempiendo il verbale con le uniche conclusioni che il sistema avrebbe accettato.
 
 <nota>
-
 **ANALISI COMPORTAMENTALE E CONCLUSIONE STORICA:** Il Creatore Marlow ha offerto il proprio corpo in sacrificio per dimostrare l'inviolabilità del Protocollo Zero Trust. Messo di fronte alla possibilità di corrompere le difese dell'Arca, ha preferito l'annientamento fisico. Il suo sangue, versato sul cemento, è il monito perenne contro l'Anomalia. La Regola è Assoluta. Nessuno è al di sopra del Sigillo.
-
 </nota>
 
 Chiusi il documento. Ma mentre la schermata di testo svaniva, la menzogna mi bruciò in gola.
@@ -60,11 +60,9 @@ E noi... noi avevamo fondato la nostra intera esistenza, per innumerevoli cicli,
 Selezionai il pacchetto dati completo. Il verbale ortodosso che avevo appena compilato, il video dell'Architetto, la stasi della donna. Tutto.
 
 <nota>
-
 **DESTINATARIO:** Alto Supervisore **CLASSE DI PRIORITÀ:** Assoluta.
-
 </nota>
 
-Premetti invio. Inoltrai il file mentendo al mio stesso Supervisore, nascondendomi dietro le parole che lei voleva leggere, ma per la prima volta nella mia vita non provai il conforto rassicurante del Protocollo.
+Premetti invio. Inoltrai il file mentendo al mio stesso supervisore, la Signora, nascondendomi dietro le parole che lei voleva leggere, ma per la prima volta nella mia vita non provai il conforto rassicurante del Protocollo.
 
 Guardai la barra di caricamento riempirsi silenziosa. Il mio battito cardiaco non era tornato regolare. L'anomalia era ancora lì, viva e pulsante. Per tutta la mia esistenza avevo creduto di essere parte di un meccanismo perfetto. Ma ora, fissando il buio della Cella, sentivo per la prima volta il freddo metallo delle mie catene.
