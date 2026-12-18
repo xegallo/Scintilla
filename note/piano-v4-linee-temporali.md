@@ -80,6 +80,15 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 15 | «L'ultimo sguardo di Vince Marlow che il mondo avrebbe mai registrato» | anticipazione del narratore | un archivista che conosce il nastro fino in fondo | nel testo |
 | 15 | intestazione `017·06` | contatore di file | il frammento che Ka-Vin classificherà nel cap. 16 | nel testo (v4) |
 
+| 16 | «la riproduzione del frammento 017·06» | il tecnico riguarda il file appena arrivato | l'archivista cataloga il nastro di Vince (stessa serie delle intestazioni) | nel testo (v4) |
+| 16 | «Mira: una stringa fonetica che non trova corrispondenza» | il tecnico non l'ha mai chiamata per nome | secoli dopo quel nome non esiste più | nel testo |
+| 16 | «La Signora non dovrebbe vedere questo materiale. Il suo stato richiede calma» | Mira incinta va protetta | la supervisore di Ka-Vin | nel testo |
+| 16 | «Avverto una variazione nel mio battito cardiaco» | il tecnico si commuove | l'unico corpo che sente | nel testo |
+| 16 | «Ai Creatori del nostro mondo chiuso», «cancellazione della nostra genesi» | culto dei costruttori dell'Arca | nasce la Dottrina dall'autorizzazione di Livello 4 | nel testo |
+| 16 | «Considerare l'Esterno un "posto sicuro"…» | delirio da ipossia | Ka-Vin fraintende: Vince parlava dell'Arca | nel testo |
+
+**Cap. 16, esito dei test:** coerenza sì; occhio esterno sì («Creatori» e «genesi» al massimo dell'intensità prevista a metà libro); cartoline: sei.
+
 **Cap. 15, esito dei test:** coerenza sì (intestazione `017·06` 17:38–17:44; «fuori Pittsburgh»; camera d'abitacolo per il volto; febbre 40.8); occhio esterno sì; regola dei sensi via vlog e via volto nella telecamera.
 
 **Cap. 14, esito dei test:** coerenza sì (tolto il corsivo; intestazione `017·05` 12:04–12:51; Matthews; la busta aperta nel cap. 3, dalla giacca; partenza per Pittsburgh alle 12:51); occhio esterno sì; regola dei sensi via vlog; l'ironia sullo Zero Trust detta una volta sola, da Matthews.
