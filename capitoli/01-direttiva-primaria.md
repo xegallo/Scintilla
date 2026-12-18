@@ -17,11 +17,11 @@ La presi. Il peso di quel materiale antico e la rigidità del sigillo sotto il m
 
 «La sua riassegnazione,» disse l'uomo. La voce era bassa, calibrata per non generare echi inutili, eppure densa di un potere che mi fece formicolare la base del collo. «Settore ARK\_L-022. Livello 1.»
 
-*Livello 1.* L'alloggio d'élite. Un incarico di tale portata per un operatore al primo ciclo effettivo era un onore incalcolabile, un privilegio che da solo giustificava ogni mia precedente fatica accademica. Deglutii a fatica, imponendomi di non mostrare alcuna flessione emotiva, concentrandomi solo sulla perfetta esecuzione della forma.
+*Livello 1.* L'alloggio d'élite. Un incarico di tale portata per un operatore alla sua prima assegnazione era un onore incalcolabile, un privilegio che da solo giustificava ogni mia precedente fatica accademica. Deglutii a fatica, imponendomi di non mostrare alcuna flessione emotiva, concentrandomi solo sulla perfetta esecuzione della forma.
 
 «Quali sono le direttive operative?» chiesi, con la voce più ferma che riuscii a trovare.
 
-«Allineamento e bonifica della rete di monitoraggio dell'alloggio primario,» rispose l'uomo, con un tono che possedeva la qualità definitiva di un algoritmo. «Dovrà azzerare i registri di sorveglianza, sanificare le cache dei terminali e ricalibrare i sensori biometrici del sistema a ciclo chiuso. La griglia di acquisizione dati deve essere garantita allo stato di perfezione iniziale.»
+«Allineamento e bonifica della rete di monitoraggio dell'alloggio primario,» rispose l'uomo, con un tono che possedeva la qualità definitiva di un algoritmo. «Dovrà prendere in carico i registri di sorveglianza, e poi azzerarli, sanificare le cache dei terminali e ricalibrare i sensori biometrici del sistema a ciclo chiuso. La griglia di acquisizione dati deve essere garantita allo stato di perfezione iniziale.»
 
 Feci un cenno di assenso, stringendo appena la busta. Un brivido di puro, devoto orgoglio mi scivolò lungo la spina dorsale. «Sarà eseguito secondo il manuale. Nessuna deviazione.»
 

@@ -1,94 +1,70 @@
 <etichetta>Capitolo 13</etichetta>
 # Scarto
 
-\[FONTE A: LOG OCCHIALI RA – UTENTE: VANCE\_K\_001\]
+Sterling era in piedi, le mani intrecciate, il corpo teso in una postura servile che non aveva mai mostrato ai tecnici di Livello 4. Vance lo guardava dall’alto, da una prospettiva di schiacciante superiorità.
 
-\[FONTE B: REGISTRO AMBIENTALE AUDIO – SETTORE COMANDO 01\]
+«Signor Vance, è un onore immenso. Tutto è pronto per lei e la sua famiglia nel settore ARK\_L-022.» Sterling estrasse un astuccio di velluto nero con tre bracciali di metallo brunito.
 
-\[STATO: DECRIPTATO – LIVELLO PRIORITÀ: ORIGINE\]
+Vance ne afferrò uno solo e lo fece scattare al polso con un suono secco.
 
-La visuale degli occhiali di Vance inquadra Sterling da una prospettiva di schiacciante superiorità . Il Direttore è in piedi, le mani intrecciate, il corpo teso in una postura servile che non ha mai mostrato ai tecnici di Livello 4 .
+«Prende solo il suo, signore?» La voce di Sterling tremava. «Sua moglie, sua figlia… il contratto di finanziamento prevede la protezione totale.»
 
-«Signor Vance, è un onore immenso. Tutto è pronto per lei e la sua famiglia nel settore ARK\_L-022». Sterling estrae un astuccio di velluto nero contenente due bracciali di metallo brunito .
+Vance si sistemò il bavero della giacca, dove la spilla dorata a forma di “L” catturava la luce in un bagliore accecante.
 
-Vance ne afferra uno solo, facendolo scattare al polso con un suono secco .
+«Il divorzio è diventato esecutivo stamattina,» rispose con una freddezza che tagliava l’aria. «Non ho intenzione di condividere l’eternità con delle passività legali. Resteranno fuori.»
 
-«Prende solo il suo, Signore?» La voce di Sterling trema nel registro ambientale. «Sua moglie... il contratto di finanziamento prevede la protezione totale».
+Sterling sbiancò, fissando i due bracciali rimasti sul velluto. «Ma… signore. Sono due posti di Livello 1 già allocati. Non posso lasciarli vuoti, creerebbe un’anomalia nei log di occupazione…»
 
-Vance si sistema il bavero della giacca, dove la spilla dorata a forma di "L" cattura la luce, restituendo un bagliore accecante .
+Vance si avviò verso il portello pneumatico senza voltarsi. «Li butti nella spazzatura, Sterling. O ne faccia ciò che vuole. Mi sono stancato di questo rumore di fondo.»
 
-«Il divorzio è diventato esecutivo stamattina» risponde Vance con una freddezza che taglia l'aria. «Non ho intenzione di condividere l'eternità con delle passività legali. Resteranno fuori».
+Il portello si richiuse e isolò Sterling nel silenzio dell’ufficio. Per diversi secondi si sentì soltanto il suo respiro, affannato, rapido.
 
-Sterling sbianca, fissando il bracciale rimasto sul vassoio. «Ma... Signore. È un posto di Livello 1 già allocato. Non posso lasciarlo vuoto, creerebbe un'anomalia nei log di occupazione...»
+«Non posso farlo,» sussurrò, la voce ridotta a un rantolo. La sedia stridette sul polimero. «Se il Collegio vede un vuoto contabile nel Livello 1, rischio il mio, di posto.»
 
-Vance si avvia verso il portello pneumatico senza voltarsi . «Lo butti nella spazzatura, Sterling. O ne faccia ciò che vuole. Mi sono stancato di questo rumore di fondo».
-
-\[FONTE A: FINE LOG – UTENTE USCITO DALL'AMBIENTE\]
-
-\[FONTE B: AUDIO AMBIENTALE CONTINUA\]
-
-Il rumore del portello che si chiude isola Sterling nel silenzio dell'ufficio. Per diversi secondi, l'unico suono registrato è il suo respiro affannato, rapido.
-
-«Non posso farlo» sussurra Sterling, la voce ridotta a un rantolo granuloso. Si sente il rumore di una sedia che stride sul polimero. «Se il Collegio vede un vuoto contabile nel Livello 1, rischio il mio di posto».
-
-**\[LOG ATTIVITÀ TERMINALE: OVERRIDE BIOMETRICO IN CORSO – LIVELLO DIRETTORE\]**
-
-Sullo schermo compaiono le stringhe di codice che Sterling manipola freneticamente . Il Direttore apre la lista del "Personale Essenziale Non Residenziale" e fa scorrere migliaia di nomi con un colpo di cursore rapido e distratto. Chiude gli occhi per un istante e clicca a caso su un punto della griglia .
+Avviò l’override biometrico con le credenziali da Direttore. Aprì la lista del Personale Essenziale Non Residenziale e fece scorrere migliaia di nomi con un colpo di cursore rapido e distratto. Poi chiuse gli occhi per un istante e cliccò a caso su un punto della griglia.
 
 <nota>
-
 **Marlow, Vince** .
-
 </nota>
 
 <nota>
-
-**Stato**: Livello 4.
-
+**Autorizzazione**: Livello 4.
 </nota>
 
 <nota>
-
-**Ultimo Task Eseguito**: Task 134 – Test di stress sui sensori biometrici del Livello 1.
-
+**Ultimo task eseguito**: Task 134 – Test di stress sui sensori biometrici del Livello 1.
 </nota>
 
-Sterling non si ferma a leggere i dettagli del curriculum né conosce la mansione specifica dell'operatore. Copia e incolla semplicemente l'intestazione dell'ultima attività registrata nel campo delle motivazioni.
+Sterling non si fermò a leggere il curriculum, né sapeva che cosa facesse quell’uomo. Copiò l’intestazione dell’ultima attività registrata e la incollò nel campo delle motivazioni: «Premio straordinario per eccellenza operativa riscontrata durante l’esecuzione del Task 134. Riassegnazione urgente per garantire continuità del servizio.»
 
-**Nota di Sterling (inserita nel campo 'Giustificazione')**: "Premio straordinario per eccellenza operativa riscontrata durante l'esecuzione del Task 134. Riassegnazione urgente per garantire continuità del servizio".
+Poi richiuse l’astuccio di velluto con un clic secco.
 
-Si sente il clic secco dell'astuccio di velluto che viene richiuso.
+«Ecco fatto,» mormorò tra sé, cercando di ritrovare il suo tono di autorità. «Ora il buco è coperto. Nessuno cercherà Vance, se il suo posto è occupato da un eroe del lavoro.»
 
-«Ecco fatto» mormora Sterling tra sé, cercando di ritrovare il suo tono di autorità. «Ora il buco è coperto. Nessuno cercherà Vance se il suo posto è occupato da un eroe del lavoro».
+Sul terminale comparve la notifica: RIASSEGNAZIONE OPERATIVA – DESTINATARIO: V. MARLOW.
 
-**\[NOTIFICA DI SISTEMA GENERATA\]**
+Così lo scarto di un miliardario era appena diventato il premio di un architetto.
 
-**\[OGGETTO: RIASSEGNAZIONE OPERATIVA – DESTINATARIO: V. MARLOW\]** .
+—
 
-Sterling ha appena trasformato lo scarto di un miliardario nel "premio" per l'architetto
+Il mondo oltre il parabrezza blindato della sportiva era un flusso ordinato di luci e lamiere lucide. Era l’ora di punta, ma Vance correva nel senso opposto alla marea. Mentre migliaia di pendolari si riversavano compatti verso il cuore di Washington, incolonnati in un ronzio sommesso di motori elettrici per raggiungere uffici che domani sarebbero stati gusci vuoti, Vance premeva l’acceleratore.
 
-**\[LOG OCCHIALI RA – UTENTE: VANCE\_K\_001\]** **\[STATO: REGISTRAZIONE ATTIVA – LOCALITÀ: I-70 OVEST\]**
+I loro volti, intravisti per frazioni di secondo attraverso i finestrini delle corsie opposte, erano distesi, catturati dalla routine: sorseggiavano caffè da bicchieri di carta, parlavano ai vivavoce, controllavano le notifiche sui display. Erano del tutto ignari che la normalità sopra di loro stava per spezzarsi. Vance li osservava con un distacco quasi chirurgico; per lui erano già residui di un’epoca terminata.
 
-Il mondo oltre il parabrezza blindato della vettura sportiva è un flusso ordinato di luci e lamiere lucide. È l’ora di punta, ma Vance corre nel senso opposto alla marea . Mentre migliaia di pendolari si riversano compatti verso il cuore di Washington, incolonnati in un ronzio sommesso di motori elettrici per raggiungere uffici che tra qualche giorno saranno gusci vuoti, Vance preme l’acceleratore .
+L’abitacolo era una bolla di silenzio pressurizzato, dove l’unico suono era il sibilo del motore. Sul display olografico, il percorso verso Pittsburgh era una linea azzurra sgombra, un corridoio privilegiato tracciato dai suoi codici di accesso prioritario.
 
-I loro volti, intravisti per frazioni di secondo attraverso i finestrini delle corsie opposte, sono distesi, catturati dalla routine: sorseggiano caffè da bicchieri di carta, parlano ai vivavoce, controllano le notifiche sui display . Sono assolutamente ignari che la normalità sopra di loro sta per spezzarsi . Vance li osserva con un distacco quasi chirurgico; per lui, sono già residui di un’epoca terminata .
+Davanti al pozzo circolare dell’ARK\_L-022 arrestò l’auto con un movimento fluido. Parcheggiò compostamente su un lato del piazzale, guardando l’immensa distesa di asfalto vuoto; per un istante si chiese perché avessero costruito un parcheggio così grande per lui solo. La carrozzeria color canna di fucile splendeva sotto la luce zenitale, senza una macchia di polvere.
 
-L’abitacolo della sportiva è una bolla di silenzio pressurizzato, dove l’unico suono è il sibilo del motore ad alte prestazioni. Sul display olografico, il percorso verso Pittsburgh è una linea azzurra sgombra, un corridoio privilegiato tracciato dai suoi codici di accesso prioritario .
+Scese senza neanche chiuderla, lasciando il motore acceso: era un oggetto che aveva esaurito la sua funzione, un guscio di lusso abbandonato sull’orlo del vecchio mondo.
 
-**\[VARIAZIONE LOCALITÀ: PERIMETRO ARK\_L-022 – PITTSBURGH\]**
+Attraversò la camera di compensazione con il passo di chi entra in una proprietà di cui detiene la maggioranza assoluta. Un tecnico in divisa grigia lo attendeva, il capo leggermente chino, il terminale già pronto per la sequenza di stasi.
 
-Vance arresta l'auto con un movimento fluido esattamente davanti all'imbocco del pozzo circolare. Parcheggia compostamente su un lato del piazzale, osservando l'immensa distesa di asfalto vuoto attorno a sé; per un istante, si chiede perché abbiano costruito un parcheggio così grande per lui solo. La carrozzeria color canna di fucile splende sotto la luce zenitale, priva di una singola macchia di polvere .
+«Signor Vance, è in anticipo. Dobbiamo ancora finalizzare i parametri del suo alloggio d’élite.»
 
-Scende dall'auto senza neanche chiuderla, lasciando il motore acceso; è un oggetto che ha esaurito la sua funzione, un guscio di lusso abbandonato sull'orlo del vecchio mondo.
+«Non mi interessa dei parametri,» tagliò corto Vance, sfilandosi la giacca su misura e lasciandola cadere sul pavimento di polimero bianco. «Voglio iniziare la procedura adesso. Il rumore fuori sta diventando fastidioso.»
 
-Attraversa la camera di compensazione con il passo di chi entra in una proprietà di cui detiene la maggioranza assoluta . Un tecnico in divisa grigia lo attende, il capo leggermente chino, il terminale già pronto per la sequenza di stasi .
+Si infilò la tuta bianca; il tessuto asettico gli aderì alla pelle come una membrana. Si stese nella capsula medica senza esitazione. Il gel polimerico si adattò all’istante al suo peso, mentre i bracci robotici scendevano con la precisione di un algoritmo.
 
-«Signor Vance, è in anticipo. Dobbiamo ancora finalizzare i parametri per il suo alloggio d'élite».
-
-«Non mi interessa dei parametri,» taglia corto Vance, sfilandosi la giacca dal taglio rigoroso e lasciandola cadere sul pavimento di polimero bianco . «Voglio iniziare la procedura adesso. Il rumore fuori sta diventando fastidioso».
-
-Si infila la tuta bianca, sentendo il tessuto asettico aderire alla pelle come una membrana funzionale . Si stende sulla capsula medica senza esitazione. Il gel polimerico si adatta istantaneamente al suo peso, mentre i bracci robotici scendono con la precisione di un algoritmo.
-
-Il portello di vetro inizia a scivolare sopra di lui, sigillando il suo impero silenzioso. Vance guarda il tecnico un'ultima volta attraverso il riflesso della luce fredda.
+Il portello di vetro cominciò a scivolare sopra di lui, sigillando il suo impero silenzioso. Vance guardò il tecnico un’ultima volta attraverso il riflesso della luce fredda.
 
 «Dimentichi i titoli, ragazzo. Da qui in poi, **mi chiami Kevin**».

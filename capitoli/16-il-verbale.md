@@ -1,7 +1,7 @@
 <etichetta>Capitolo 16</etichetta>
 # Il verbale
 
-La luce del terminale è l'unica concessione visiva in una stanza progettata per la perfetta concentrazione. Osservo lo schermo. È la quarta volta che lascio scorrere la riproduzione del frammento.
+La luce del terminale è l'unica concessione visiva in una stanza progettata per la perfetta concentrazione. Osservo lo schermo. È la quarta volta che lascio scorrere la riproduzione del frammento 017·06.
 
 L'uomo nell'abitacolo sta morendo. I dati biometrici in sovrimpressione, inviati dal suo stesso dispositivo, sono inequivocabili: tossicità acuta, ipossia, aritmia grave.
 

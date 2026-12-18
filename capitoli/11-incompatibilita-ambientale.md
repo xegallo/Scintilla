@@ -1,9 +1,9 @@
 <etichetta>Capitolo 11</etichetta>
 # Incompatibilità Ambientale
 
-Il registro di sorveglianza dell'alloggio primario si aprì sul mio terminale senza emettere alcun suono.
+Il registro di sorveglianza 015·03 dell'alloggio primario si aprì sul mio terminale senza emettere alcun suono.
 
-Sullo schermo, il flusso video proiettava la geometria impeccabile della stanza. Al centro dell'inquadratura, il soggetto femminile la signora mostrava evidenti segnali di incompatibilità con l'ecosistema dell'Arca.
+Sullo schermo, il flusso video proiettava la geometria impeccabile della stanza. Al centro dell'inquadratura, il soggetto femminile, la signora, mostrava evidenti segnali di incompatibilità con l'ecosistema dell'Arca.
 
 Non stava usufruendo di nessuno dei comfort a sua disposizione. Non era distesa sul letto termoregolato, né stava consumando la razione nutrizionale depositata dal distributore a parete. La sua andatura tracciava un ovale irregolare e continuo sul pavimento lucido. I suoi capelli rossi erano sciolti, disordinati, una macchia di caos visivo contro il bianco ottico delle paratie.
 
@@ -11,9 +11,9 @@ Osservai i grafici biometrici in sovrimpressione. I dati restituivano un quadro 
 
 Il sistema automatizzato dell'Arca, programmato per preservare l'integrità biologica dei suoi occupanti, registrò l'anomalia.
 
-Sul lato sinistro del mio monitor, una stringa di codice verde scivolò in sovrimpressione, indicando l'intervento correttivo dell'Intelligenza Artificiale della stanza. Aprii il verbale di classificazione e trascrissi l'evento, mantenendo la precisione formale richiesta dal mio ruolo operativo.
+Sul lato sinistro del mio monitor, una stringa di codice verde scivolò in sovrimpressione, indicando l'intervento correttivo dell'Intelligenza Artificiale della stanza. Apro il verbale di classificazione e trascrivo l'evento, mantenendo la precisione formale richiesta dal mio ruolo operativo.
 
-Digitai: [T: 14:08:22] - Iniezione aroma dolce nell'aria dell'Arca (Sintesi-44). Scopo: terapeutico palliativo.
+Digito: \[T: 14:08:22\] - Iniezione aroma dolce nell'aria dell'Arca (Sintesi-44). Scopo: terapeutico palliativo.
 
 Dal soffitto invisibile della stanza, i diffusori rilasciarono il sedativo olfattivo.
 
@@ -25,11 +25,11 @@ La donna si bloccò al centro della stanza. Inspirò l'aria dolciastra e il suo 
 
 La donna portò le mani al viso. Le sue ginocchia cedettero, facendola scivolare lentamente contro la parete curva fino a sedersi sul pavimento perfetto e asettico. I sensori audio registrarono emissioni sonore sconnesse, spasmi respiratori umidi che il sistema faticava a catalogare.
 
-Piangeva. Il palliativo aveva funzionato i battiti erano scesi.
+Piangeva. Eppure, sul grafico, i battiti erano scesi.
 
 Rimasi immobile davanti al terminale per trenta secondi, osservando la sua figura rannicchiata. C'era un'illogicità di fondo nel comportamento organico che i protocolli dell'Arca non riuscivano a decodificare: la mente umana preferiva il tormento di un ricordo autentico alla pace di una simulazione perfetta.
 
-Compilai l'ultima riga del verbale. *Nota operativa: L'intervento palliativo risulta parzialmente inefficace. Il soggetto rifiuta il condizionamento di comfort. Si raccomanda accelerazione della procedura di stasi criogenica per prevenire danni biologici auto-indotti.*
+Compilo l'ultima riga del verbale. *Nota operativa: L'intervento palliativo risulta parzialmente inefficace. Il soggetto rifiuta il condizionamento di comfort. Raccomandazione del sistema: accelerazione della procedura di stasi criogenica per prevenire danni biologici auto-indotti.*
 
 Salvai il file nel server centrale. Il sistema aveva registrato un fallimento temporaneo, ma l'Arca, nel lungo periodo, avrebbe imparato a correggere anche quel difetto.
 
@@ -47,17 +47,17 @@ L'interazione iniziò senza alcuna formula di saluto. Attraverso indicazioni ver
 
 Abbassai lo sguardo sul mio terminale, richiamando i grafici di aerazione dell'alloggio.
 
-«I parametri di sistema riportano un'efficienza assoluta, Signora,» risposi, mantenendo il tono neutro e deferente prescritto per le interazioni. «Tuttavia, il sistema sta attualmente erogando il composto sintesi-44.»
+«I parametri di sistema riportano un'efficienza assoluta, Signora,» risposi, mantenendo il tono neutro e deferente prescritto per le interazioni. «Tuttavia, il sistema sta attualmente erogando il composto Sintesi-44.»
 
 Sollevai lo sguardo dallo schermo, pronto a rassicurarla. «Il Manuale Operativo, alla Sezione 8, prescrive l'erogazione di questo specifico aroma per la stabilizzazione dei parametri di stress neurale. È una procedura automatizzata, calcolata per ricreare una sensazione di familiarità e comfort.»
 
 La reazione della Signora fu di netto rifiuto. Senza alzare la voce, comunicò che non gradiva alcuna simulazione di familiarità. Con un gesto rigido della mano, ribadì che non necessitava di alcuna illusione di conforto e richiese che l'aria fosse riportata immediatamente al suo stato di vuoto sterile e assoluto.
 
-Non formulai altre obiezioni. L'autorità dell'ospite, espressa come rifiuto esplicito di un protocollo di comfort opzionale, superava le impostazioni di base.
+Non formulai altre obiezioni. L'autorità della Signora, espressa come rifiuto esplicito di un protocollo di comfort opzionale, superava le impostazioni di base.
 
 «Procedo con l'esclusione manuale del composto, Signora,» confermai, chinando appena il capo.
 
-Digitai il codice di override. Sullo schermo, la valvola di erogazione del sintesi-44 passò da verde a rossa. Il sistema di purificazione forzata si attivò con un lieve ronzio alle nostre spalle, aspirando l'aria della stanza attraverso i filtri ai carboni attivi.
+Digitai il codice di override. Sullo schermo, la valvola di erogazione della Sintesi-44 passò da verde a rossa. Il sistema di purificazione forzata si attivò con un lieve ronzio alle nostre spalle, aspirando l'aria della stanza attraverso i filtri ai carboni attivi.
 
 In meno di venti secondi, la dolcezza erbacea della lavanda svanì del tutto. Al suo posto tornò il profumo rassicurante e perfetto dell'Arca: un sentore freddo di ozono, filtri puliti e metallo levigato.
 
@@ -65,7 +65,7 @@ Osservai la Signora inspirare a fondo. I dati biometrici sul mio schermo registr
 
 «Lieto di aver ripristinato i parametri a lei graditi, Signora,» recitai a memoria, arretrando verso la porta.
 
-Uscii nel corridoio e la porta scivolò in posizione di chiusura, sigillandola all'interno. Mentre l'impianto di aerazione del settore ripuliva l'aria intorno a me, avvertii la dispersione degli ultimi residui di sintesi-44.
+Uscii nel corridoio e la porta scivolò in posizione di chiusura, sigillandola all'interno. Mentre l'impianto di aerazione del settore ripuliva l'aria intorno a me, avvertii la dispersione degli ultimi residui di Sintesi-44.
 
 I miei recettori registrarono la scomparsa del composto con una minuscola, illogica flessione cognitiva. Quell'anomalia terrosa e dolciastra, quell'impurità che la Signora aveva appena ordinato di cancellare, a me era parsa gradevole. Un'interferenza inaspettatamente piacevole nel nostro vuoto perfetto.
 

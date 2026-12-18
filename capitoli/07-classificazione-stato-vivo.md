@@ -85,7 +85,7 @@ Lo schermo mostrò una schermata iniziale.
 
 Testo visualizzato:
 
-**TRACCIA: CATEGORIA NON CLASSIFICATA**  **STATO: VIVO**
+**TRACCIA: CATEGORIA NON CLASSIFICATA** **STATO: VIVO**
 
 Rimasi fermo alcuni secondi a osservare l’indicazione.
 
@@ -101,7 +101,7 @@ L’interfaccia risulta già compilata.
 
 Campi visualizzati:
 
-Codice di accesso: **attivo**.  Protocollo: **osservazione passiva**.  Approvazione temporanea: **in attesa**.
+Codice di accesso: **attivo**. Protocollo: **osservazione passiva**. Approvazione temporanea: **in attesa**.
 
 Non risultano modifiche effettuate da me durante la sessione corrente.
 
@@ -121,7 +121,7 @@ Compare una figura umana.
 
 Soggetto: femminile.
 
-Condizione osservabile: gravidanza avanzata.
+Condizione osservabile: gravidanza evidente.
 
 Il soggetto si muove lungo un corridoio bianco con caratteristiche strutturali compatibili con quello attraversato in precedenza: pareti curve, superficie continua, assenza di elementi sporgenti.
 
@@ -137,7 +137,7 @@ Concentro l’attenzione sul volto del soggetto femminile visualizzato nel fluss
 
 La qualità dell’immagine è elevata. I dettagli risultano stabili e privi di distorsioni visibili. Sono distinguibili con chiarezza i tratti del viso, la postura e i movimenti del corpo.
 
-Il soggetto appare in stato di gravidanza avanzata.
+Il soggetto appare in stato di gravidanza evidente.
 
 L’andatura rimane lenta e regolare. Non sono rilevate variazioni significative nell’espressione facciale durante l’osservazione.
 
@@ -155,7 +155,7 @@ La sequenza prosegue verso la conclusione.
 
 Nel video il soggetto si ferma nuovamente.
 
-Successivamente appoggia la mano su una parete del corridoio.
+Successivamente appoggia la mano su una parete della stanza.
 
 La posizione della parete corrisponde alla struttura presente nella stanza in cui mi trovo.
 
