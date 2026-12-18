@@ -149,6 +149,10 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 **Cap. 1, esito dei test:** coerenza sì; occhio esterno sì (tolto «primo ciclo effettivo», l'unico passo che rivelava l'epoca); cartoline: cinque.
 
+### Verifica finale (Fase 4, 18 dicembre 2026)
+
+Rilettura d'insieme dei 21 capitoli. **Nessuna frase prima del cap. 20 rende la verità l'unica lettura possibile**; i punti più forti (cap. 16 «concetti obsoleti», «la nostra genesi»; cap. 18 «i secoli necessari affinché l'Esterno tornasse abitabile») restano spiegabili in prima lettura: non aggiungerne altri. Inganno secondario senza violazioni. Corretti: orari (capp. 8, 10, 20), stagione (autunno, cap. 9), bracciale «sulla testa» (cap. 3), «disse lui» (cap. 3), ironia della regola tolta dal vlog del cap. 14, «signore» minuscolo (capp. 13, 14), camicia (cap. 8), Lum-Dat (capp. 8, 9, 14), residui di pensieri diretti e corsivi narrativi (capp. 4, 5, 6, 9, 12). Lasciati: l'intestazione del cap. 6 come estratto; il «solo per sicurezza» di Mi-Ran fuori scena.
+
 ## Le quattro linee (nuova definizione)
 
 Rispetto alla v2 cambia il criterio: le linee si dividono per **personaggio**, non più per luogo.

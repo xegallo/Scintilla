@@ -42,7 +42,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | --- | --- | --- | --- | --- | --- |
 | 1.1 | **6:13–6:52** | si sveglia in ritardo con la febbre; alle 6:21 legge il biglietto di Mira (scritto in v4); il piano in tre fasi | casa, Bedford | occhiali RA, vlog | 8 |
 | 1.2 | **6:55–8:12** | in auto verso Washington sulla I-70; l'IA di bordo; il checkpoint che chiude chi esce | I-70 verso est | occhiali RA | 9 |
-| 1.3 | **08:34–10:41** | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (`017·03`, v4) | 10 |
+| 1.3 | **09:31–11:12** (corretto nella verifica: circa 140 miglia da Bedford in due ore e mezza) | il blocco di lamiere, il supermercato, le 1200 yarde a piedi verso il Campidoglio | Washington | occhiali RA (`017·03`, v4) | 10 |
 | 1.4 | **11:31:46** (contatore `06:28:14`, corretto in v4) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
 | 1.5 | **12:04–12:51** (`017·05`; alle 12:51 parte verso Pittsburgh) | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
 | 1.6 | *13:00–17:30* | **fuori scena:** il viaggio di circa 250 miglia verso Pittsburgh | I-70 ovest, Turnpike | — | — |
@@ -68,7 +68,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 2.7b | **G+09, 14:08** (registro `015·03`, guardato da Ka-Vin nel cap. 11) | la Sintesi-44 alla lavanda: Mira piange; il sistema raccomanda di accelerare la stasi | L-022 | sorveglianza | 11 (sul monitor) |
 | 2.8 | **G+31, 10:14–10:41** (`015·04`): fine della quarantena | il messaggio di Vince arriva nel primo lotto rilasciato | L-022 | sorveglianza | 17 |
 | 2.9 | **G+31, 16:02–16:31** (`015·05`, diario `016`) | il diario, la profezia | L-022 | diario | 18 |
-| 2.10 | settimane dopo | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
+| 2.10 | **G+31**, subito dopo la criogenia | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
 
 **Ordine delle sveglie (deciso).** Mira si sveglia alle 4:45, prima della sveglia di lui puntata alle 5:45 («un'ora dopo di lei», come dice il cap. 17). Vince, con la febbre, non la sente e si sveglia alle 6:13: 28 minuti di ritardo sul piano. Mira arriva al pozzo verso le 6:45, cioè mentre Vince è ancora in casa a cercare i jeans. Il lettore attento che confronta i capp. 4–5 con il cap. 8 lo può ricostruire.
 
@@ -142,3 +142,10 @@ Nuove rispetto alla scheda v2 e al piano.
 - ~~Orari delle sveglie~~: Mira 4:45, sveglia di Vince 5:45 (deciso).
 - ~~Cicli dei capitoli T3~~: 1.44.14 (cap. 1), .15 (7), .16 (11), .17 (16), .19 (18). Tutta la vicenda di Ka-Vin in otto giorni. Nel testo compare solo la data del cap. 20 (deciso).
 - ~~Il passaggio di Vance da Bedford~~: si tace (deciso).
+
+## Verifica finale (Fase 4, 18 dicembre 2026)
+
+- **Stagione del Sigillo: autunno** (deciso). Buio alle 17:40 (capp. 15, 19); tolto il caldo estivo dal cap. 9.
+- Biglietto di Mira: «Sono partita alle cinque» (si sveglia alle 4:45).
+- Cap. 10: `017·03` alle 09:31–11:12.
+- Cap. 20: contatore fermo a `[T: 17:57:51]`, sul fotogramma del sangue (dopo lo schianto delle 17:56).
