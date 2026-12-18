@@ -23,7 +23,7 @@ Scossi la testa, forzando il terminale a tornare al compito principale. Inserii 
 
 **\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\] \[DATA: CICLO 1.44.20\]**
 
-Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato: **\[T: 17:56:12\]**.
+Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato: **\[T: 17:57:51\]**.
 
 L'uomo nel video successivo, l'Architetto Marlow, apparteneva a un'era remota, un mondo distrutto dall'irrazionalità di cui noi avevamo ereditato soltanto le rovine .
 
