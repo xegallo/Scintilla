@@ -209,7 +209,7 @@ Doveva estrarre il Lum-Dat, ma lo schermo divenne nero. *Blocco di sicurezza. In
 
 *45 secondi.*
 
-Senza pensarci, guidato solo dal panico e dalla memoria muscolare, allungò la destra e infilò il bracciale sul collo a molla di Darth Vader. La testolina di plastica nera iniziò a oscillare freneticamente sotto le luci rosse.
+Senza pensarci, guidato solo dal panico e dalla memoria muscolare, allungò la destra e infilò il bracciale sulla testa a molla di Darth Vader. La testolina di plastica nera iniziò a oscillare freneticamente sotto le luci rosse.
 
 Le sue dita volarono sui tasti. Digito la sequenza. *Invio.*
 
@@ -371,7 +371,7 @@ Era la sua stessa promessa, restituita.
 
 Mira abbassò gli occhi sulla bolletta: due linee che partivano dallo stesso punto e andavano in direzioni opposte. Rimase a lungo in silenzio. Poi appoggiò la mano sul ventre, e Vince capì che non stava rispondendo a lui.
 
-«Ci vediamo più tardi nell’Arca,» disse.
+«Ci vediamo più tardi nell’Arca,» disse lui.
 
 Uno starnuto lo piegò di nuovo in avanti.
 
