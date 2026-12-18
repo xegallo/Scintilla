@@ -19,7 +19,7 @@ Poi iniziò a riempirla.
 
 Seguiva le indicazioni di Vince senza esitazione apparente, ma ogni oggetto trovava posto secondo una logica precisa, quasi geometrica: nulla veniva infilato e basta, tutto veniva orientato, incastrato, disposto perché fosse raggiungibile al primo gesto.
 
-Quando ebbe finito, si fermò con le mani appoggiate ai bordi e lo sguardo fisso sul contenuto; ricontrollò tutto una prima volta con la mente, poi una seconda con la punta delle dita, sfiorando superfici, margini, chiusure.
+Quando ebbe finito, si fermò con le mani appoggiate ai bordi e lo sguardo fisso sul contenuto; ricontrollò tutto una prima volta con lo sguardo, poi una seconda con la punta delle dita, sfiorando superfici, margini, chiusure.
 
 Solo allora parve soddisfatta.
 
