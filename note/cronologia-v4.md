@@ -46,7 +46,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 1.4 | **11:31:46** (contatore `06:28:14`, corretto in v4) | la folla, il salvataggio di Matthews, le Porte di Colombo, l'Air-Gap, i soppressori | X-000, Campidoglio | occhiali RA | 12 |
 | 1.5 | **12:04–12:51** (`017·05`; alle 12:51 parte verso Pittsburgh) | «Lei non sa chi sono io»: il bluff con Matthews | X-000 | occhiali RA (cornice da aggiungere) | 14 |
 | 1.6 | *13:00–17:30* | **fuori scena:** il viaggio di circa 250 miglia verso Pittsburgh | I-70 ovest, Turnpike | — | — |
-| 1.7 | *~17:40* | il messaggio d'addio «fuori Pittsburgh»; la carica verso il checkpoint | strada per l'L-022 | occhiali RA, telecamera d'abitacolo per il volto | 15 |
+| 1.7 | **17:38–17:44** (`017·06`, camera d'abitacolo) | il messaggio d'addio «fuori Pittsburgh»; la carica verso il checkpoint | strada per l'L-022 | occhiali RA, telecamera d'abitacolo per il volto | 15 |
 | 1.8 | **17:56** | il checkpoint, il finto arretramento, la morte; gli occhiali a terra | 1 km dall'L-022 | occhiali RA, poi inquadratura fissa | 19 |
 
 **Calcoli da fare nel testo.**
