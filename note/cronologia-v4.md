@@ -67,7 +67,7 @@ Bedford è Bedford, Pennsylvania: la Espy House (capp. 2 e 3) è il quartier gen
 | 2.7 | **G+04, 12:20–12:58** (segmento `015·02` = registro dell'intera giornata dalla mezzanotte: il contatore `[T: 12:47:03]` del cap. 7 coincide con l'ora) | il corridoio, il tecnico, la capsula, il diario, la richiesta di assistenza («nessun flusso dati esterno») | L-022 | sorveglianza, diario | 6 |
 | 2.7b | **G+09, 14:08** (registro `015·03`, guardato da Ka-Vin nel cap. 11) | la Sintesi-44 alla lavanda: Mira piange; il sistema raccomanda di accelerare la stasi | L-022 | sorveglianza | 11 (sul monitor) |
 | 2.8 | **G+31, 10:14–10:41** (`015·04`): fine della quarantena | il messaggio di Vince arriva nel primo lotto rilasciato | L-022 | sorveglianza | 17 |
-| 2.9 | settimane dopo | il diario, la profezia | L-022 | diario | 18 |
+| 2.9 | **G+31, 16:02–16:31** (`015·05`, diario `016`) | il diario, la profezia | L-022 | diario | 18 |
 | 2.10 | settimane dopo | lo stoccaggio automatico | L-022 | sorveglianza | 18 |
 
 **Ordine delle sveglie (deciso).** Mira si sveglia alle 4:45, prima della sveglia di lui puntata alle 5:45 («un'ora dopo di lei», come dice il cap. 17). Vince, con la febbre, non la sente e si sveglia alle 6:13: 28 minuti di ritardo sul piano. Mira arriva al pozzo verso le 6:45, cioè mentre Vince è ancora in casa a cercare i jeans. Il lettore attento che confronta i capp. 4–5 con il cap. 8 lo può ricostruire.

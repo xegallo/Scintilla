@@ -90,6 +90,13 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 16–17 | la catena: nel cap. 16 il «tecnico» inoltra il video «alla Signora»; nel cap. 17 Mira lo riceve | il tecnico ha deciso, Mira ha ricevuto | Mira lo riceve per la fine della quarantena (`[QUARANTENA COMPLETATA – RILASCIO LOTTO 1/1]`); Ka-Vin lo inoltra a un'altra donna, secoli dopo | nel testo (v4) |
 | 17 | intestazione `015·04 … G+31` | ora del giorno nell'Arca | il trentunesimo giorno, contro le 17:44 del giorno zero (inganno secondario) | nel testo (v4) |
 
+| 18 | la lacrima «calda» dell'«io» («Un fluido salino. Caldo. Liquido in eccesso.») mentre Mira, sul nastro, non sente niente | il tecnico si commuove guardando Mira in diretta | l'unico corpo che sente; «Liquido in eccesso» è la stessa formula usata per le lacrime di Vince nel cap. 16 | nel testo |
+| 18 | il riflesso del suo volto nello schermo nero | il tecnico | Ka-Vin; specchio del riflesso di Mira nel cap. 6 | nel testo |
+| 18 | la nicchia numero 1 «già sigillata» | un altro residente | Vance, entrato in stasi il giorno prima (cap. 13): lo scarto e il premio uno accanto all'altro | nel testo |
+| 18 | «Il calendario interno segna l'Anno Zero» | il calendario dell'Arca | i cicli 0.x di Abbaglio | nel testo |
+
+**Cap. 18, esito dei test:** coerenza sì (intestazione `015·05` G+31 16:02–16:31; regola dei sensi; «il caos di fuori» in bocca a Mira; lo stoccaggio prima della scena dell'«io», che chiude la finestra sulla stanza vuota); occhio esterno sì (niente dice che Vince sia morto da settimane); cartoline: quattro.
+
 **Cap. 17, esito dei test:** coerenza sì (quarantena; «un'ora dopo di me»; «lasciato addormentato»; colpa di Mira; via le telefonate e il bracciale «nero» «sempre» su Vader); occhio esterno sì; regola dei sensi: i pensieri di Mira detti alla stanza; la Regola d'Oro resta, con la voce di lei.
 
 **Cap. 16, esito dei test:** coerenza sì; occhio esterno sì («Creatori» e «genesi» al massimo dell'intensità prevista a metà libro); cartoline: sei.
