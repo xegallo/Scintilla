@@ -7,15 +7,15 @@ Vince indietreggiò. Un passo, poi un altro. L'HUD dei suoi occhiali registrò i
 
 «Va bene. Va bene, sono oltre la linea rossa,» ansimò Vince, alzando le mani tremanti.
 
-\[Vlog\] «Non può finire così,» ansimò. «Le ho progettate io, queste difese. Ci dev’essere una fottuta backdoor.» Infilò una mano nella tasca interna della giacca ed estrasse il Lum-Dat.
+\[Vlog\] «Non può finire così,» ansimò. «Ci dev’essere una fottuta backdoor.» Infilò una mano nella tasca interna della giacca ed estrasse il Lum-Dat.
 
-Era una cosa piccola, nera, lunga quanto un dito. Non aveva connettori visibili né schermi, solo una superficie liscia ed estremamente densa. La sua forma era troppo regolare per essere scambiata per un oggetto comune. Quando Vince vi strinse le dita attorno, la linea di giuntura invisibile al centro del cilindro vibrò appena, riconoscendo la sua impronta biometrica di base. Era la sua chiave universale, il token di Livello 4 che fino a ieri gli aveva aperto ogni singola porta del Pentagono.
+Era una cosa piccola, nera, lunga quanto un dito. Non aveva connettori visibili né schermi, solo una superficie liscia ed estremamente densa. La sua forma era troppo regolare per essere scambiata per un oggetto comune. Quando Vince vi strinse le dita attorno, la linea di giuntura invisibile al centro vibrò appena, riconoscendo la sua impronta biometrica di base. Era la sua chiave universale, il token di Livello 4 che fino a ieri gli aveva aperto ogni singola porta del Pentagono.
 
 Si allungò oltre la linea gialla, prestando un'attenzione maniacale a non far scattare di nuovo le torrette, e premette la superficie liscia del Lum-Dat contro la piastra d'ottone dello scanner ausiliario. «Forza, agganciati,» mormorò.
 
 Il Lum-Dat vibrò di nuovo, ma in modo irregolare, aspro. L'HUD degli occhiali di Vince proiettò la diagnostica in un rosso accecante: \[ERRORE DI HANDSHAKE. CONNESSIONE RIFIUTATA. AIR-GAP ATTIVO\]
 
-Vince imprecò a denti stretti. Batté il cilindro nero contro il vetro antisfondamento, una, due volte. «Riconoscimi, pezzo di ferro inutile!» Niente. L'infrastruttura era staccata da ogni rete esterna. Sorda e cieca a tutto ciò che non fosse il bracciale.
+Vince imprecò a denti stretti. Batté il Lum-Dat contro il vetro antisfondamento, una, due volte. «Riconoscimi, pezzo di ferro inutile!» Niente. L'infrastruttura era staccata da ogni rete esterna. Sorda e cieca a tutto ciò che non fosse il bracciale.
 
 «Architetto, la smetta o sarò costretto a fare fuoco!» abbaiò Matthews.
 
@@ -35,7 +35,7 @@ Il silenzio calò pesantissimo sulla Zona Sterile. Le mastodontiche scene di Col
 
 Matthews deglutì. L'intimidazione aveva fatto breccia. Il soldato era terrorizzato dalle macchine, ma un Livello 4 incazzato era una minaccia altrettanto reale nella catena di comando.
 
-«Signore...» la voce di Matthews ora era difensiva, quasi supplichevole, la baldanza militare completamente schiacciata. «Mi creda. Mi minacci pure di corte marziale, mi faccia impiccare da Sterling, faccia quello che vuole. Ma è fisica, non è gerarchia. I registri analogici sono sigillati dentro. Se io, il mio comandante, o persino il Presidente degli Stati Uniti in persona toccassimo quel pannello senza un bracciale, i diffusori ci spappolerebbero tutti. Non c'è nessun override manuale dall'esterno. L'ha tolto lei stesso l'anno scorso.»
+«signore...» la voce di Matthews ora era difensiva, quasi supplichevole, la baldanza militare completamente schiacciata. «Mi creda. Mi minacci pure di corte marziale, mi faccia impiccare da Sterling, faccia quello che vuole. Ma è fisica, non è gerarchia. I registri analogici sono sigillati dentro. Se io, il mio comandante, o persino il Presidente degli Stati Uniti in persona toccassimo quel pannello senza un bracciale, i diffusori ci spappolerebbero tutti. Non c'è nessun override manuale dall'esterno. L'ha tolto lei stesso l'anno scorso.»
 
 Matthews fece una pausa, indicando con la canna del fucile la tasca in cui Vince aveva riposto il dispositivo nero.
 
