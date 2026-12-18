@@ -93,7 +93,7 @@ Il gesto era piccolo, ma preciso — poteva essere deferenza, oppure una forma d
 
 «Deve cambiarsi, signora, e consegnarmi la borsa.»
 
-*Mira provò ad obbiettare* alzando il dito indice, ma il grigio continuò «Non è possibile introdurre oggetti nell’Ark.»
+Mira provò ad obbiettare alzando il dito indice, ma il grigio continuò «Non è possibile introdurre oggetti nell’Ark.»
 
 L’uomo prese la borsa dalle sue mani. Dalla zip spuntava appena il nastro rosso del pacchetto.
 
@@ -129,7 +129,7 @@ Il fruscio della stoffa che scivolava via dalle spalle. Il leggero tonfo delle s
 
 Perfino il ritmo del suo respiro sembrava più forte, come se l’aria stessa dell’Arca ascoltasse.
 
-E mentre si cambiava sotto lo sguardo discreto dell’uomo grigio, Mira ebbe la sensazione netta che qualcosa della sua identità stesse rimanendo dentro quella borsa insieme ai vestiti, come se il mondo da cui proveniva fosse stato ridotto a pochi oggetti piegati con cura.
+E mentre si cambiava sotto lo sguardo discreto dell’uomo grigio, sembrava che qualcosa della sua identità stesse rimanendo dentro quella borsa insieme ai vestiti, come se il mondo da cui proveniva fosse stato ridotto a pochi oggetti piegati con cura.
 
 Non fece altre domande.
 
@@ -169,7 +169,7 @@ La parola cadde nella stanza con la stessa neutralità delle altre.
 
 Ma Mira non poté fare a meno di pensare che, nonostante tutto quel bianco, qualcosa di lei non fosse stato cancellato davvero.
 
-Mira lasciò vagare lo sguardo nella stanza finché non ritrovò la figura grigia dell’uomo che l’aveva accompagnata lì dentro, ma quando i loro occhi rischiarono di incrociarsi si rese conto improvvisamente di non sapere come rivolgersi a lui, e quella consapevolezza arrivò come una piccola fitta di imbarazzo che le attraversò lo stomaco.
+Mira lasciò vagare lo sguardo nella stanza finché non ritrovò la figura grigia dell’uomo che l’aveva accompagnata lì dentro, ma quando i loro occhi rischiarono di incrociarsi sembrò accorgersi di non sapere come rivolgersi a lui, e per un attimo abbassò gli occhi.
 
 Lui l’aveva chiamata *signora*.
 
