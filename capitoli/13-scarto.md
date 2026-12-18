@@ -7,13 +7,13 @@ Sterling era in piedi, le mani intrecciate, il corpo teso in una postura servile
 
 Vance ne afferrò uno solo e lo fece scattare al polso con un suono secco.
 
-«Prende solo il suo, Signore?» La voce di Sterling tremava. «Sua moglie, sua figlia… il contratto di finanziamento prevede la protezione totale.»
+«Prende solo il suo, signore?» La voce di Sterling tremava. «Sua moglie, sua figlia… il contratto di finanziamento prevede la protezione totale.»
 
 Vance si sistemò il bavero della giacca, dove la spilla dorata a forma di “L” catturava la luce in un bagliore accecante.
 
 «Il divorzio è diventato esecutivo stamattina,» rispose con una freddezza che tagliava l’aria. «Non ho intenzione di condividere l’eternità con delle passività legali. Resteranno fuori.»
 
-Sterling sbiancò, fissando i due bracciali rimasti sul velluto. «Ma… Signore. Sono due posti di Livello 1 già allocati. Non posso lasciarli vuoti, creerebbe un’anomalia nei log di occupazione…»
+Sterling sbiancò, fissando i due bracciali rimasti sul velluto. «Ma… signore. Sono due posti di Livello 1 già allocati. Non posso lasciarli vuoti, creerebbe un’anomalia nei log di occupazione…»
 
 Vance si avviò verso il portello pneumatico senza voltarsi. «Li butti nella spazzatura, Sterling. O ne faccia ciò che vuole. Mi sono stancato di questo rumore di fondo.»
 
