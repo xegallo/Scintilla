@@ -51,12 +51,12 @@ Matthews abbassò lentamente lo sguardo su Vince. Dietro la visiera del casco, i
 
 *«Caporale, abbassa quell'arma, sono io!»* gemette Vince.
 
-*«Architetto...» la voce di Matthews attraverso l'interfono del casco era spezzata, frenetica. L'occhio destro gli saettò in alto, verso l'arco di cemento sopra le Porte di Colombo.*
+«Architetto...» la voce di Matthews attraverso l'interfono del casco era spezzata, frenetica. L'occhio destro gli saettò in alto, verso l'arco di cemento sopra le Porte di Colombo.
 
-*Vince seguì il suo sguardo. Con un ronzio meccanico, le feritoie corazzate si stavano aprendo. I diffusori sonici a bassa frequenza e gli ugelli per i getti d'acqua ad altissima pressione stavano ruotando per inquadrarli. L'HUD degli occhiali di Vince riconobbe il pattern: Dispersione Attiva. Innesco imminente. Sapeva perfettamente cosa facevano. A cinquanta metri, disperdevano una rivolta. A due metri, il boato sonico ti spappolava le viscere e l'acqua ti spezzava la colonna vertebrale.*
+Vince seguì il suo sguardo. Con un ronzio meccanico, le feritoie corazzate si stavano aprendo. I diffusori sonici a bassa frequenza e gli ugelli per i getti d'acqua ad altissima pressione stavano ruotando per inquadrarli. L'HUD degli occhiali di Vince riconobbe il pattern: Dispersione Attiva. Innesco imminente. Sapeva perfettamente cosa facevano. A cinquanta metri, disperdevano una rivolta. A due metri, il boato sonico ti spappolava le viscere e l'acqua ti spezzava la colonna vertebrale.
 
-*«Il Livello Rosso ha armato i soppressori di folla,» ansimò Matthews, il panico evidente nella voce metallica. «Se non si allontana, il sistema ci classificherà entrambi come bersagli ostili e attiverà i flash stroboscopici e l'onda d'urto. Ci massacreranno, signore. E se il sistema mi declassa a complice, i miei stessi uomini avranno l'ordine di spararmi.»*
+«Il Livello Rosso ha armato i soppressori di folla,» ansimò Matthews, il panico evidente nella voce metallica. «Se non si allontana, il sistema ci classificherà entrambi come bersagli ostili e attiverà i flash stroboscopici e l'onda d'urto. Ci massacreranno, signore. E se il sistema mi declassa a complice, i miei stessi uomini avranno l'ordine di spararmi.»
 
-*Matthews deglutì a fatica. Il suono della sicura del suo fucile d'assalto che scattava sotto le dita tremanti fu più forte delle urla della folla in sottofondo. Era in ostaggio delle macchine, delle regole e delle armi "non letali".*
+Matthews deglutì a fatica. Il suono della sicura del suo fucile d'assalto che scattava sotto le dita tremanti fu più forte delle urla della folla in sottofondo. Era in ostaggio delle macchine, delle regole e delle armi "non letali".
 
-*«La prego, Architetto,» la voce di Matthews divenne fredda, rassegnata al protocollo e al terrore puro. «Allontanarsi dalla Zona Sterile. Ora.»*
+«La prego, Architetto,» la voce di Matthews divenne fredda, rassegnata al protocollo e al terrore puro. «Allontanarsi dalla Zona Sterile. Ora.»
