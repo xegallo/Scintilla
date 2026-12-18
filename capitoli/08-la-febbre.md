@@ -49,7 +49,7 @@ I jeans erano al contrario.
 
 Li tolse con un gesto irritato, li lasciò cadere a terra e questa volta si prese due secondi per controllarne l’orientamento, infilando le gambe con un’attenzione quasi scientifica: prima una, poi l’altra, il bottone, la cerniera.
 
-Quando si raddrizzò era finalmente vestito, più o meno: jeans stropicciati, una maglietta di tre giorni prima e anfibi pesanti.
+Quando si raddrizzò era finalmente vestito, più o meno: jeans stropicciati, la camicia abbottonata storta e anfibi pesanti.
 
 Ma Godzilla era coperto. La missione poteva iniziare.
 
@@ -69,7 +69,7 @@ C’era un foglio piegato in due.
 
 Lo aprì davanti agli occhiali. La grafia di Mira era piccola, ordinata, inclinata appena a destra.
 
-*Sono partita alle cinque meno un quarto. Non ti ho svegliato, come mi hai chiesto. Passa da Lord Vader e vieni da noi: ti aspettiamo prima delle sei. Non voltarti indietro.*
+*Sono partita alle cinque. Non ti ho svegliato, come mi hai chiesto. Passa da Lord Vader e vieni da noi: ti aspettiamo prima delle sei. Non voltarti indietro.*
 
 *M.*
 
@@ -129,6 +129,6 @@ Poi aggiunse, quasi tra sé:
 
 «Solo il tempo di arrivare al pupazzo.»
 
-**\[Registrazione attiva – LOG 6:13 – 6:52 – salvato su lum-dat personale\]**
+**\[Registrazione attiva – LOG 6:13 – 6:52 – salvato su Lum-Dat personale\]**
 
 **\[Cloud Sync\]**
