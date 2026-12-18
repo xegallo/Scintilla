@@ -104,6 +104,13 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 20 | «mentendo al mio stesso supervisore, la Signora» | — | ribalta capp. 7, 11, 16: la Signora non era Mira | nel testo (v4) |
 | 20 | `015·00` (Vance nella sala di stasi) e `HON-Σ12-017 · seg. 07` nel reperto | — | le segnature di tutti i capitoli-reperto erano la catalogazione di Ka-Vin | nel testo (v4) |
 
+| 21 | la lavanda su Mi-Ran: «Terroso, dolciastro… ancora una volta, mi parve gradevole» | — (dopo la rivelazione) | seconda metà della chiave: chi annusava la lavanda nel cap. 11 era Ka-Vin; da dove venga quella di Mi-Ran resta un vuoto voluto | nel testo (v4) |
+| 21 | il tecnico vero, «divisa grigia, terminale stretto al petto», che segue la criogenia dalla sala di controllo | — | i gesti dell'«io» del cap. 7 appartenevano a un altro uomo | nel testo (v4) |
+| 21 | i capelli di Mi-Ran «sciolti sulle spalle» | — | discendenza da Mira (capp. 5, 11); distinta dalla Signora (capelli raccolti, cap. 7) | nel testo (v4) |
+| 21 | la copia di HON-Σ12-017 su DV-04 e la partizione fantasma | — | per il lettore di Abbaglio: il log che condanna Ka-Vin (Verbale TVL-007) e il file che sopravvive | nel testo (v4) |
+
+**Cap. 21, esito dei test:** coerenza sì (`015·05`; criogenia automatica, il tecnico la segue dai monitor; Mi-Ran con la maiuscola; «discendente»; Custode del Fondo; «la Signora»; copia su DV-04 come nel Verbale; turno scaduto da venti minuti = Fi-Lok); la chiave si chiude senza che il narratore la spieghi.
+
 **Cap. 20, esito dei test:** coerenza sì (data 1.44.20, titolo canonico, «il giorno prima», fonte del volto di Vance, voce di Vance distinta da quella di Mi-Ran, reperto = timbro del cap. 19, «dizionario dell'Era Antica»; tagliato «Noi eravamo i figli del buio…»; verbale al presente); rivelazione in tre colpi mostrati: nome, contatore, Signora.
 
 **Cap. 19, esito dei test:** coerenza sì (intestazione `017·07` 17:51–17:58; Citi Car lontana accanto al pozzo, Vince oltre il blocco; bracciale brunito; titolo «Lead Architect»; ironia sulla regola ridotta alla risata su «Zero Trust»); occhio esterno sì per il lettore comune; cartoline: quattro.
