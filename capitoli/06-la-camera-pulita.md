@@ -27,7 +27,7 @@ Non era un fastidio nato dall’ostilità — nulla nell’ambiente sembrava agg
 
 La luce restava costante e artificiale, diffusa con una precisione quasi matematica che impediva a qualsiasi zona della stanza di diventare davvero scura o davvero luminosa, e proprio per questo eliminava ogni contrasto, ogni angolo d’ombra dove lo sguardo potesse riposare o dove la realtà potesse nascondere una minima imperfezione.
 
-Mentre avanzava lentamente lungo il corridoio, Mira si rese conto ancora una volta che era proprio questo a inquietarla più di tutto: quella perfezione silenziosa che sembrava progettata per cancellare ogni segno della vita reale, ogni variazione, ogni piccola irregolarità che normalmente rende umano uno spazio.
+Mentre avanzava lentamente lungo il corridoio, Mira sembrò rendersi conto ancora una volta che era proprio questo a inquietarla più di tutto: quella perfezione silenziosa che sembrava progettata per cancellare ogni segno della vita reale, ogni variazione, ogni piccola irregolarità che normalmente rende umano uno spazio.
 
 Perché lì dentro non c’erano ombre.
 
