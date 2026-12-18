@@ -63,6 +63,14 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 | 10 | il vlog come diario parlato: «L'aria qui fuori… è uno schiaffo», «Sono un forno», «Vedo doppio», «Mira… ci sono quasi» | Vince parla a sé stesso e a Mira | l'unico che lo ascolterà è Ka-Vin | nel testo (v4) |
 
+| 11 | «Il registro di sorveglianza 015·03» | il numero del file che il tecnico apre | la stessa serie delle intestazioni: l'«io» cataloga | nel testo (v4) |
+| 11 | «la signora» (Mira sul nastro) e «la Signora» (nella stanza) nello stesso capitolo | la stessa donna, prima sul monitor e poi dal vivo | due donne: la S maiuscola è la supervisore di Ka-Vin | nel testo (v4) |
+| 11 | il presente del verbale («Apro», «Digito», «Compilo») dentro un racconto al passato | stile da rapporto tecnico | Ka-Vin compila un verbale al terminale (regola del tempo verbale) | nel testo (v4) |
+| 11 | la lavanda sentita dall'«io»: «a me era parsa gradevole»; il «sentore freddo di ozono» | il tecnico ha un gusto personale | l'unico corpo che sente nel libro; prima metà della chiave del cap. 21 | nel testo |
+| 11 | «Raccomandazione del sistema: accelerazione della procedura di stasi» | il tecnico registra la proposta automatica | Ka-Vin trascrive una raccomandazione vecchia di secoli | nel testo (v4) |
+
+**Cap. 11, esito dei test:** coerenza sì (chiusi gli errori «il soggetto femminile la signora», «il palliativo aveva funzionato», «Stasi raccomandata dall'io»; «ospite» → «Signora»; Sintesi-44 uniforme); occhio esterno sì; cartoline: cinque.
+
 **Cap. 10, esito dei test:** coerenza sì (intestazione `017·03` 08:34–10:41; 0.7 MI ≈ 1200 yarde); occhio esterno sì; regola dei sensi: odori, febbre e bruciore passano dal vlog di Vince (regola dell'autore: in T1 tutto passa dal vlog).
 
 **Cap. 9, esito dei test:** coerenza sì (intestazione `017·02`, «quasi un'ora» invece di «ore», Bedford non metropoli, febbre 38.9 → 39.2 → 39.6); occhio esterno sì; regola dei sensi: le sensazioni passano dal vlog e dal dialogo con l'auto; il «pensiero interno» diventa voce; l'ironia sul protocollo scritto da Vince resta implicita.
@@ -190,7 +198,7 @@ Da verificare anche: a che ora si sigilla l'X-000 rispetto all'L-022 (18:00), e 
 | Nastro | Fonte | Capitoli e segmenti |
 | --- | --- | --- |
 | 014 | occhiali RA di Mira | cap. 4 = 014·01; cap. 5 fino alla consegna della sacca = 014·02 |
-| 015 | sorveglianza dell'alloggio, L-022 | cap. 5 dopo la consegna = 015·01; cap. 6 = 015·02; cap. 17 = 015·03; cap. 18 = 015·04 |
+| 015 | sorveglianza dell'alloggio, L-022 | cap. 5 dopo la consegna = 015·01; cap. 6 = 015·02; cap. 11 (nastro guardato da Ka-Vin, G+09) = 015·03; cap. 17 = 015·04; cap. 18 = 015·05 |
 | 016 | diario elettronico di Mira | citato dentro i capp. 6 e 18, senza intestazione propria |
 | 017 | occhiali RA di Vince | cap. 8 = 017·01; 9 = ·02; 10 = ·03; 12 = ·04; 14 = ·05; 15 = ·06; 19 = ·07 |
 
