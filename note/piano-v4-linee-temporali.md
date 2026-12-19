@@ -85,7 +85,8 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 16 | «Mira: una stringa fonetica che non trova corrispondenza» | il tecnico non l'ha mai chiamata per nome | secoli dopo quel nome non esiste più | nel testo |
 | 16 | «La Signora non dovrebbe vedere questo materiale. Il suo stato richiede calma» | Mira incinta va protetta | la supervisore di Ka-Vin | nel testo |
 | 16 | «Avverto una variazione nel mio battito cardiaco» | il tecnico si commuove | l'unico corpo che sente | nel testo |
-| 16 | «Ai Creatori del nostro mondo chiuso», «cancellazione della nostra genesi» | culto dei costruttori dell'Arca | nasce la Dottrina dall'autorizzazione di Livello 4 | nel testo |
+| 16 | «La Signora non mi aveva mai detto il suo nome» | la Signora è Mira e il tecnico non se ne accorge | vero alla lettera: la Signora è un’altra donna | nel testo (v5) |
+| 16 | «Ai Creatori del nostro mondo chiuso» («la nostra genesi» tolta in v5) | culto dei costruttori dell'Arca | nasce la Dottrina dall'autorizzazione di Livello 4 | nel testo |
 | 16 | «Considerare l'Esterno un "posto sicuro"…» | delirio da ipossia | Ka-Vin fraintende: Vince parlava dell'Arca | nel testo |
 
 | 16–17 | la catena: nel cap. 16 il «tecnico» inoltra il video «alla Signora»; nel cap. 17 Mira lo riceve | il tecnico ha deciso, Mira ha ricevuto | Mira lo riceve per la fine della quarantena (`[QUARANTENA COMPLETATA – RILASCIO LOTTO 1/1]`); Ka-Vin lo inoltra a un'altra donna, secoli dopo | nel testo (v4) |
