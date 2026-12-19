@@ -3,37 +3,37 @@
 
 **\[015·02 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+04 12:20–12:58\]**
 
-Le strutture erano intatte, sorprendentemente stabili, come se il tempo avesse deciso di ignorarle del tutto, lasciandole sospese in una specie di eternità silenziosa in cui nulla sembrava consumarsi davvero.
+Le strutture erano intatte. Stabili, come se il tempo avesse deciso di ignorarle e le avesse lasciate sospese in un’eternità silenziosa, dove niente si consumava davvero.
 
-Le pareti curve e bianche continuavano a sembrare vive, lucide come gusci d’uovo appena levigati, e avevano una freddezza così assoluta da non restituire neppure il vapore del respiro; la luce artificiale scivolava su quelle superfici senza trovare appigli, diffondendosi in modo uniforme e cancellando ogni ombra.
+Le pareti curve e bianche sembravano vive, lucide come gusci d’uovo appena levigati. Erano così fredde che non trattenevano nemmeno il vapore del respiro. La luce artificiale ci scivolava sopra senza trovare appigli e cancellava ogni ombra.
 
 Il registro ambientale riportava i valori di sempre.
 
 Ozono. Metallo. Nessuna variazione.
 
-Gli stessi valori che, con il passare dei giorni, Mira sembrava aver iniziato ad associare a qualcosa di più grande della stanza stessa, qualcosa che somigliava all’eternità.
+Con il passare dei giorni Mira sembrava averli associati a qualcosa di più grande della stanza. Qualcosa che somigliava all’eternità.
 
-Camminava lentamente lungo il corridoio, con una mano appoggiata al ventre gonfio, mentre ogni passo si spegneva subito nel pavimento lucido, assorbito dalla superficie liscia come se il luogo avesse deciso di cancellare qualsiasi traccia di presenza umana.
+Camminava piano lungo il corridoio, una mano sul ventre gonfio. Ogni passo si spegneva subito nel pavimento lucido, come se il posto volesse cancellare ogni traccia di presenza umana.
 
-Il rumore dei suoi movimenti non durava mai più di un istante.
+Il rumore dei suoi movimenti durava un istante.
 
 Poi spariva.
 
-Muoversi lì dentro le dava la sensazione di attraversare un ricordo troppo perfetto, uno di quei momenti congelati nella memoria in cui ogni dettaglio rimane immobile, sospeso nell’attimo prima che qualcosa finisca.
+Muoversi lì dentro era come attraversare un ricordo troppo perfetto. Uno di quei momenti fermi nella memoria in cui ogni dettaglio resta immobile, nell’attimo prima che qualcosa finisca.
 
-E quella perfezione, più la osservava, più le dava fastidio.
+E quella perfezione, più la guardava, più le dava fastidio.
 
-Non era un fastidio nato dall’ostilità — nulla nell’ambiente sembrava aggressivo — ma da una specie di ordine assoluto che non lasciava spazio alla vita, perché tutto appariva calibrato con una precisione tale da eliminare qualsiasi deviazione.
+Non c’era niente di ostile. Niente di aggressivo. Era un ordine assoluto, calibrato per eliminare ogni deviazione, e non lasciava spazio alla vita.
 
-La luce restava costante e artificiale, diffusa con una precisione quasi matematica che impediva a qualsiasi zona della stanza di diventare davvero scura o davvero luminosa, e proprio per questo eliminava ogni contrasto, ogni angolo d’ombra dove lo sguardo potesse riposare o dove la realtà potesse nascondere una minima imperfezione.
+La luce restava costante, diffusa con una precisione quasi matematica. Nessuna zona diventava davvero scura o davvero luminosa. Nessun contrasto, nessun angolo d’ombra dove lo sguardo potesse riposare o dove la realtà potesse nascondere un difetto.
 
-Mentre avanzava lentamente lungo il corridoio, Mira sembrò rendersi conto ancora una volta che era proprio questo a inquietarla più di tutto: quella perfezione silenziosa che sembrava progettata per cancellare ogni segno della vita reale, ogni variazione, ogni piccola irregolarità che normalmente rende umano uno spazio.
+Mentre avanzava, Mira sembrò accorgersene ancora una volta. Era questo a inquietarla più di tutto. Una perfezione silenziosa, fatta apposta per cancellare ogni piccola irregolarità che rende umano uno spazio.
 
-Perché lì dentro non c’erano ombre.
+Lì dentro non c’erano ombre.
 
-E dove non esistono ombre, sembrava pensare, non esiste neppure il disordine necessario perché qualcosa possa davvero vivere.
+E dove non ci sono ombre, sembrava pensare, non c’è nemmeno il disordine che serve perché qualcosa viva davvero.
 
-Alle sue spalle, il tecnico prendeva appunti su un terminale portatile con una concentrazione silenziosa che sembrava escludere tutto il resto della stanza, e mentre le dita scorrevano sullo schermo con piccoli tocchi regolari, Mira si accorse che quell’uomo — se davvero era il termine giusto — non produceva quasi alcun segno della propria presenza.
+Alle sue spalle il tecnico prendeva appunti su un terminale portatile. Le dita scorrevano sullo schermo a piccoli tocchi regolari. Quell’uomo, se era la parola giusta, non lasciava quasi nessun segno di sé.
 
 Non parlava.
 
@@ -41,91 +41,91 @@ Non tossiva.
 
 Non si muoveva più del necessario.
 
-L’unico suono che tradiva la sua esistenza era il ticchettio sporadico delle dita sul terminale, un ritmo breve e discreto che si dissolveva subito nell’aria sterile del corridoio, mentre gli occhi restavano fissi sullo schermo come se la realtà intorno avesse un’importanza secondaria.
+Lo tradiva solo il ticchettio delle dita sul terminale, breve e discreto, che si scioglieva subito nell’aria sterile del corridoio. Gli occhi restavano sullo schermo, come se il resto contasse poco.
 
 Le spalle di Mira si irrigidirono appena.
 
 Sembrava che lui comparisse sempre senza essere chiamato. Come se sapesse già che cosa lei stava per fare. Come se guardasse ogni cosa prima ancora che lei decidesse di farla.
 
-Provò a osservarlo con maggiore attenzione, cercando qualcosa che potesse restituirgli una dimensione più umana, ma la sua età rimaneva difficile da definire: sembrava giovane, eppure non era chiaro da quale dettaglio derivasse quella impressione, perché il volto era troppo pulito, troppo regolare, privo di qualsiasi piega espressiva che potesse suggerire stanchezza, ironia o distrazione.
+Provò a guardarlo meglio, a cercargli qualcosa di più umano. L’età era difficile da dire. Sembrava giovane, ma non si capiva da cosa. Il viso era troppo pulito, troppo regolare. Nessuna piega di stanchezza, di ironia, di distrazione.
 
-Aveva l’aria di uno studente diligente, uno di quelli che cercano di apparire efficienti anche quando nessuno li osserva, e proprio quella compostezza impeccabile contribuiva a renderlo vagamente irreale.
+Aveva l’aria di uno studente diligente, di quelli che vogliono sembrare efficienti anche quando nessuno li guarda. Proprio quella compostezza lo rendeva un po’ irreale.
 
-Mira sembrava chiedersi, con una curiosità che aveva qualcosa di inquieto, se quell’uomo possedesse davvero un nome.
+Mira sembrava chiedersi se quell’uomo avesse davvero un nome.
 
-O se la sua identità fosse stata semplicemente assegnata insieme al compito che stava svolgendo.
+O se gliel’avessero assegnato insieme al compito.
 
 Un codice.
 
 Un codice con un volto.
 
-Alla fine il tecnico parlò, ma lo fece senza sollevare lo sguardo dal terminale che teneva tra le mani, come se la domanda facesse parte di una procedura già scritta e non richiedesse davvero la sua attenzione visiva.
+Alla fine il tecnico parlò, senza alzare gli occhi dal terminale. Come se la domanda fosse una riga della procedura.
 
 «Come si sente oggi?»
 
-La voce era piatta, priva di inflessioni emotive, e si diffuse nella stanza con la stessa neutralità della luce artificiale che riempiva ogni superficie.
+La voce era piatta, neutra come la luce.
 
-Mira non rallentò il passo.
+Mira non rallentò.
 
-Continuò a camminare lentamente lungo il corridoio bianco, con la mano appoggiata al ventre e lo sguardo rivolto davanti a sé, mentre il pavimento lucido continuava ad assorbire ogni traccia dei suoi movimenti.
+Continuò a camminare lungo il corridoio bianco, la mano sul ventre, gli occhi davanti a sé.
 
-«Viva,» rispose infine, con una secchezza che non cercava di addolcire la parola.
+«Viva», rispose. Secca, senza addolcire la parola.
 
-Alle sue spalle il tecnico digitò qualcosa sul terminale, e il leggero ticchettio delle dita si sparse nell’aria sterile prima di dissolversi quasi subito.
+Alle sue spalle il tecnico digitò qualcosa. Il ticchettio si sparse nell’aria e sparì.
 
-«Bene,» disse dopo un momento, con lo stesso tono neutro di chi legge una riga già prevista. «Quando sarà il momento, la capsula è pronta. Il parto sarà assistito in modalità automatica e non sono previsti rischi.»
+«Bene», disse dopo un momento, nel tono di chi legge una riga già prevista. «Quando sarà il momento, la capsula è pronta. Il parto sarà assistito in modalità automatica e non sono previsti rischi.»
 
 Mira rallentò appena.
 
-Non si fermò subito, ma girò la testa quel tanto che bastava per fissarlo di lato, come se volesse studiare l’espressione del suo volto mentre pronunciava quelle parole.
+Non si fermò. Girò la testa quanto bastava per guardarlo di lato, come per studiargli la faccia mentre parlava.
 
-«Nessun rischio per chi?» chiese.
+«Nessun rischio per chi?»
 
-Per un attimo il tecnico smise di digitare.
+Il tecnico smise di digitare.
 
-Fu una pausa breve, quasi impercettibile, ma sufficiente perché Mira la registrasse con precisione.
+Una pausa breve, quasi niente. Mira la notò.
 
-Poi l’uomo sollevò finalmente lo sguardo dal terminale.
+Poi lui alzò gli occhi dal terminale.
 
-«Per lei,» rispose.
+«Per lei», rispose.
 
-Fece una piccola pausa.
+Una pausa.
 
 «Per il bambino.»
 
-La frase cadde nel silenzio della stanza con la stessa esattezza delle altre, e mentre l’eco invisibile delle parole si dissolveva nell’aria metallica dell’Arca, Mira ebbe l’impressione che quella sicurezza assoluta non appartenesse davvero a lui, ma al sistema che parlava attraverso la sua voce.
+La frase cadde nel silenzio, esatta come le altre. Quella sicurezza non sembrava sua. Sembrava del sistema che parlava con la sua voce.
 
-Si fermarono davanti a una delle stanze laterali, e mentre Mira rallentava il passo la porta scivolò via con il solito sibilo pulito, un suono breve e levigato che sembrava appartenere più alla meccanica di un organismo che a quella di una macchina.
+Si fermarono davanti a una delle stanze laterali. La porta scivolò via con il solito sibilo pulito, breve e levigato, più da organismo che da macchina.
 
-Dentro la stanza la capsula medica occupava il centro dello spazio.
+Al centro della stanza c’era la capsula medica.
 
-Era lucida, chiusa, immobile, e nella sua forma allungata ricordava inevitabilmente un sarcofago bianco, una presenza perfettamente integrata nell’estetica sterile dell’Arca; la superficie rifletteva la luce uniforme della stanza con una precisione quasi chirurgica, mentre dal suo interno proveniva un lieve ronzio ritmico che salivava e scendeva come un respiro artificiale.
+Lucida, chiusa, immobile. Lunga e bianca come un sarcofago, perfettamente intonata al resto dell’Arca. Dall’interno veniva un ronzio leggero, ritmico, che saliva e scendeva come un respiro artificiale.
 
-Il suono era sottile.
+Un suono sottile.
 
 Ipnotico.
 
-Qualcosa che si insinuava nell’orecchio senza chiedere attenzione e che, proprio per questo, diventava impossibile ignorare.
+Entrava nell’orecchio senza chiedere attenzione, e proprio per questo non si riusciva a ignorarlo.
 
-Le spalle di Mira si tesero d’improvviso e lei si strinse le braccia attorno al ventre, come se il gesto potesse creare una barriera invisibile tra il suo corpo e quella macchina silenziosa.
+Le spalle di Mira si tesero. Si strinse le braccia attorno al ventre, come per mettere qualcosa fra il suo corpo e quella macchina.
 
 «È lì che nascerà?» chiese, senza staccare gli occhi dalla capsula.
 
 Il tecnico non esitò.
 
-«È lì che nascerà e sarà subito stabilizzato,» rispose con la stessa intonazione neutra che aveva usato prima. «Poi, quando entrambi sarete pronti, procederemo con la criogenia. È una procedura standard.»
+«È lì che nascerà e sarà subito stabilizzato», rispose, nello stesso tono di prima. «Poi, quando entrambi sarete pronti, procederemo con la criogenia. È una procedura standard.»
 
-Le parole uscirono con una fluidità impersonale, come se non appartenessero davvero a lui ma a una sequenza già registrata, qualcosa che aveva pronunciato molte volte e che probabilmente avrebbe continuato a ripetere identico centinaia di volte ancora.
+Le parole uscirono lisce, impersonali. Sembravano una sequenza registrata, detta molte volte, da ripetere identica chissà quante volte ancora.
 
 Mira distolse lo sguardo.
 
-Si avvicinò lentamente alla parete opposta e posò una mano sulla superficie bianca.
+Andò piano alla parete di fronte e ci posò una mano.
 
 Il pannello registrò il contatto, senza variazioni di temperatura.
 
-Sotto il palmo, soltanto quella levigatezza assoluta, una pelle artificiale troppo liscia per sembrare vera e troppo perfettamente simmetrica per ricordare qualcosa di umano.
+Sotto il palmo c’era solo quella levigatezza. Una pelle artificiale troppo liscia per sembrare vera, troppo simmetrica per ricordare qualcosa di umano.
 
-Per un attimo rimase immobile, poi alzò lo sguardo verso il riflesso opaco che la parete restituiva.
+Restò ferma un momento. Poi alzò gli occhi sul riflesso opaco della parete.
 
 Vide se stessa.
 
@@ -133,39 +133,39 @@ Capelli spettinati.
 
 Occhi scavati.
 
-Un ventre pieno che, in quel momento, le sembrava appartenere a qualcun altro.
+Un ventre pieno che, in quel momento, sembrava di qualcun altro.
 
-Quando parlò, la sua voce uscì bassa.
+Quando parlò, la voce le uscì bassa.
 
 «Sembra più una camera mortuaria che una sala parto.»
 
 Il tecnico non rispose.
 
-Digitò qualcosa sul terminale portatile e fece appena un piccolo movimento con le spalle, come se il commento fosse semplicemente scivolato fuori dal perimetro delle risposte previste dal protocollo.
+Digitò qualcosa sul terminale e mosse appena le spalle. Il commento era fuori dalle risposte previste dal protocollo.
 
-Mira tornò al terminale e aprì il diario elettronico, lasciando che la luce fredda dello schermo illuminasse il suo volto mentre le dita restavano sospese per un momento sopra la superficie sensibile, come se stesse cercando le parole giuste dentro un luogo che non sembrava fatto per accogliere pensieri umani.
+Mira tornò al terminale e aprì il diario elettronico. La luce fredda dello schermo le illuminò il viso. Le dita restarono sospese sopra la superficie, come se cercassero parole in un posto che non era fatto per i pensieri.
 
-Poi iniziò a scrivere.
+Poi scrisse.
 
 *Le stanze sono troppo pulite. Le pareti troppo lisce. Persino le promesse sembrano già registrate, come frasi dette mille volte, ma mai da chi le sente davvero.*
 
-Rimase ferma per un istante, respirando lentamente.
+Si fermò un istante. Respirava piano.
 
 Poi aggiunse:
 
 *Ma io… io non sono un dato. Io respiro. Io sbaglio. Io aspetto.*
 
-Quando salvò il diario, lo schermo rimase acceso davanti a lei con la stessa calma artificiale che dominava tutta la stanza, e per qualche secondo Mira osservò quella frase immobile, come se anche quelle parole fossero diventate parte dell’arredo sterile dell’Arca, un altro elemento ordinato e silenzioso dentro un sistema che sembrava progettato per non lasciare spazio a nulla di imprevedibile.
+Salvò. Lo schermo restò acceso, calmo come il resto della stanza. Per qualche secondo Mira guardò quella frase ferma, come se anche le sue parole fossero diventate parte dell’arredo. Un altro oggetto in ordine, in un sistema fatto per non lasciare spazio all’imprevisto.
 
-Chiuse l’interfaccia e lasciò scorrere lo sguardo sui comandi del pannello.
+Chiuse l’interfaccia e passò con gli occhi i comandi del pannello.
 
-Tra le icone allineate ce n’era una semplice, quasi anonima.
+Fra le icone allineate ce n’era una semplice, quasi anonima.
 
 ASSISTENZA TECNICA.
 
 La sfiorò con il dito.
 
-Per qualche secondo non accadde nulla, e l’aria della stanza rimase immobile come sempre, ma poi la porta laterale si aprì con il consueto sibilo pulito e il tecnico entrò con il terminale portatile già acceso tra le mani, come se fosse stato in attesa appena oltre la parete.
+Per qualche secondo non successe niente. Poi la porta laterale si aprì con il solito sibilo e il tecnico entrò, il terminale già acceso in mano. Come se avesse aspettato appena oltre la parete.
 
 «Ha richiesto assistenza, signora.»
 
@@ -173,38 +173,38 @@ Mira non perse tempo.
 
 «Non riesco ad accedere al mio cloud.»
 
-Il tecnico non sollevò lo sguardo dal proprio schermo.
+Il tecnico non alzò gli occhi dallo schermo.
 
-Le dita si muovevano rapide sul terminale, controllando dati invisibili con una sicurezza che faceva pensare che quella risposta fosse già pronta prima ancora che lei formulasse la domanda.
+Le dita si muovevano rapide, controllavano dati che lei non vedeva. La risposta sembrava pronta prima ancora della domanda.
 
-«L’Arca è in protocollo Air-Gap,» disse con il suo tono neutro. «Dalla chiusura, nessun flusso dati esterno può entrare o uscire.»
+«L’Arca è in protocollo Air-Gap», disse, neutro. «Dalla chiusura, nessun flusso dati esterno può entrare o uscire.»
 
-Mira lo fissò con attenzione.
+Mira lo fissò.
 
 «Quindi tutto quello che avevo… è fuori.»
 
 «Temporaneamente non accessibile.»
 
-La pausa che seguì fu breve ma densa.
+Una pausa breve.
 
 «I messaggi in arrivo restano in quarantena. Vengono rilasciati a lotti, al termine dell’isolamento.»
 
-Il tecnico smise di digitare e sollevò finalmente lo sguardo.
+Il tecnico smise di digitare e alzò gli occhi.
 
 «Posso fare altro per lei?»
 
-Mira strinse lentamente le labbra.
+Mira strinse le labbra.
 
 «No.»
 
-Lui annuì appena, come se quella fosse esattamente la risposta prevista dal sistema, poi uscì dalla stanza con la stessa discrezione con cui era entrato, lasciando che la porta si richiudesse alle sue spalle con il solito sibilo educato.
+Lui annuì appena, come se fosse la risposta prevista. Uscì con la stessa discrezione con cui era entrato. La porta si richiuse con il solito sibilo educato.
 
-Il silenzio tornò subito a riempire lo spazio.
+Il silenzio tornò subito.
 
-Mira rimase ferma davanti al terminale per qualche secondo, respirando quell’aria immobile e sterile che sembrava cancellare qualsiasi traccia di presenza umana, poi sollevò la mano e colpì il bordo del pannello con il palmo, non abbastanza forte da danneggiarlo ma sufficiente a far tremare per un attimo la luce dello schermo.
+Mira restò davanti al terminale qualche secondo. Poi alzò la mano e colpì il bordo del pannello con il palmo. Non abbastanza forte da romperlo. Abbastanza da far tremare per un attimo la luce dello schermo.
 
-«Perfetto,» mormorò tra i denti.
+«Perfetto», mormorò tra i denti.
 
-Perché il sistema dell’Arca funzionava esattamente come era stato progettato: un ambiente pulito, sterile, completamente sigillato verso l’esterno, dove ogni informazione restava confinata entro i suoi confini perfetti.
+Il sistema dell’Arca funzionava come era stato progettato. Pulito, sterile, sigillato verso l’esterno. Ogni informazione restava chiusa nei suoi confini perfetti.
 
 E lei era dentro.
