@@ -3,48 +3,80 @@
 
 **\[015·04 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+31 10:14–10:41\]**
 
-Erano passate settimane. Il tempo, all'interno dell'ARK\_L-022, aveva perso ogni significato. Senza il sole a scandire le giornate, Mira misurava le ore dal ronzio dei condizionatori e dai pasti gourmet che scivolavano fuori dal distributore a parete. Il suo ventre era cresciuto, l’unica cosa viva in un mondo di plastica bianca e metallo asettico.
+Erano passate settimane.
 
-Era seduta sul bordo del letto, lo sguardo perso sul pavimento immacolato, quando il terminale a muro emise un trillo acuto. Non era il suono basso e morbido degli avvisi di sistema. Era un allarme di ricezione esterna.
+Nell’ARK\_L-022 non c’era un sole a dividere le giornate. C’era il ronzio dei condizionatori. C’erano i pasti gourmet, che scivolavano fuori dal distributore a parete a intervalli regolari. Il ventre di Mira era cresciuto. Era l’unica cosa che cambiasse, in quella stanza.
 
-Mira scattò in piedi e corse al monitor. Sullo schermo nero lampeggiava una stringa di testo verde. \[QUARANTENA COMPLETATA – RILASCIO LOTTO 1/1\] \[MESSAGGIO IN ENTRATA - MITTENTE: V. MARLOW - OVERRIDE LIV. 4\]
+Stava seduta sul bordo del letto e guardava il pavimento. Il terminale a muro emise un trillo acuto.
 
-Vince. Le mani di Mira tremavano così tanto che dovette premere lo schermo tre volte prima di centrare il comando di riproduzione. «È vivo,» sussurrò. «È rimasto chiuso fuori da qualche parte, ma è vivo.»
+Non era il suono basso degli avvisi di sistema. Era un allarme di ricezione esterna.
 
-Il video si aprì. Il contrasto tra la sua stanza pulita e luminosissima e l'abitacolo buio in cui si trovava Vince fu come uno schiaffo. Sullo schermo, suo marito era l'ombra dell'uomo che aveva lasciato addormentato quel mattino a Bedford. Aveva i capelli incollati alla fronte dal sudore, la pelle lucida, gli occhi febbricitanti infossati nelle orbite. Tossiva, sputando qualcosa di scuro in un fazzoletto.
+Mira scattò in piedi e corse al monitor. Sullo schermo nero lampeggiava una stringa verde.
 
-*«Ehi, amore mio...»* la voce di Vince riempì la stanza. Era debole, raschiante, ma era *lui*. Mira portò una mano alla bocca, ricacciando indietro un singhiozzo.
+\[QUARANTENA COMPLETATA – RILASCIO LOTTO 1/1\] \[MESSAGGIO IN ENTRATA - MITTENTE: V. MARLOW - OVERRIDE LIV. 4\]
 
-Sullo schermo, Vince le parlò di un contrattempo. Del traffico. Le disse di non aspettarlo al portellone, le descrisse la stanza in cui lei si trovava in quel momento, ricordandole che l'aveva progettata lui per tenerla al sicuro.
+Le tremavano le mani. Premette lo schermo tre volte, prima di centrare il comando.
 
-«Stai mentendo,» sussurrò Mira allo schermo, guardando l’inclinazione delle sue spalle. «Sei sempre stato un pessimo bugiardo.»
+«È vivo», sussurrò. «È rimasto chiuso fuori da qualche parte, ma è vivo.»
 
-Poi, le parole di Vince rallentarono. Il suo sguardo si piantò nell'obiettivo, dritto nei suoi occhi. «No...» sussurrò Mira, indietreggiando di un passo. «Vince, ti prego, non dirlo.»
+Il video si aprì. Dopo tutto quel bianco, l’abitacolo era quasi nero.
 
-*«Ti amo, Mira. Vi amo entrambi. Più di ogni altra cosa.»*
+L’uomo sullo schermo somigliava a quello che lei aveva lasciato addormentato a Bedford. Aveva i capelli incollati alla fronte, la pelle lucida, gli occhi infossati. Tossiva in un fazzoletto. Quello che ci restava era scuro.
 
-Il respiro di Mira si spezzò. Rimase immobile, poi le uscì una risata storta, senza fiato.
+«Ehi, amore mio…»
 
-«Mai dire “ti amo” nel terzo atto,» disse alla stanza vuota. «Lo urlavi sempre ai film, tiravi i popcorn alla TV. La Regola d’Oro. Chi si ferma a dire ti amo muore nella scena dopo.»
+La voce di Vince riempì la stanza. Era debole, raschiante. Era la sua.
 
-Ma ora, sullo schermo, Vince non stava ridendo. Non stava tirando popcorn. Stava infrangendo la loro regola, consapevole di recitare la parte del condannato.
+Mira si portò una mano alla bocca.
 
-Il video terminò, lo schermo tornò nero, ma l'immagine di Vince sudato e rassegnato le rimase marchiata a fuoco sulle retine.
+Sullo schermo, Vince parlò di un contrattempo. Del traffico. Le disse di non aspettarlo al portellone. Poi le descrisse la stanza in cui lei si trovava in quel momento. L’aveva progettata lui, diceva. Le sarebbe piaciuta.
 
-«È morto,» disse. Lo disse piano, come se la parola pesasse. Si piegò in due, aggrappandosi al bordo del terminale, e vomitò bile sul pavimento perfetto e asettico. Pianse a lungo, la voce sempre più roca, scivolando a terra, stringendosi le ginocchia al petto. Lo aveva perso. Il padre di suo figlio era rimasto là fuori, a soffocare nel buio.
+«Stai mentendo», sussurrò Mira. Gli guardava le spalle. «Sei sempre stato un pessimo bugiardo.»
 
-Ma poi, mentre le lacrime le rigavano il viso, il dolore iniziò a mutare. Si raddensò, si indurì.
+Le parole di Vince rallentarono. Guardò dritto nell’obiettivo.
 
-«Un contrattempo,» ripeté a voce alta. Si alzò, cominciò a camminare. «Avevi tutta la giornata. Un’ora dopo di me, avevi detto. Cinque minuti in ufficio.» Si fermò. «Il bracciale. Sei andato a prendere quel maledetto bracciale. E le tue porte non ti hanno aperto.»
+«No…» Mira indietreggiò di un passo. «Vince, ti prego, non dirlo.»
 
-Le mani le salirono alla bocca. «Ti ho lasciato dormire,» sussurrò. «Mi hai chiesto di non svegliarti, e io ti ho lasciato dormire.»
+«Ti amo, Mira. Vi amo entrambi. Più di ogni altra cosa.»
 
-La tristezza sembrò bruciare, e al suo posto venne una rabbia feroce e accecante.
+Mira rimase immobile. Poi le uscì una risata storta, senza fiato.
 
-«Brutto idiota!» urlò Mira, la voce che si infrangeva contro le pareti insonorizzate. «Brutto, cieco, stupido idiota!»
+«Mai dire “ti amo” nel terzo atto», disse alla stanza vuota. «Lo urlavi sempre ai film, tiravi i popcorn alla TV. La Regola d’Oro. Chi si ferma a dire ti amo muore nella scena dopo.»
 
-Afferrò la prima cosa che trovò sottomano — il vassoio metallico del distributore di cibo — e lo scagliò con tutta la forza che aveva contro lo schermo del terminale. Il metallo rimbalzò con un boato sordo, incrinando la plastica perfetta del display. Non le bastò. Iniziò a prendere a calci il letto, a spazzare via le coperte ben piegate, a distruggere la simmetria maniacale di quella stanza che Vince aveva disegnato per lei.
+Sullo schermo, Vince non rideva. Non tirava popcorn.
 
-«Mi hai lasciata sola!» gridò al vuoto, le mani tra i capelli, il respiro corto. «Hai condannato te stesso e noi per la tua stupida burocrazia! Per la tua Arca perfetta! Hai buttato via tutto per un bracciale dimenticato sulla testa di quel ridicolo bobble-head di Darth Vader!»
+Il video terminò. Lo schermo tornò nero.
 
-Si accasciò di nuovo a terra, ansante, in mezzo al disordine. L'Arca L-022, con i suoi filtri per l'aria e i suoi muri antiesplosione, non le era mai sembrata così simile a una tomba. Una tomba bellissima, sicura, e insopportabilmente vuota.
+«È morto», disse Mira.
+
+Lo disse piano, come se la parola pesasse. Si piegò in due, aggrappata al bordo del terminale, e vomitò sul pavimento perfetto. Poi scivolò a terra, con le ginocchia contro il petto, e pianse a lungo. La voce si fece sempre più roca, finché non rimase quasi niente.
+
+Smise.
+
+Si passò il dorso della mano sulla faccia.
+
+«Un contrattempo», ripeté a voce alta.
+
+Si alzò e cominciò a camminare, da una parete all’altra.
+
+«Avevi tutta la giornata. Un’ora dopo di me, avevi detto. Cinque minuti in ufficio.» Si fermò. «Il bracciale. Sei andato a prendere quel maledetto bracciale. E le tue porte non ti hanno aperto.»
+
+Le mani le salirono alla bocca.
+
+«Ti ho lasciato dormire», sussurrò. «Mi hai chiesto di non svegliarti, e io ti ho lasciato dormire.»
+
+Restò così qualche secondo. Quando abbassò le mani, il viso era un altro.
+
+«Brutto idiota!» urlò. La voce si infranse contro le pareti insonorizzate. «Brutto, cieco, stupido idiota!»
+
+Afferrò il vassoio metallico del distributore e lo scagliò contro il terminale, con tutta la forza che aveva. Il metallo rimbalzò con un boato sordo. Sul display si aprì una ragnatela di crepe.
+
+Non le bastò. Prese a calci il letto. Strappò via le coperte ben piegate. Buttò all’aria, un pezzo alla volta, la stanza che Vince aveva disegnato per lei.
+
+«Mi hai lasciata sola!» gridò verso l’angolo del soffitto, alla telecamera. Aveva le mani tra i capelli. «Hai condannato te stesso e noi per la tua stupida burocrazia! Per la tua Arca perfetta! Hai buttato via tutto per un bracciale dimenticato sulla testa di quel ridicolo bobble-head di Darth Vader!»
+
+La telecamera non si mosse.
+
+Mira si accasciò in mezzo al disordine, ansante.
+
+Dopo un po’ il distributore a parete si aprì, con il solito sibilo. Fuori scivolò un altro pasto. Un altro vassoio, identico al primo.
