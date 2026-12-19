@@ -3,17 +3,13 @@
 
 Le strutture risultavano intatte.
 
-Le pareti curve e bianche riflettevano la luce in modo uniforme. Non c’erano tracce di polvere. Non si osservavano ombre. L’ambiente appariva ordinato.
+Le pareti curve e bianche riflettevano la luce in modo uniforme. Non c’erano tracce di polvere. Non si osservavano ombre.
 
 La donna camminava davanti a me.
 
-Non avevo informazioni personali su di lei. Sapevo chi rappresentava nel sistema. O, più precisamente, quale ruolo le era stato assegnato.
+Non avevo informazioni personali su di lei. Sapevo soltanto quale ruolo le era stato assegnato.
 
-Procedeva lungo il corridoio con passo regolare.
-
-I capelli rossi erano raccolti con precisione funzionale. Le spalle restavano dritte. Il volto era pallido, senza trucco visibile, e l’espressione non cambiava.
-
-Il comportamento risultava controllato.
+Procedeva lungo il corridoio con passo regolare, una mano ferma all’altezza della vita. Volto pallido, capelli rossi raccolti, nessun trucco visibile.
 
 Non mostrava segni di affaticamento.
 
@@ -23,59 +19,35 @@ Non rallentava.
 
 Quando si fermava, sembrava fermarsi anche il resto. Il corridoio restava immobile, come se fosse la sua presenza a regolarlo.
 
-Nel sistema era indicata come **Signora**.
+Nel sistema era indicata come Signora. Non disse il suo nome e non chiese il mio.
 
-Per tutto il tempo di osservazione non pronunciò alcun nome. Né il mio né il suo.
-
-La comunicazione era unidirezionale.
-
-Io la seguivo alla distanza operativa prevista. Cercavo di tenere il passo senza interferire con la sua traiettoria.
+Io la seguivo alla distanza operativa prevista. Avevo la divisa grigia in ordine e il terminale portatile stretto contro il petto.
 
 Era il mio primo incarico operativo.
 
-Il primo accesso reale all’ambiente.
+I documenti preparatori richiedevano un comportamento passivo. Non parlare. Non attirare l’attenzione. Annotare.
 
-I documenti preparatori richiedevano, per la fase iniziale, un comportamento passivo. Non parlare. Non attirare l’attenzione. Seguire le istruzioni ricevute.
+Annotavo. Le dita facevano un rumore minimo sullo schermo. Cercai di ridurlo.
 
-Camminavo alle sue spalle, il terminale portatile stretto contro il petto, come previsto dalle procedure di ingresso.
+A un certo punto parlò lei, senza voltarsi. La voce era bassa, l’intonazione stabile. Disse che cosa si aspettava da me. Nessun rumore. Nessuna domanda.
 
-La donna parlava senza voltarsi.
+Annuii, per indicare ricezione. Non poteva vedermi.
 
-La voce era bassa, l’intonazione stabile. Non faceva pause. Elencava le mansioni, le responsabilità assegnate, i protocolli principali del sistema.
+Il corridoio era una curva continua, senza spigoli. Avanzavamo, e nell’ambiente non cambiava niente.
 
-Ogni tanto annuivo, per indicare ricezione.
+Dopo alcuni minuti si fermò davanti a una delle stanze laterali. Posò una mano sulla parete e la tenne lì un momento.
 
-Non intervenivo.
+La porta scivolò via con un suono breve.
 
-Il terminale registrava le frasi. Non tutte mi risultavano subito utili.
+Lei restò sulla soglia. Mi fece un piccolo gesto, senza guardarmi. La mia presenza accanto a lei non era più richiesta.
 
-Il corridoio era una curva continua, senza spigoli e senza porte evidenti. Avanzavamo, e nell’ambiente non cambiava niente.
+Entrai. La porta si richiuse.
 
-Dopo alcuni minuti la donna si fermò.
-
-Davanti a lei una sezione della parete si illuminò appena. Lei ci posò una mano.
-
-Un suono breve.
-
-La parete scivolò di lato, senza resistenza apparente. Dietro c’era una stanza.
-
-La donna mi fece un piccolo gesto con la mano. Dovevo entrare.
-
-Eseguii.
-
-Al centro della stanza c’era una postazione operativa. Un banco di lavoro lineare, una sedia singola, un terminale spento.
-
-Tutto appariva già configurato.
-
-Non erano presenti altri oggetti.
+Al centro della stanza c’era la postazione di monitoraggio. Un banco lineare, una sedia singola, un terminale spento. Non erano presenti altri oggetti.
 
 Mi sedetti.
 
-Dopo alcuni secondi la luce cambiò di intensità e si stabilizzò su un livello uniforme.
-
 Il terminale si attivò da solo.
-
-Testo visualizzato:
 
 **TRACCIA: CATEGORIA NON CLASSIFICATA** **STATO: VIVO**
 
@@ -85,102 +57,74 @@ Il termine *Vivo* risultava inatteso.
 
 Considerai le possibilità operative. Un errore di sistema. Un’etichetta temporanea non aggiornata. Una classificazione ancora da definire.
 
-Lo schermo non dava altre spiegazioni.
-
-Apro il modulo di accesso dal terminale.
-
-L’interfaccia risulta già compilata.
-
-Campi visualizzati:
+Aprii il modulo di accesso. Era già compilato.
 
 Codice di accesso: **attivo**. Protocollo: **osservazione passiva**. Approvazione temporanea: **in attesa**.
 
-Non risultano modifiche effettuate da me durante la sessione corrente.
+Non risultavano modifiche effettuate da me. Non era possibile determinare quando il modulo fosse stato compilato, né da quale utente operativo.
 
-Non è possibile determinare quando il modulo sia stato compilato, né da quale utente operativo.
+Registrai l’anomalia come informazione secondaria e avviai la sequenza.
 
-Registro l’anomalia come informazione secondaria e continuo la procedura.
+Lo schermo cambiò intensità. Comparve il flusso video.
 
-Avvio la sequenza di scansione.
+Riconobbi il corridoio. Era quello che avevo appena percorso: le pareti curve, la superficie continua, nessun elemento sporgente.
 
-Lo schermo cambia intensità e attiva la proiezione del flusso video.
-
-Compare una figura umana.
-
-Soggetto: femminile.
+Soggetto: femminile. Capelli rossi.
 
 Condizione osservabile: gravidanza evidente.
 
-Il soggetto cammina piano lungo un corridoio bianco. Le caratteristiche strutturali sono compatibili con quello attraversato in precedenza: pareti curve, superficie continua, nessun elemento sporgente.
+Camminava piano, una mano sul ventre. Dietro di lei, al margine dell’inquadratura, c’era una divisa grigia con un terminale portatile. La distanza operativa era corretta.
 
-Tiene una mano sul ventre.
+Concentrai l’attenzione sul volto.
 
-Poi si ferma e appoggia l’altra a una delle pareti. Il gesto sembra indicare la ricerca di un punto di contatto con la superficie.
+La qualità dell’immagine era elevata. Non rilevai variazioni significative nell’espressione.
 
-Concentro l’attenzione sul volto.
+Il tempo indicato sul contatore era **\[T: 12:47:03\]**.
 
-La qualità dell’immagine è elevata. I tratti del viso, la postura e i movimenti sono distinguibili con chiarezza. Non rilevo variazioni significative nell’espressione.
+La donna si fermò. Andò piano alla parete di una stanza e ci posò una mano. La posizione della parete corrispondeva a quella della stanza in cui mi trovavo.
 
-Apro il pannello laterale per consultare i dati associati alla registrazione.
+Le labbra si mossero.
 
-La durata complessiva del flusso è superiore alle aspettative iniziali. La porzione visualizzata corrisponde alla parte finale della sequenza.
+L’audio del flusso non era attivo. Non fu possibile acquisire le informazioni verbali.
 
-Il tempo indicato sul contatore è **\[T: 12:47:03\]**.
-
-Non sono presenti marcatori di ingresso o segmenti indicizzati.
-
-Nel video il soggetto si ferma di nuovo.
-
-Va piano alla parete di una stanza e ci posa una mano.
-
-La posizione della parete corrisponde alla struttura presente nella stanza in cui mi trovo.
-
-Il soggetto sembra parlare.
-
-L’audio del flusso non è attivo.
-
-Non vengono registrate informazioni verbali.
-
-Avvio manualmente lo scorrimento inverso della sequenza.
-
-Obiettivo: identificare l’inizio della registrazione.
-
-Sul terminale compare l’indicazione di sistema:
+Avviai lo scorrimento inverso, per identificare l’inizio della sequenza.
 
 **\[RIAVVOLGIMENTO IN CORSO – FLUSSO DATI ATTIVO\]**
 
-L’ultima immagine resta sullo schermo per alcuni secondi.
+L’ultima immagine restò sullo schermo per alcuni secondi. La donna era rivolta verso la telecamera.
 
-Il soggetto femminile è rivolto verso la telecamera.
+Non era possibile determinare se sapesse di essere osservata.
 
-Non è possibile determinare se stia osservando il dispositivo di ripresa.
+La chiamata arrivò mentre la sequenza stava ancora scorrendo. Un avviso di priorità: ASSISTENZA TECNICA. Chiusi l’interfaccia.
 
-La chiamata operativa arriva mentre la sequenza sta ancora scorrendo. Sullo schermo compare un avviso di priorità. Resta visibile alcuni secondi, poi chiudo l’interfaccia per rispondere.
+Segnalazioni di questo tipo erano frequenti durante il monitoraggio. La procedura era semplice. Raggiungere il punto di interazione. Mantenere un tono neutro. Attenersi alle formulazioni del manuale.
 
-Secondo i protocolli, segnalazioni di questo tipo sono frequenti durante il monitoraggio. La procedura è semplice: raggiungere il punto di interazione, mantenere un tono neutro, attenersi alle formulazioni del manuale.
+Attraversai il corridoio e ripassai sul terminale le frasi standard. Erano poche, senza varianti. Non doveva essere possibile commettere errori rilevanti.
 
-Mi alzo e attraverso il corridoio. Ripasso sul terminale le frasi standard. Sono poche, ripetitive, senza varianti. Non dovrebbe essere possibile commettere errori rilevanti.
+La porta laterale si aprì. Entrai con il terminale già acceso in mano.
 
-Quando entro nella stanza la donna è già presente. L’interazione inizia subito.
+«Ha richiesto assistenza, Signora.»
 
-Le domande non sono diverse da quelle previste negli esempi del manuale. Il ritmo però appare più serrato rispetto alle simulazioni operative.
+Era in piedi davanti al pannello. L’interazione iniziò subito.
 
-A ogni mia risposta segue quasi immediatamente una nuova domanda.
+Le sue richieste rientravano negli esempi del manuale. Risposi con le formulazioni previste, nell’ordine indicato. Consultai il terminale due volte, per verificare la sequenza. Tenni gli occhi sullo schermo più del necessario.
 
-Continuo a usare le formulazioni previste. Consulto il terminale due volte, per verificare la sequenza. Le frasi risultano corrette. Le ripeto nell’ordine indicato.
+Poi lei rimase in silenzio.
 
-L’interazione prosegue per alcuni minuti senza variazioni rilevanti.
+Attesi alcuni secondi.
 
-Poi la donna smette di fare domande e rimane in silenzio.
+«Posso fare altro per lei?»
 
-Attendo alcuni secondi, nel caso siano previste altre richieste. Non ne arrivano.
+«No.»
 
-Secondo procedura concludo l’interazione e lascio la stanza.
+Annuii. Era la risposta prevista.
 
-La porta si richiude alle mie spalle. Nel corridoio controllo sul terminale le risposte fornite e le confronto con quelle del protocollo.
+Lasciai la stanza. La porta si richiuse alle mie spalle.
 
-Non risultano errori evidenti.
+Nel corridoio controllai le risposte fornite e le confrontai con quelle del protocollo.
 
-Il sistema non genera segnalazioni.
+Non risultavano errori evidenti.
 
-Nessun nuovo avviso compare sul terminale.
+Il sistema non generò segnalazioni.
+
+Nessun nuovo avviso comparve sul terminale.
