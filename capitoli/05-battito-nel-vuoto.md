@@ -3,53 +3,53 @@
 
 **\[014·02 — OCCHIALI RA — MIRA\_MARLOW\_100 — G+00 06:52–07:04\]**
 
-Mira sollevò il polso e avvicinò il bracciale allo scanner ellittico. Il dispositivo era incastonato nella parete, bianco candido, della stessa purezza sterile che ricopriva ogni superficie intorno a lei.
+Mira alzò il polso e avvicinò il bracciale allo scanner. Era un ovale incassato nella parete, bianco candido, della stessa purezza sterile di ogni superficie intorno a lei.
 
-Per un attimo esitò. Tirò fuori dalla tasca il cartoncino della busta e lo tenne davanti agli occhi: poche righe precise, quasi fredde. *Avvicina il bracciale. Attendi l’apertura.*
+Esitò. Tirò fuori dalla tasca il cartoncino della busta e lo tenne davanti agli occhi. Poche righe precise, quasi fredde. *Avvicina il bracciale. Attendi l’apertura.*
 
-«E va bene…» mormorò tra sé, appena udibile.
+«E va bene…» mormorò, appena udibile.
 
-Il sensore emise un lampo lattiginoso.
+Il sensore mandò un lampo lattiginoso.
 
-Subito dopo, la porta scivolò di lato con un sibilo lungo e morbido, come un respiro trattenuto troppo a lungo. L’HUD degli occhiali registrò un salto di pressione e di temperatura. Sembrava il respiro di una stanza chiusa da anni.
+La porta scivolò di lato con un sibilo lungo e morbido, come un respiro trattenuto troppo a lungo. L’HUD degli occhiali registrò un salto di pressione e di temperatura. Sembrava il respiro di una stanza chiusa da anni.
 
 Mira fece un passo avanti.
 
-La camera di compensazione la inghiottì senza cerimonie. Pareti bianche. Pavimento bianco. Luce diffusa, senza una sorgente visibile. Tutto così uniforme da cancellare i contorni delle cose.
+La camera di compensazione la inghiottì senza cerimonie. Pareti bianche. Pavimento bianco. Una luce diffusa, senza sorgente visibile. Tutto così uniforme che le cose perdevano i contorni.
 
-Alle sue spalle, il portello si richiuse con un colpo morbido.
+Alle sue spalle il portello si richiuse con un colpo morbido.
 
-Il suono fu breve, ma definitivo.
+Il suono fu breve. Definitivo.
 
-Il mondo esterno — già ridotto a un ronzio lontano nella sua memoria — si spense del tutto, come una radio che qualcuno aveva girato lentamente fino allo zero.
+Il mondo di fuori, già ridotto a un ronzio lontano, si spense del tutto, come una radio che qualcuno aveva girato piano fino allo zero.
 
-Rimase solo l’aria dell’Arca.
+Restò solo l’aria dell’Arca.
 
-Sull’HUD, l’analisi dell’aria scorreva in una riga sola: ozono, tracce metalliche, nessun particolato. E qualcosa di più difficile da nominare.
+Sull’HUD l’analisi scorreva in una riga sola: ozono, tracce metalliche, nessun particolato. E qualcosa di più difficile da nominare.
 
 Solitudine.
 
-Il Silenzio.
+Il silenzio.
 
-Non era semplice assenza di rumore, ma qualcosa di più concreto, quasi tangibile, un vuoto denso che premeva contro i timpani con una costanza inquieta, più assordante di qualsiasi urlo, come se l’aria stessa avesse dimenticato come vibrare e ora si limitasse a comprimere ogni suono prima ancora che potesse nascere.
+Non era solo assenza di rumore. Era qualcosa di più concreto, quasi da toccare. Un vuoto denso che premeva sui timpani, più assordante di un urlo. Come se l’aria si fosse dimenticata di vibrare, e schiacciasse ogni suono prima che potesse nascere.
 
-Era il silenzio che aveva inghiottito tutto: le voci delle persone, il ronzio dei motori, il traffico incessante della vita di prima, le risate improvvise che un tempo riempivano gli spazi senza pensarci.
+Era il silenzio che aveva inghiottito tutto. Le voci della gente, il ronzio dei motori, il traffico di sempre. Le risate improvvise che un tempo riempivano le stanze senza che nessuno ci pensasse.
 
-Nulla di tutto questo esisteva più lì dentro.
+Lì dentro non ce n’era più niente.
 
-Mira avanzava lentamente, quasi senza rendersene conto, con passi leggeri e misurati che sfioravano il pavimento bianco; il contatto della suola produceva un fruscio appena percettibile, eppure quel minimo suono le sembrava troppo forte, quasi un disturbo in un luogo che pareva pretendere rispetto.
+Mira avanzò piano, con passi leggeri e misurati. Le suole sul pavimento bianco facevano un fruscio appena percettibile. Anche quel minimo suono sembrava troppo, un disturbo in un posto che pretendeva rispetto.
 
 Per questo rallentò.
 
-I piedi si posarono con più cautela.
+Posò i piedi con più cura.
 
 Quasi in punta.
 
-Non perché temesse di svegliare qualcuno — l’Arca sembrava vuota come lo spazio oltre le sue pareti — ma perché quel silenzio aveva qualcosa di sacro, come l’aria immobile di una cattedrale abbandonata dove ogni gesto appare improvvisamente fuori posto.
+Non per paura di svegliare qualcuno. L’Arca sembrava vuota come lo spazio oltre le sue pareti. Ma quel silenzio aveva qualcosa di sacro, come l’aria ferma di una cattedrale abbandonata, dove ogni gesto all’improvviso è fuori posto.
 
-Inspirò lentamente.
+Inspirò piano.
 
-Nel microfono degli occhiali il respiro si fece più profondo. Sembrava che Mira avesse bisogno di rompere quella quiete assoluta, solo per ricordare a se stessa che la voce umana esisteva ancora.
+Nel microfono degli occhiali il respiro si fece più profondo. Forse aveva bisogno di rompere quella quiete, solo per ricordarsi che la voce umana esisteva ancora.
 
 «C’è qualcuno…?» sussurrò.
 
@@ -59,97 +59,99 @@ Il silenzio la accolse.
 
 E la cancellò.
 
-Mira portò lentamente una mano al ventre, quasi senza accorgersene, come se quel gesto fosse diventato ormai un riflesso naturale del suo corpo, e quando il palmo si posò sul tessuto del vestito, la stoffa si sollevò appena sotto le dita: prima una pressione timida, poi un piccolo calcetto, seguito da un lento capovolgersi interno, come se la minuscola creatura stesse cercando la posizione più comoda dentro il suo guscio caldo e protetto.
+Mira portò una mano al ventre, quasi senza accorgersene. Ormai era un riflesso. Sotto il palmo la stoffa del vestito si sollevò appena. Prima una pressione timida, poi un calcetto. Poi un lento capovolgersi, come se il bambino cercasse la posizione più comoda nel suo guscio caldo.
 
-Nel silenzio assoluto dell’Arca quel movimento sembrava amplificarsi, trasformandosi in qualcosa di più di una semplice sensazione fisica: era quasi un ritmo segreto, una presenza discreta ma insistente che si opponeva alla vastità muta dello spazio che li circondava.
+Nel silenzio dell’Arca quel movimento sembrava amplificarsi. Era quasi un ritmo segreto, una presenza discreta e insistente contro tutto quel vuoto.
 
-Mira inspirò lentamente, lasciando la mano dov’era, e mentre il bambino si muoveva ancora una volta sotto la sua pelle — con la calma di un piccolo navigatore che aggiusta la rotta nel suo mare privato — le sfuggì un sussurro appena percettibile.
+Mira tenne la mano dov’era. Il bambino si mosse ancora, con la calma di un piccolo navigatore che aggiusta la rotta nel suo mare privato.
 
 «Siamo qui…»
 
-La frase rimase sospesa nell’aria immobile, ma non era davvero destinata alla stanza né al silenzio che la riempiva; era rivolta a quella presenza nascosta dentro di lei, l’unica cosa che in quel momento le appariva completamente reale, tangibile, capace di opporsi con ostinazione alla desolazione dell’Arca e al vuoto cosmico oltre le sue pareti.
+Non lo diceva alla stanza, né al silenzio. Lo diceva a lui. L’unica cosa che in quel momento sembrava del tutto reale.
 
-Perché mentre tutto il resto sembrava distante, irreale, quasi dissolto nel grande silenzio del mondo che era stato, quel piccolo battito continuava a muoversi dentro di lei con una determinazione quieta, come una promessa che nessuno stava ascoltando — e che tuttavia non smetteva di esistere.
+Tutto il resto era lontano, quasi sciolto nel grande silenzio del mondo di prima. Quel piccolo battito invece continuava a muoversi dentro di lei, quieto e ostinato, come una promessa che nessuno stava ascoltando. E che tuttavia non smetteva di esistere.
 
-Quando sollevò lo sguardo, Mira si rese conto che nella stanza non era sola.
+Quando alzò lo sguardo, non era più sola.
 
-Di fronte a lei, a pochi passi di distanza, stava un uomo che non era Vince.
+A pochi passi da lei c’era un uomo. Non era Vince.
 
-La constatazione arrivò prima come una sensazione — un dettaglio fuori posto nel campo visivo — e solo dopo come un pensiero completo, mentre i suoi occhi scorrevano lentamente sulla figura che la osservava in silenzio: un estraneo alto, avvolto in una tuta grigio chiaro che sembrava assorbire la luce lattiginosa della stanza, con il volto composto in un’espressione serena ma difficile da decifrare, come se ogni emozione fosse stata accuratamente smussata prima di arrivare in superficie.
+Lo vide prima come un dettaglio fuori posto nel campo visivo, poi come una persona. Alto, in una tuta grigio chiaro che si beveva la luce lattiginosa della stanza. Il viso sereno e difficile da leggere, come se ogni emozione fosse stata smussata prima di arrivare in superficie.
 
 L’uomo non si mosse subito.
 
-La guardò per un istante, con una calma che non era ostile ma nemmeno familiare, poi fece un passo avanti e le porse una borsa di tela con un gesto lento e misurato, quasi rituale.
+La guardò un momento, con una calma né ostile né familiare. Poi fece un passo avanti e le porse una sacca di tela, con un gesto lento, quasi un rito.
 
-Il tessuto frusciò appena quando Mira la prese tra le mani.
+La tela frusciò appena quando Mira la prese.
 
 Dentro c’era una tuta.
 
-La tirò fuori per metà, abbastanza da vedere il colore: un bianco puro, immacolato, così luminoso da sembrare quasi abbagliante contro il grigio morbido della divisa dell’uomo e il bianco più opaco delle pareti.
+La tirò fuori a metà, quanto bastava per vedere il colore. Un bianco puro, immacolato, quasi abbagliante contro il grigio morbido dell’uomo e il bianco più opaco delle pareti.
 
-Quando rialzò lo sguardo, l’estraneo aveva leggermente chinato il capo.
+Quando rialzò gli occhi, lui aveva chinato appena il capo. Un gesto piccolo e preciso. Poteva essere deferenza. O una scusa data in anticipo.
 
-Il gesto era piccolo, ma preciso — poteva essere deferenza, oppure una forma di scusa anticipata — e quando parlò la sua voce uscì bassa, controllata, neutra come un tono registrato.
+Parlò basso, controllato, con una voce neutra come una registrazione.
 
 «Deve cambiarsi, signora, e consegnarmi la borsa.»
 
-Mira provò ad obbiettare alzando il dito indice, ma il grigio continuò «Non è possibile introdurre oggetti nell’Ark.»
+Mira alzò l’indice per obiettare. Lui continuò.
 
-L’uomo prese la borsa dalle sue mani. Dalla zip spuntava appena il nastro rosso del pacchetto.
+«Non è possibile introdurre oggetti nell’Arca.»
 
-Non era un ordine pronunciato con durezza, eppure nella frase non c’era spazio per una risposta diversa.
+Non lo disse con durezza. Ma nella frase non c’era posto per un’altra risposta.
 
 Solo l’attesa.
 
-Le istruzioni arrivarono senza fretta, ma con una precisione che non lasciava spazio a interpretazioni, e mentre l’uomo parlava Mira ebbe l’impressione che ogni parola fosse stata estratta da un protocollo già scritto, come se stesse ascoltando la voce di un manuale operativo incarnato in una persona.
+Prese la borsa dalle sue mani. Dalla zip spuntava appena il nastro rosso del pacchetto.
+
+Poi le istruzioni. Arrivarono senza fretta e senza margini. Sembrava di sentir parlare un manuale operativo, con la voce di un uomo.
 
 Indossare la tuta bianca.
 
-Riporre gli abiti che aveva addosso — il vestito, le scarpe, qualsiasi oggetto personale — nella stessa sacca che lui le aveva appena consegnato.
+Mettere gli abiti che aveva addosso, il vestito, le scarpe, ogni oggetto personale, nella sacca che lui le aveva appena dato.
 
-Null’altro.
+Nient’altro.
 
-Mira rimase immobile per un momento, con la tela tra le dita, avvertendo il peso silenzioso di quella richiesta che, sotto la superficie educata del tono, possedeva la rigidità di una procedura inevitabile.
+Mira restò ferma, la tela fra le dita. Sotto il tono educato, la richiesta aveva la rigidità di una procedura.
 
-«Qui?» chiese infine, sollevando appena lo sguardo.
+«Qui?» chiese alla fine, alzando appena gli occhi.
 
-L’uomo annuì con un movimento minimo.
+L’uomo annuì, un movimento minimo.
 
 «Sì, signora.»
 
-Il silenzio che seguì sembrò espandersi nella stanza.
+Il silenzio che seguì si allargò nella stanza.
 
-Mira abbassò lo sguardo sulla tuta che teneva tra le mani e comprese lentamente la natura del gesto che le veniva richiesto: non era soltanto cambiarsi d’abito, ma attraversare una soglia invisibile, partecipare a una specie di rituale di spoliazione in cui ogni oggetto del mondo di prima — il tessuto che aveva scelto quella mattina, le scarpe consumate dal camminare, i piccoli effetti personali che portavano ancora tracce della sua vita — doveva essere lasciato indietro, piegato e chiuso in quella borsa come qualcosa che non le apparteneva più.
+Mira guardò la tuta che aveva in mano. Non si trattava solo di cambiarsi. Era una soglia. Una specie di rito di spoliazione: il vestito scelto quella mattina, le scarpe consumate dal camminare, le piccole cose che portavano ancora addosso la sua vita. Tutto doveva restare lì, piegato e chiuso in una sacca, come roba non più sua.
 
 **\[015·01 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+00 07:04–07:41\]**
 
-Quando iniziò a muoversi, la stanza sembrò amplificare ogni gesto.
+Quando cominciò a muoversi, la stanza sembrò amplificare ogni gesto.
 
-Il fruscio della stoffa che scivolava via dalle spalle. Il leggero tonfo delle scarpe sul pavimento liscio. Il suono del tessuto ripiegato.
+Il fruscio della stoffa che scivolava dalle spalle. Il tonfo leggero delle scarpe sul pavimento liscio. Il suono del tessuto ripiegato.
 
-Perfino il ritmo del suo respiro sembrava più forte, come se l’aria stessa dell’Arca ascoltasse.
+Perfino il respiro sembrava più forte, come se l’aria dell’Arca ascoltasse.
 
-E mentre si cambiava sotto lo sguardo discreto dell’uomo grigio, sembrava che qualcosa della sua identità stesse rimanendo dentro quella borsa insieme ai vestiti, come se il mondo da cui proveniva fosse stato ridotto a pochi oggetti piegati con cura.
+Si cambiò sotto lo sguardo discreto dell’uomo grigio. Pezzo dopo pezzo, il mondo da cui veniva diventava pochi oggetti piegati con cura.
 
 Non fece altre domande.
 
 Né lui offrì spiegazioni.
 
-Quando ebbe finito di vestirsi, Mira rimase per un momento immobile al centro della stanza, quasi sorpresa dall’immagine che le restituiva il riflesso opaco delle superfici bianche attorno a lei.
+Quando ebbe finito, Mira restò ferma al centro della stanza. Le superfici bianche le restituivano un riflesso opaco.
 
-La tuta la avvolgeva completamente, dal collo fino alle scarpe integrate, e il tessuto candido aderiva al suo corpo con una semplicità funzionale che cancellava ogni dettaglio personale, al punto che, immersa in quell’ambiente uniforme e lattiginoso, la sua figura sembrava dissolversi nel paesaggio stesso dell’Arca, come un fantasma niveo che avesse appena preso forma dentro una distesa di luce fredda.
+La tuta la copriva tutta, dal collo alle scarpe integrate. Il tessuto candido aderiva al corpo con una semplicità funzionale che cancellava ogni dettaglio. In quel bianco uniforme la sua figura quasi si scioglieva nella stanza, come un fantasma appena preso forma dentro una distesa di luce fredda.
 
-Per un istante le parve quasi di sparire.
+Per un istante sembrò quasi sparire.
 
-Se qualcuno fosse entrato in quel momento, forse avrebbe faticato a distinguerla dalle pareti e dal pavimento, tanto perfetta era la continuità tra il bianco dell’abito e quello dell’ambiente che la circondava.
+Chi fosse entrato in quel momento forse avrebbe faticato a distinguerla dalle pareti e dal pavimento.
 
-Eppure due dettagli rompevano quell’illusione.
+Eppure due dettagli rompevano l’illusione.
 
-Il primo erano i suoi capelli.
+Il primo erano i capelli.
 
-Scivolavano liberi sulle spalle in una massa viva di rosso intenso, una cascata di colore caldo che sembrava ardere nel chiarore uniforme della stanza, come una fiamma improvvisa accesa nel mezzo di un paesaggio monocromatico.
+Le scendevano liberi sulle spalle, di un rosso intenso, vivo. Nel chiarore uniforme della stanza sembravano ardere, come una fiamma accesa in un paesaggio senza colore.
 
-Il secondo era qualcosa di ancora più inatteso.
+Il secondo era più inatteso.
 
 Il profumo.
 
@@ -159,49 +161,41 @@ Mira si portò una ciocca al viso e chiuse gli occhi, come per trattenere qualco
 
 Lavanda, doveva essere. L’ultima cosa rimasta del mondo di prima.
 
-L’uomo grigio, poco distante, la osservò per un istante.
+L’uomo grigio, poco distante, la guardò per un momento.
 
-Poi disse semplicemente:
+Poi disse soltanto:
 
 «Perfetto.»
 
-La parola cadde nella stanza con la stessa neutralità delle altre.
+La parola cadde nella stanza neutra come le altre.
 
-Ma Mira non poté fare a meno di pensare che, nonostante tutto quel bianco, qualcosa di lei non fosse stato cancellato davvero.
+Eppure, in mezzo a tutto quel bianco, qualcosa di lei non era stato cancellato davvero.
 
-Mira lasciò vagare lo sguardo nella stanza finché non ritrovò la figura grigia dell’uomo che l’aveva accompagnata lì dentro, ma quando i loro occhi rischiarono di incrociarsi sembrò accorgersi di non sapere come rivolgersi a lui, e per un attimo abbassò gli occhi.
+Mira cercò con gli occhi l’uomo grigio. Quando gli sguardi stavano per incrociarsi, abbassò i suoi. Non sapeva come rivolgersi a lui.
 
 Lui l’aveva chiamata *signora*.
 
 Solo quello.
 
-Nessuna presentazione, nessun nome, nessuna frase di circostanza che stabilisse anche solo un minimo di rapporto umano tra loro due. Lei aveva annuito appena, quasi automaticamente, e la cosa era finita lì.
+Nessun nome, nessuna presentazione, nessuna frase di circostanza. Niente che stabilisse fra loro anche solo un minimo di rapporto. Lei aveva annuito, quasi in automatico, e la cosa era finita lì.
 
-Adesso, in quella stanza bianca e silenziosa, erano soltanto due presenze anonime che condividevano lo stesso spazio, legate da un viaggio di cui lei non conosceva davvero le regole e da un destino che nessuno si era preso la briga di spiegare.
+In quella stanza bianca erano due presenze senza nome nello stesso spazio. Le legava un viaggio di cui lei non conosceva le regole, e un destino che nessuno si era preso la briga di spiegare.
 
-Persino l’identità, lì dentro, sembrava qualcosa di superfluo.
+Persino l’identità, lì dentro, sembrava superflua.
 
-Si sedette lentamente sulla panca integrata nella parete — un sedile profondo e sorprendentemente morbido, modellato nella struttura stessa della stanza — e mentre il corpo trovava una posizione comoda sentì i pensieri cambiare direzione, diventare più veloci, più insistenti, come se una porta interna si fosse improvvisamente spalancata.
+Si sedette piano sulla panca ricavata nella parete. Era profonda, più morbida di quanto sembrasse, modellata nella struttura stessa della stanza.
 
-Perché c’era una domanda che continuava a tornare.
+Gli occhi restarono fermi sulle linee curve della panca. Le labbra si mossero.
 
-Sempre la stessa.
+«Dove sei?» sussurrò, verso il portello chiuso.
 
-Dov’era Vince?
+Dovevano trovarsi tutti e due lì. L’Arca era l’unico posto progettato per reggere al caos che stava divorando il mondo di fuori. L’unico rifugio, quando tutto il resto smetteva di funzionare.
 
-Lo sguardo rimase fermo sulle linee curve della panca, ma la mente era già altrove, proiettata verso quell’assenza che iniziava a pesare sempre di più.
+Vince non c’era.
 
-Dovevano essere nell’Arca, questo era certo: l’unico luogo progettato per resistere al caos che stava divorando il mondo là fuori, l’unico rifugio possibile quando tutto il resto smetteva di essere affidabile.
-
-Eppure Vince non era lì.
-
-Peggio ancora, non aveva alcun modo di contattarlo, nessun dispositivo, nessun canale, nulla che potesse attraversare quel silenzio chiuso e sterile dell’Arca.
+E lei non aveva modo di chiamarlo. Nessun dispositivo, nessun canale. Niente che potesse attraversare quel silenzio chiuso e sterile.
 
 Era come cercare di gridare nello spazio.
-
-Il pensiero cominciò a correre più veloce.
-
-«Dove sei?» sussurrò, rivolta al portello chiuso.
 
 Le labbra si mossero di nuovo. Il microfono della stanza raccolse poche parole, dette a nessuno.
 
@@ -209,10 +203,10 @@ Le labbra si mossero di nuovo. Il microfono della stanza raccolse poche parole, 
 
 Sembrava che stesse ripetendo una frase non sua.
 
-Adesso però quelle parole sembravano pesare in modo diverso.
+Ma adesso quelle parole pesavano in un altro modo.
 
-Perché lei era arrivata.
+Lei era arrivata.
 
-Ma Vince no.
+Vince no.
 
-E quel *più tardi*, pronunciato con tanta sicurezza la sera prima, si stava allargando dentro di lei come un vuoto sempre più difficile da ignorare.
+E quel *più tardi*, detto con tanta sicurezza la sera prima, le si allargava dentro come un vuoto sempre più difficile da ignorare.
