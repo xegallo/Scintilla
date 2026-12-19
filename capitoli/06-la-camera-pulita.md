@@ -5,15 +5,13 @@
 
 Le strutture erano intatte. Stabili, come se il tempo avesse deciso di ignorarle e le avesse lasciate sospese in un’eternità silenziosa, dove niente si consumava davvero.
 
-Le pareti curve e bianche sembravano vive, lucide come gusci d’uovo appena levigati. Erano così fredde che non trattenevano nemmeno il vapore del respiro. La luce artificiale ci scivolava sopra senza trovare appigli e cancellava ogni ombra.
+Le pareti curve e bianche sembravano vive, lucide come gusci d’uovo appena levigati. La luce artificiale ci scivolava sopra senza trovare appigli e cancellava ogni ombra.
 
-Il registro ambientale riportava i valori di sempre.
+Il registro ambientale riportava i valori di sempre. Nessuna variazione.
 
-Ozono. Metallo. Nessuna variazione.
+«Ozono», disse Mira, a nessuno. «Ozono e metallo. Ormai ce l’ho in bocca.»
 
-Con il passare dei giorni Mira sembrava averli associati a qualcosa di più grande della stanza. Qualcosa che somigliava all’eternità.
-
-Camminava piano lungo il corridoio, una mano sul ventre gonfio. Ogni passo si spegneva subito nel pavimento lucido, come se il posto volesse cancellare ogni traccia di presenza umana.
+Camminava piano lungo il corridoio, le spalle dritte, una mano ferma sul ventre gonfio. Aveva l’aria di chi è abituato a farsi seguire. Ogni passo si spegneva subito nel pavimento lucido, come se il posto volesse cancellare ogni traccia di presenza umana.
 
 Il rumore dei suoi movimenti durava un istante.
 
@@ -21,13 +19,13 @@ Poi spariva.
 
 Muoversi lì dentro era come attraversare un ricordo troppo perfetto. Uno di quei momenti fermi nella memoria in cui ogni dettaglio resta immobile, nell’attimo prima che qualcosa finisca.
 
-E quella perfezione, più la guardava, più le dava fastidio.
+E quella perfezione, più la guardava, più sembrava darle fastidio.
 
 Non c’era niente di ostile. Niente di aggressivo. Era un ordine assoluto, calibrato per eliminare ogni deviazione, e non lasciava spazio alla vita.
 
 La luce restava costante, diffusa con una precisione quasi matematica. Nessuna zona diventava davvero scura o davvero luminosa. Nessun contrasto, nessun angolo d’ombra dove lo sguardo potesse riposare o dove la realtà potesse nascondere un difetto.
 
-Mentre avanzava, Mira sembrò accorgersene ancora una volta. Era questo a inquietarla più di tutto. Una perfezione silenziosa, fatta apposta per cancellare ogni piccola irregolarità che rende umano uno spazio.
+Mentre avanzava, Mira sembrò accorgersene ancora una volta. Sembrava questo a inquietarla più di tutto. Una perfezione silenziosa, fatta apposta per cancellare ogni piccola irregolarità che rende umano uno spazio.
 
 Lì dentro non c’erano ombre.
 
@@ -41,13 +39,21 @@ Non tossiva.
 
 Non si muoveva più del necessario.
 
-Lo tradiva solo il ticchettio delle dita sul terminale, breve e discreto, che si scioglieva subito nell’aria sterile del corridoio. Gli occhi restavano sullo schermo, come se il resto contasse poco.
+Lo tradiva solo il ticchettio delle dita sul terminale, breve e discreto, che si scioglieva subito nel corridoio. Gli occhi restavano sullo schermo, come se il resto contasse poco.
 
 Le spalle di Mira si irrigidirono appena.
 
+«Quel rumore», disse, senza voltarsi.
+
+Il ticchettio si fermò.
+
+«Lo ridurrò, signora.»
+
+Riprese un momento dopo, più piano. Mira non ringraziò.
+
 Sembrava che lui comparisse sempre senza essere chiamato. Come se sapesse già che cosa lei stava per fare. Come se guardasse ogni cosa prima ancora che lei decidesse di farla.
 
-Provò a guardarlo meglio, a cercargli qualcosa di più umano. L’età era difficile da dire. Sembrava giovane, ma non si capiva da cosa. Il viso era troppo pulito, troppo regolare. Nessuna piega di stanchezza, di ironia, di distrazione.
+Mira si voltò un momento a guardarlo, come per cercargli qualcosa di più umano. L’età era difficile da dire. Sembrava giovane, ma non si capiva da cosa. Il viso era troppo pulito, troppo regolare. Nessuna piega di stanchezza, di ironia, di distrazione.
 
 Aveva l’aria di uno studente diligente, di quelli che vogliono sembrare efficienti anche quando nessuno li guarda. Proprio quella compostezza lo rendeva un po’ irreale.
 
@@ -69,7 +75,7 @@ Mira non rallentò.
 
 Continuò a camminare lungo il corridoio bianco, la mano sul ventre, gli occhi davanti a sé.
 
-«Viva», rispose. Secca, senza addolcire la parola.
+«Viva», rispose. Secca, senza addolcire la parola. «E non me lo chieda ogni giorno.»
 
 Alle sue spalle il tecnico digitò qualcosa. Il ticchettio si sparse nell’aria e sparì.
 
@@ -83,7 +89,7 @@ Non si fermò. Girò la testa quanto bastava per guardarlo di lato, come per stu
 
 Il tecnico smise di digitare.
 
-Una pausa breve, quasi niente. Mira la notò.
+Una pausa breve, quasi niente. Mira sembrò notarla.
 
 Poi lui alzò gli occhi dal terminale.
 
@@ -95,7 +101,7 @@ Una pausa.
 
 La frase cadde nel silenzio, esatta come le altre. Quella sicurezza non sembrava sua. Sembrava del sistema che parlava con la sua voce.
 
-Si fermarono davanti a una delle stanze laterali. La porta scivolò via con il solito sibilo pulito, breve e levigato, più da organismo che da macchina.
+Mira si fermò davanti a una delle stanze laterali. Posò una mano sulla parete e aspettò, come si aspetta che qualcuno apra. Il tecnico si fermò con lei. La porta scivolò via con il solito sibilo pulito, breve e levigato, più da organismo che da macchina.
 
 Al centro della stanza c’era la capsula medica.
 
@@ -123,17 +129,9 @@ Andò piano alla parete di fronte e ci posò una mano.
 
 Il pannello registrò il contatto, senza variazioni di temperatura.
 
-Sotto il palmo c’era solo quella levigatezza. Una pelle artificiale troppo liscia per sembrare vera, troppo simmetrica per ricordare qualcosa di umano.
+«È fredda», disse. «E liscia. Sembra pelle, ma di una cosa morta.»
 
-Restò ferma un momento. Poi alzò gli occhi sul riflesso opaco della parete.
-
-Vide se stessa.
-
-Capelli spettinati.
-
-Occhi scavati.
-
-Un ventre pieno che, in quel momento, sembrava di qualcun altro.
+Restò ferma un momento. Poi alzò gli occhi sul riflesso opaco della parete. Il viso pallido, i capelli spettinati, gli occhi scavati. Guardò il ventre pieno come se fosse di qualcun altro.
 
 Quando parlò, la voce le uscì bassa.
 
@@ -142,6 +140,10 @@ Quando parlò, la voce le uscì bassa.
 Il tecnico non rispose.
 
 Digitò qualcosa sul terminale e mosse appena le spalle. Il commento era fuori dalle risposte previste dal protocollo.
+
+Mira alzò gli occhi verso l’angolo del soffitto, dove c’era la telecamera. La guardò a lungo. Poi fece un piccolo gesto con la mano, di lato, senza guardarlo.
+
+Il tecnico uscì.
 
 Mira tornò al terminale e aprì il diario elettronico. La luce fredda dello schermo le illuminò il viso. Le dita restarono sospese sopra la superficie, come se cercassero parole in un posto che non era fatto per i pensieri.
 
@@ -152,6 +154,10 @@ Poi scrisse.
 Si fermò un istante. Respirava piano.
 
 Poi aggiunse:
+
+*Stamattina ho cercato la lavanda nei capelli. Non c’è quasi più. Adesso so di ozono anch’io.*
+
+Le dita si fermarono di nuovo.
 
 *Ma io… io non sono un dato. Io respiro. Io sbaglio. Io aspetto.*
 
@@ -169,7 +175,17 @@ Per qualche secondo non successe niente. Poi la porta laterale si aprì con il s
 
 «Ha richiesto assistenza, signora.»
 
-Mira non perse tempo.
+Mira era in piedi davanti al pannello. Non perse tempo.
+
+«La luce. La voglio più bassa.»
+
+«L’intensità è fissata dal protocollo, signora.»
+
+«Allora la cambi.»
+
+«Non è previsto.»
+
+Mira aspettò, come se la risposta giusta dovesse ancora arrivare. Non arrivò.
 
 «Non riesco ad accedere al mio cloud.»
 
