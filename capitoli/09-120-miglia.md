@@ -3,54 +3,140 @@
 
 **\[017·02 — OCCHIALI RA — VINCE\_MARLOW\_099 — 06:55–08:12\]**
 
-Il telaio della EV vibrò in risposta all'accensione, un ronzio elettrico sordo. \[Vlog\] «Nota per l’archivio.» Un colpo di tosse gli raschiò la gola, denso e catatramoso. «Mai. Mai provare a guidare con la febbre.» Strinse le mani scivolose sul volante, le iridi lucide puntate oltre il parabrezza. «A meno che non sia l’unica fottuta opzione. L'unico modo per strappare la tua famiglia a un’apocalisse che il governo ha deciso di regolamentare con il bilancino.»
+Il telaio della EV vibrò all’accensione. Un ronzio elettrico, sordo.
 
-Oltre i vetri sigillati dell'abitacolo, le prime miglia venivano divorate dalle ruote con una fluidità spettrale, quasi irreale nella sua levigata perfezione. Le arterie urbane minori, che in un tempo remoto vibravano del caos congestionato di una vita disordinata, si offrivano ora allo sguardo come un reticolo sterile e svuotato; apparivano spogliate di ogni presenza, come se l'avvicinarsi inesorabile dell'oblio avesse già operato una pulizia chirurgica e definitiva sul tessuto cittadino. Il sole basso d'autunno faceva brillare l'asfalto come una lastra di metallo, uno specchio oscuro che rifletteva un cielo di un azzurro metallico e spietato, una cupola immensa priva della minima nuvola e, di riflesso, di qualsivoglia traccia di speranza.
+\[Vlog\]
 
-Vince manteneva la rotta immerso in un silenzio tombale e opprimente, fiancheggiato da una distesa di campagna desolata, mentre l'abitacolo pressurizzato lo sradicava inesorabilmente dalle ultime case di Bedford, lasciandosi alle spalle una scia di polvere e la carcassa dei suoi ricordi più logori. Con una manovra brusca, un guizzo dettato più dall'urgenza che dalla lucidità, tagliò la carreggiata per immettersi sulla superstrada a quattro corsie, divorando la rampa d'accesso che puntava inesorabile verso sud-est. Quella lingua d'asfalto rappresentava l'arteria fatale, la rotta migratoria di massa che convogliava chiunque in direzione di D.C. o verso l'illusione ancora più crudele di una salvezza dai contorni incerti.
+«Nota per l’archivio.» Un colpo di tosse gli raschiò la gola. «Mai. Mai provare a guidare con la febbre.»
 
-Al centro della console, il navigatore olografico sputava un cilindro di luce azzurrognola e intermittente, disegnando una topografia tridimensionale che sembrava liquefarsi, distorta dai riflessi del sole basso sul parabrezza. Quell'artificio luminoso guidava la marcia del veicolo attraverso le viscere svuotate del continente, sebbene Vince rifiutasse di posare lo sguardo sul display. La mappa non gli serviva affatto; l'intero itinerario sembrava già inciso nella sua mente, ripetendosi in un loop silenzioso come una litania di tappe obbligate e orribilmente pericolose.
+Le mani gli scivolavano sul volante. Le strinse.
 
-Poi, l'anomalia lacerò la monotonia febbrile del viaggio.
+«A meno che non sia l’unica fottuta opzione. L’unico modo per strappare la tua famiglia a un’apocalisse che il governo ha deciso di regolamentare con il bilancino.»
 
-Poco prima dell'imbocco monumentale della I-70, quell'enorme nastro d'asfalto concepito per divorare centinaia di chilometri in un baleno, Vince cominciò a notarli. Non si trattava di carcasse metalliche abbandonate a bordo strada, né di illusioni ottiche della febbre; erano sagome d'ombra, figure sfilacciate che si trascinavano con una ritmica spettrale e cadenzata proprio ai margini estremi della sua visione periferica. Dopo quasi un’ora di strade vuote, quel vuoto oceanico si era improvvisamente gremito di presenze umane. Sostavano in piccoli assembramenti frammentati, simili a detriti organici vomitati sulla sponda da una marea giunta al termine, e ognuno di quei volti era ostinatamente orientato verso di lui, calamitato nella sua direzione.
+Le prime miglia passarono lisce, quasi irreali. Le strade minori, quelle che una volta erano un disordine di macchine e di gente, adesso erano vuote. Un reticolo pulito. Sembrava che qualcuno fosse passato prima della fine a portare via tutto.
 
-\[Vlog\] Il respiro gli si incagliò nei polmoni, uno spasmo che gli raschiò i denti stretti. «Ma… che cazzo.» Sferrò un colpo secco sul volante, scuotendo la testa madida di sudore. «Vanno al contrario. Tornano indietro!»
+Il sole basso d’autunno faceva brillare l’asfalto come una lastra di metallo. Sopra, un cielo azzurro e duro, senza una nuvola. Era una bella giornata, e non prometteva niente.
 
-La carreggiata si era tramutata in un budello intasato da una fauna meccanica e umana in pura agonia, un torrente fangoso dove veicoli a motore che sputavano fumo nero si mescolavano a biciclette tremanti, pedoni sfiancati e perfino a un carro di legno grezzo trainato da cavalli madidi; un'intera famiglia Amish sedeva a bordo, incarnando un assurdo paradosso temporale scagliato nel cuore di quell'esodo tecnologico. Eppure, il vero abisso di quell'orrore, lo strappo crudele che disintegrava qualsiasi istinto di sopravvivenza, era rappresentato dal fiume umano che risaliva ciecamente la corrente. Intere stirpi familiari, le cui fisionomie apparivano incavate da un logoramento che deviava la semplice stanchezza cellulare per sfociare nel collasso dell'anima, stavano invertendo la rotta. Viaggiavano spogliati del superfluo, del tutto privi dei bagagli massicci o delle valigie voluminose che solitamente accompagnano le fughe. Le loro spalle erano solcate a sangue da cinghie di zaini rappezzati alla meno peggio, mentre le braccia restavano serrate a morsa attorno a sacchi di tela grezza e miseri fagotti. La prole non sprecava fiato per piangere; i fanciulli restavano aggrappati alle clavicole dei padri come zavorre inermi, i piccoli corpi ciondolanti nell'apatia di chi ha assorbito, con mostruosa e innaturale precocità, la gravità terminale degli eventi. Le loro pupille puntavano l'asfalto ruvido, rifiutando ostinatamente qualsiasi supplica o contatto visivo.
+Vince guidava in silenzio. Le ultime case finirono. Poi solo campagna, e nello specchietto una scia di polvere.
 
-Nessun burattinaio governativo orchestrava quel deflusso disperato, non v'era traccia di divise a incanalare la massa, né vibravano ordini gracchianti emessi da megafoni o trasmettitori militari. Soprattutto, mancava il lamento lacerante delle sirene a squarciare il cielo, rendendo quel silenzio assoluto un sudario infinitamente più opprimente. Si trattava di una marcia funebre scandita unicamente dal raschiare dei suoli consumati sul catrame, dallo stridere di qualche asse sbilenca e dall'ansimare ritmico dei polmoni collassati. Era l'eco agghiacciante di un'umanità intera che rinunciava a un traguardo, sfaldandosi lungo vettori opposti e ugualmente privi di una meta tangibile. La postura di quelle ombre che sfidavano la rotta, pur ammantata da una miseria atroce e manifesta, rimbombava nel cranio di Vince con una potenza superiore al frastuono di qualsiasi sirena d'allarme. Marciavano a ritroso, incontro all'oscurità che il resto del mondo tentava disperatamente di seminare alle proprie spalle, mossi dalla quieta e inesorabile determinazione di chi ha raschiato il fondo e ha esaurito ogni altra opzione possibile.
+Tagliò la carreggiata con una manovra brusca e prese la rampa della superstrada. Quattro corsie, verso sud-est. Era la strada che facevano tutti, quelli diretti a D.C. e quelli che inseguivano una salvezza qualunque, senza sapere bene dove fosse.
 
-«Fuggono,» mormorò Vince, le unghie conficcate a mezzaluna nel cuoio del volante. «Ma da cosa? Il fottuto timer è già scattato.» Una pausa. «Tornano indietro solo perché i loro maledetti nomi non sono su quella lista.»
+Al centro della console il navigatore olografico proiettava un cilindro di luce azzurra, intermittente. I riflessi del sole sul parabrezza scioglievano la mappa. Vince non la guardava mai. Sembrava conoscere la strada a memoria. Ogni tanto la mormorava, come si ripete una litania: una tappa, poi un’altra, tutte obbligate, tutte pericolose.
 
-Una sagoma femminile sbandò, lambendo pericolosamente la linea di demarcazione della corsia, e lo trafisse d'improvviso mentre l'auto le sfilava accanto; la pelle incrostata di sporcizia incorniciava uno sguardo di vetro, un abisso vuoto incollato sul finestrino blindato. Le sue dita scheletriche strozzavano al petto un orsacchiotto di pezza sfibrato. Vince deglutì a fatica, abbassando lo sguardo, schiacciato dal peso insostenibile di quella resa.
+Poi qualcosa cambiò.
 
-In prossimità del secondo svincolo, l'illusione di un deflusso incontrollato si infranse con brutalità contro il rigore d'acciaio di un blocco militare; un checkpoint temporaneo sbarrava l'orizzonte, eretto non con il logico scopo di respingere gli intrusi in entrata, bensì per sigillare in una morsa asfissiante chiunque tentasse disperatamente di sfuggire al perimetro. Una pattuglia di fanteria pesante, sculture di kevlar e visori tattici, piantonava gli accessi sotto la luce spietata dei pannelli a LED che vomitavano direttive implacabili nell'aria rovente: \[ATTENZIONE – USCITE NON AUTORIZZATE – SANZIONI PENALI\] \[ACCESSI ARCA: CONVALIDA BRACCIALE ENTRO LE 18:00\]
+Li notò poco prima dell’imbocco della I-70. Non erano macchine abbandonate, e non era la febbre. Erano sagome. Si trascinavano ai margini della strada, dove l’immagine degli occhiali si sfocava, tutte con lo stesso passo.
 
-La EV subì un brusco arresto indotto, i servofreni che gemettero mentre il sistema di guida autonoma si piegava, remissivo, all'onda di rallentamento forzato trasmessa dalle frequenze militari. Oltre il parabrezza, a pochi metri dal muso dell'auto, un uomo in camicia stracciata si sbracciava in modo convulso, scagliando la propria disperazione contro l'immobilità statuaria di due soldati. «Mia moglie! È già dentro, cazzo! E anche mio figlio!» Le corde vocali dell'uomo minacciavano di spezzarsi mentre sbatteva freneticamente uno schermo incrinato a un palmo dal petto corazzato della guardia. «Ho i fottuti video, guardate qua! Vi prego—» «Serve validazione bracciale.» Il soldato non mosse un muscolo, la voce filtrata dal modulatore dell'elmetto che la riduceva a un ronzio sintetico, disumano e privo di qualsiasi inflessione. «Nessuna eccezione. Arretri.»
+Dopo quasi un’ora di strade vuote, c’era gente dappertutto.
+
+Stavano a gruppetti, come roba lasciata sulla riva da una marea. E ogni faccia era girata verso di lui.
+
+\[Vlog\]
+
+Il respiro gli si fermò fra i denti.
+
+«Ma… che cazzo.» Diede un colpo secco al volante. «Vanno al contrario. Tornano indietro!»
+
+La carreggiata era diventata un budello. Motori che sputavano fumo nero, biciclette storte, gente a piedi. C’era perfino un carro di legno grezzo, tirato da cavalli sudati. Sopra sedeva una famiglia Amish al completo, come se avesse sbagliato secolo.
+
+Ma erano quelli a piedi a riempire la strada. Risalivano la corrente.
+
+Famiglie intere, con le facce scavate. Era qualcosa di più della stanchezza. Non avevano valigie, niente di quello che ci si porta dietro quando si scappa. Solo zaini rappezzati, con le cinghie che segnavano le spalle, e sacchi di tela stretti fra le braccia.
+
+I bambini non piangevano. Stavano aggrappati al collo dei padri e ciondolavano a ogni passo, zitti, come se avessero già capito tutto.
+
+Nessuno chiedeva niente. Nessuno alzava gli occhi dall’asfalto.
+
+Non c’erano divise a guidarli. Non c’erano megafoni, né ordini gracchiati da una radio. Non c’erano nemmeno le sirene, ed era la cosa peggiore. Una sirena, almeno, vuol dire che qualcuno sta arrivando.
+
+Nel microfono degli occhiali entravano solo le suole sul catrame, il cigolio di un asse, i respiri. Una marcia funebre, senza nessuno davanti.
+
+Gli uni andavano da una parte, gli altri dall’altra. Nessuno dei due sembrava avere un posto dove arrivare.
+
+Eppure quelli che tornavano non si fermavano. Camminavano verso il buio da cui tutti gli altri scappavano. Erano quieti e decisi, come chi ha già provato tutto il resto.
+
+«Fuggono», mormorò Vince. Aveva le unghie piantate nel cuoio del volante. «Ma da cosa? Il fottuto timer è già scattato.»
+
+Una pausa.
+
+«Tornano indietro solo perché i loro maledetti nomi non sono su quella lista.»
+
+Una donna sbandò fino alla linea della corsia. L’auto le sfilò accanto. Aveva la pelle incrostata di sporco e gli occhi di vetro, fissi sul finestrino. Con le dita magre si stringeva al petto un orsacchiotto di pezza, tutto sfilacciato.
+
+Vince deglutì e abbassò lo sguardo.
+
+Al secondo svincolo la strada era chiusa.
+
+Un checkpoint militare. Ma non era lì per fermare chi voleva entrare. Teneva dentro chi cercava di uscire.
+
+Una pattuglia di fanteria pesante, kevlar e visori tattici, occupava gli accessi. Sopra le teste dei soldati, i pannelli a LED ripetevano gli ordini nell’aria fredda: \[ATTENZIONE – USCITE NON AUTORIZZATE – SANZIONI PENALI\] \[ACCESSI ARCA: CONVALIDA BRACCIALE ENTRO LE 18:00\]
+
+La EV frenò da sola. Le frequenze militari le avevano mandato l’ordine di rallentare, e la guida autonoma obbedì. I freni gemettero.
+
+A pochi metri dal muso dell’auto, un uomo con la camicia strappata si sbracciava davanti a due soldati. Loro non si muovevano. Sembravano due statue messe lì a segnare un confine.
+
+«Mia moglie! È già dentro, cazzo! E anche mio figlio!»
+
+La voce stava per spezzarglisi. Sbatteva uno schermo incrinato a un palmo dal petto della guardia.
+
+«Ho i fottuti video, guardate qua! Vi prego—»
+
+«Serve validazione bracciale.»
+
+Il modulatore dell’elmetto riduceva la voce del soldato a un ronzio, senza niente di umano.
+
+«Nessuna eccezione. Arretri.»
 
 Vince rimase immobile. Sembrava riconoscere quelle parole.
 
-\[Vlog\] Vince attivò la registrazione con un gesto a scatto. «Siamo animali che bramano l'ordine.» Tossì, sputando bile immaginaria. «File. Regole di merda. Punti di accesso blindati.» Strinse il volante fino a farsi sanguinare i palmi con le unghie. «Ma quando eravamo chiusi in quegli uffici asettici a scrivere il fottuto protocollo... nessuno ha pensato alle variabili impazzite. Nessuno ha pensato agli sbagli. Ai disgraziati caduti fuori dalla griglia. A quelli come me.»
+\[Vlog\]
 
-Mentre le ruote riprendevano a divorare il nastro d’asfalto, la tosse tornò: prima un raschio, appena udibile nel microfono degli occhiali, poi colpi secchi, uno dopo l’altro, che lo piegavano sul volante.
+Attivò la registrazione con un gesto a scatto.
 
-\[Vlog\] «Aggiornamento per l’archivio.» La voce gli uscì impastata. «Gola: carta vetrata. Petto: qualcuno ci ha parcheggiato sopra un furgone. Occhi…» Si sfregò le palpebre gonfie con le nocche, e per un attimo l’immagine si riempì di riflessi sbiaditi. «Occhi pieni di sabbia. Sabbia di quarzo, di quella buona.»
+«Siamo animali che bramano l’ordine.» Tossì. «File. Regole di merda. Punti di accesso blindati.»
 
-"Non dispongo di sensori per la sabbia," rispose l’auto, con la sua premura sintetica. "Posso offrirle una stima. Temperatura corporea: trentanove e due. Frequenza cardiaca: centoventotto."
+Strinse il volante finché le nocche non diventarono bianche.
+
+«Ma quando eravamo chiusi in quegli uffici asettici a scrivere il fottuto protocollo… nessuno ha pensato alle variabili impazzite. Nessuno ha pensato agli sbagli. Ai disgraziati caduti fuori dalla griglia. A quelli come me.»
+
+L’auto ripartì, e con lei la tosse. Prima un raschio, appena udibile nel microfono degli occhiali. Poi colpi secchi, uno dopo l’altro, che lo piegavano sul volante.
+
+\[Vlog\]
+
+«Aggiornamento per l’archivio.» La voce gli uscì impastata. «Gola: carta vetrata. Petto: qualcuno ci ha parcheggiato sopra un furgone. Occhi…»
+
+Si sfregò le palpebre con le nocche. Per un attimo l’immagine si riempì di riflessi sbiaditi.
+
+«Occhi pieni di sabbia. Sabbia di quarzo, di quella buona.»
+
+«Non dispongo di sensori per la sabbia», rispose l’auto, con la sua premura sintetica. «Posso offrirle una stima. Temperatura corporea: trentanove e due. Frequenza cardiaca: centoventotto.»
 
 «Visto?» Vince tossì, ridendo a metà. «Siamo una squadra perfetta. Io sento, tu conti.»
 
-"Preferirei che lei sentisse meno."
+«Preferirei che lei sentisse meno.»
 
 «Anch’io, bella. Anch’io.»
 
-L'intelligenza artificiale dell'abitacolo, un ecosistema di lusso programmato per monitorare ossessivamente le metriche biometriche del passeggero, registrò il collasso imminente con la spietata precisione clinica dei suoi sensori termici. Una voce sintetica, ammantata di quella finta e suadente premura che riusciva solo a esasperarlo ulteriormente, infranse la cappa di silenzio per la terza volta. "Conducente identificato come in condizioni di stress fisico e affaticamento progressivo. Rilevati parametri vitali anomali. Frequenza cardiaca fuori soglia. Aumento critico della temperatura corporea." Il tono mutò impercettibilmente, assumendo una cadenza assertiva. "Vince, suggerisco nuovamente una sosta medica immediata. Rilevata struttura sanitaria di emergenza a 7 chilometri, vettore nord-ovest. Posso subentrare con la guida autonoma totale fino al triage, minimizzando il suo sforzo miocardico. Prego confermare la deviazione."
+Per qualche miglio si sentirono solo le ruote e la tosse. Poi l’auto parlò di nuovo. Era un modello di lusso, programmato per tenere d’occhio chi guidava, e non smetteva mai di farlo. Quella voce gentile, finta, sembrava fatta apposta per esasperarlo.
 
-Vince serrò i denti, i muscoli della mascella che guizzavano sotto la pelle madida, la mano che si rifiutava di allentare la morsa letale sull'arco dello sterzo. Sembrava dilaniato a metà tra l'impulso biologico di arrendersi alla malattia e il terrore paralizzante di cedere anche solo un metro del vantaggio faticosamente strappato al caos. «Negativo.» Il rifiuto gli uscì come un ringhio strozzato, mentre lottava per ricacciare in gola l'ennesimo fiotto di tosse catarrale. «Manca poco. Non mi fermo. Continua sul tracciato.»
+«Conducente identificato come in condizioni di stress fisico e affaticamento progressivo. Rilevati parametri vitali anomali. Frequenza cardiaca fuori soglia. Aumento critico della temperatura corporea.»
 
-Il computer di bordo emise un fruscio statico, un sospiro virtuale appena percettibile che simulava una calcolata e passiva frustrazione algoritmica. "Comprendo la sua urgenza, Vince. Tuttavia, il rischio di collisione fatale derivato dal suo attuale quadro clinico è salito al 45%. Per tutelare la sua incolumità, la prego di autorizzare almeno la modalità di 'vigilanza avanzata' e l'attivazione del ricircolo d'aria ossigenata."
+Il tono cambiò appena. Si fece più deciso.
 
-«Fai quello che ti pare con l'aria,» sibilò lui, annuendo a scatti nervosi. L'attenzione si sdoppiava, contesa tra l'incubo logistico che gli alitava sul collo e la macchina di carne e ossa che minacciava di spegnersi prima del traguardo. Sembrava perfettamente consapevole della gelida correttezza dell'algoritmo, eppure il panico agiva come un propellente immensamente più instabile e potente di qualsiasi raziocinio medico. Doveva semplicemente non morire prima dell'arrivo. «Ma niente deviazioni.» Sputò le parole a fatica. «Niente farmaci. Niente soste al pit-stop. Solo la bobblehead.»
+«Vince, suggerisco nuovamente una sosta medica immediata. Rilevata struttura sanitaria di emergenza a 7 chilometri, vettore nord-ovest. Posso subentrare con la guida autonoma totale fino al triage, minimizzando il suo sforzo miocardico. Prego confermare la deviazione.»
+
+La mano di Vince non lasciò il volante. Per un momento non rispose. Forse una parte di lui voleva dire di sì: chiudere gli occhi, lasciare fare alla macchina, farsi portare in un posto con un letto. L’altra contava i metri, e non voleva perderne nemmeno uno.
+
+«Negativo.» Gli uscì come un ringhio. Ricacciò in gola un altro colpo di tosse. «Manca poco. Non mi fermo. Continua sul tracciato.»
+
+Dagli altoparlanti venne un fruscio statico. Somigliava a un sospiro.
+
+«Comprendo la sua urgenza, Vince. Tuttavia, il rischio di collisione fatale derivato dal suo attuale quadro clinico è salito al 45%. Per tutelare la sua incolumità, la prego di autorizzare almeno la modalità di ‘vigilanza avanzata’ e l’attivazione del ricircolo d’aria ossigenata.»
+
+«Fai quello che ti pare con l’aria», sibilò lui.
+
+Annuiva a scatti. Sembrava sapere benissimo che la macchina aveva ragione. Non cambiava niente. Bastava non morire prima dell’arrivo.
+
+«Ma niente deviazioni.» Le parole gli uscivano a fatica. «Niente farmaci. Niente soste al pit-stop. Solo la bobblehead.»
 
 **\[LOG 8:12 – salvato su Lum-Dat personale – batteria 68%\] \[Cloud Sync\]**
