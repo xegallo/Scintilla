@@ -3,41 +3,39 @@
 
 **\[017·01 — OCCHIALI RA — VINCE\_MARLOW\_099 — 06:13–06:52\]**
 
-Si trascinò giù dal letto con uno sforzo che gli strappò subito il fiato, come se il corpo fosse diventato improvvisamente più pesante durante la notte. Le gambe cedettero quasi subito e dovette fermarsi con una mano sul materasso per non cadere di nuovo, mentre la stanza oscillava lenta attorno a lui come se il pavimento avesse deciso di inclinarsi.
+Si trascinò giù dal letto, e lo sforzo gli tolse subito il fiato. Le gambe cedettero. Dovette fermarsi con una mano sul materasso per non cadere, mentre la stanza oscillava piano, come se il pavimento avesse deciso di inclinarsi.
 
 «Andiamo…» borbottò a denti stretti.
 
-Fece un passo incerto, poi un altro, avanzando verso l’armadio con la determinazione ostinata di chi sa che ogni secondo perso potrebbe diventare irreparabile. Quando lo raggiunse vi si appoggiò con la spalla e rimase qualche istante fermo a respirare, lasciando che il legno gli sostenesse il peso, mentre sull’HUD il battito saliva oltre i cento.
+Fece un passo incerto, poi un altro. Arrivò all’armadio e ci si appoggiò con la spalla. Restò lì a respirare, lasciando che il legno lo tenesse in piedi. Sull’HUD il battito salì oltre i cento.
 
 Aprì lo sportello.
 
-In quel momento l’interno dell’armadio sembrò un caveau pieno di ricchezze inestimabili, e la prima camicia pulita che trovò tra i vestiti piegati gli parve un premio sufficiente per continuare a muoversi. La infilò in fretta, con gesti scoordinati, poi pescò la giacca dalla sedia e afferrò dal pavimento le prime scarpe disponibili: due anfibi pesanti e inadatti, ma abbastanza semplici da infilare anche con la testa in fiamme.
+Guardò dentro come si guarda in un caveau. La prima camicia pulita sembrò un premio sufficiente per andare avanti. La infilò in fretta, con gesti scoordinati. Pescò la giacca dalla sedia e dal pavimento le prime scarpe che trovò: due anfibi pesanti, inadatti, ma facili da infilare anche con la testa in fiamme.
 
-Non c’era tempo per pensare all’eleganza. L’obiettivo era semplice: uscire di casa. Il resto si sarebbe sistemato lungo la strada.
+Non c’era tempo per l’eleganza. Bisognava uscire di casa. Il resto si sarebbe sistemato lungo la strada.
 
 Poi si fermò.
 
-Abbassò lo sguardo verso le gambe.
+Abbassò gli occhi sulle gambe.
 
-I boxer blu con Godzilla pixelato lo fissavano con la stessa aggressività ridicola con cui il mostro danzava sul tessuto, pronto alla battaglia atomica mentre lui era ancora vestito come per un pigiama party adolescenziale degli anni Novanta.
+Godzilla lo fissava dai boxer blu, pixelato e feroce, pronto alla battaglia atomica. Vince, dalla vita in giù, era vestito per un pigiama party degli anni Novanta.
 
-Vince rimase immobile qualche secondo, poi lasciò uscire una risata rauca che si trasformò subito in una tosse dolorosa.
+Restò immobile qualche secondo. Poi gli uscì una risata rauca, che diventò subito tosse.
 
-«Perfetto», mormorò con voce roca. «Salviamo il mondo in mutande. Almeno morirò virile.»
+«Perfetto», mormorò. «Salviamo il mondo in mutande. Almeno morirò virile.»
 
-Fece una pausa, tossendo di nuovo.
+Tossì di nuovo.
 
 «E probabilmente molto imbarazzato.»
 
-L’urgenza tornò subito dopo, come uno schiaffo.
-
-Si voltò e tornò verso la camera da letto per recuperare qualcosa che coprisse Godzilla, ma il piede si impigliò nel groviglio di cavi e caricatori sparsi sul pavimento e lo costrinse a fermarsi di colpo.
+Si voltò a cercare qualcosa che coprisse Godzilla. Il piede si impigliò nel groviglio di cavi e caricatori sul pavimento.
 
 «Cazzo.»
 
-Liberò il piede con uno strattone, afferrò un paio di jeans dal pavimento e li tirò su con la fretta di chi sta per perdere un treno.
+Lo liberò con uno strattone. Afferrò un paio di jeans da terra e li tirò su con la fretta di chi sta per perdere un treno.
 
-Subito qualcosa non tornò.
+Qualcosa non tornava.
 
 Le cuciture erano nel posto sbagliato. La patta era finita dietro.
 
@@ -47,21 +45,21 @@ Abbassò lo sguardo e sospirò.
 
 I jeans erano al contrario.
 
-Li tolse con un gesto irritato, li lasciò cadere a terra e questa volta si prese due secondi per controllarne l’orientamento, infilando le gambe con un’attenzione quasi scientifica: prima una, poi l’altra, il bottone, la cerniera.
+Se li tolse e li lasciò cadere. Questa volta si prese due secondi per controllare il verso. Una gamba, poi l’altra. Il bottone. La cerniera. Un’attenzione quasi scientifica.
 
-Quando si raddrizzò era finalmente vestito, più o meno: jeans stropicciati, la camicia abbottonata storta e anfibi pesanti.
+Poi le scarpe. Quando si raddrizzò era vestito, più o meno: jeans stropicciati, camicia abbottonata storta, anfibi pesanti.
 
 Ma Godzilla era coperto. La missione poteva iniziare.
 
-Nel bagno si sciacquò la faccia con due manciate d’acqua e rimase qualche secondo a fissarsi nello specchio, cercando di riconoscere quell’uomo con gli occhi rossi, la barba di due giorni e la pelle lucida che tradiva la febbre.
+In bagno si buttò in faccia due manciate d’acqua e restò a fissarsi nello specchio. Occhi rossi, barba di due giorni, la pelle lucida di febbre. Sembrava che cercasse di riconoscere quell’uomo.
 
 \[Vlog\]
 
-«Mira, se stai guardando questo…» cominciò, ma si interruppe subito, passandosi una mano sul viso bagnato. «No. Niente. Ti prego, non guardare questo.»
+«Mira, se stai guardando questo…» Si interruppe e si passò una mano sul viso bagnato. «No. Niente. Ti prego, non guardare questo.»
 
-Fece per uscire dal bagno, ma sulla soglia si fermò.
+Fece per andarsene. Sulla soglia si fermò.
 
-Tornò verso il comodino, nel punto dove lasciava le cose la sera.
+Tornò al comodino, nel punto dove lasciava le cose la sera.
 
 Il piano non era vuoto.
 
@@ -79,31 +77,31 @@ Vince rimase a guardare il foglio. Poi lo sguardo scivolò sul display della sve
 
 Sotto, in piccolo, l’allarme impostato: 5:45.
 
-Il colpo allo stomaco arrivò subito dopo.
+Si portò una mano allo stomaco. Non sembrava la febbre.
 
-Non era la nausea della febbre, ma qualcosa di più netto: la consapevolezza di essere già in ritardo sul piano.
+Era già in ritardo sul piano.
 
 \[Vlog\]
 
-«No, no, no…» mormorò con la voce incrinata. «Mezz’ora. Ho perso mezz’ora.»
+«No, no, no…» La voce era incrinata. «Mezz’ora. Ho perso mezz’ora.»
 
 Si passò una mano sulla fronte sudata.
 
 «…che idiota sei, Vince. “Non svegliarmi.” Bravo.»
 
-Aprì la porta di casa e uscì nel mattino ancora immobile mentre un drone passava sopra i tetti con un ronzio breve.
+Aprì la porta di casa e uscì. Il mattino era ancora immobile. Un drone passò sopra i tetti con un ronzio breve.
 
 \[Vlog – camminando verso l’auto\]
 
-Respirava corto ma lo sguardo era più lucido.
+Respirava corto, ma la voce era più ferma.
 
-«Okay. Piano semplice,» disse mentre si dirigeva verso l’auto. «Fase uno: arrivare all’ARK\_X-000, entrare e recuperare il bracciale. Fase due: guidare fino all’ARK\_L-022.»
+«Okay. Piano semplice. Fase uno: arrivare all’ARK\_X-000, entrare e recuperare il bracciale. Fase due: guidare fino all’ARK\_L-022.»
 
-Fece una pausa prima di aprire la portiera.
+Una pausa, la mano sulla portiera.
 
 «Fase tre: non morire.»
 
-La EV nera parcheggiata davanti casa si attivò quando si avvicinò, ma il sistema di riconoscimento impiegò qualche secondo di troppo a identificarlo.
+La EV nera parcheggiata davanti a casa si era accesa al suo arrivo. Ci mise qualche secondo di troppo a riconoscerlo.
 
 \[Voce dell’auto\]
 
@@ -113,11 +111,11 @@ Vince si lasciò cadere al posto di guida.
 
 «Ti consiglio di starti zitta.»
 
-Chiuse la portiera, inspirò a fondo e mise l’auto in movimento.
+Chiuse la portiera, inspirò a fondo e partì.
 
 \[Vlog – chiusura\]
 
-La voce, questa volta, uscì più bassa.
+Questa volta la voce uscì più bassa.
 
 «È tutto a posto.»
 
@@ -125,7 +123,7 @@ Guardò la strada davanti a sé.
 
 «Ce la faccio.»
 
-Poi aggiunse, quasi tra sé:
+Poi, quasi tra sé:
 
 «Solo il tempo di arrivare al pupazzo.»
 
