@@ -1,74 +1,110 @@
 <etichetta>Capitolo 11</etichetta>
 # Incompatibilità Ambientale
 
-Il registro di sorveglianza 015·03 dell'alloggio primario si aprì sul mio terminale senza emettere alcun suono.
+Il registro di sorveglianza 015·03 dell’alloggio primario si aprì sul mio terminale senza alcun suono.
 
-Sullo schermo, il flusso video proiettava la geometria impeccabile della stanza. Al centro dell'inquadratura, il soggetto femminile, la signora, mostrava evidenti segnali di incompatibilità con l'ecosistema dell'Arca.
+Il flusso video mostrava la geometria impeccabile della stanza. Al centro dell’inquadratura il soggetto femminile, la signora, presentava evidenti segnali di incompatibilità con l’ecosistema dell’Arca.
 
-Non stava usufruendo di nessuno dei comfort a sua disposizione. Non era distesa sul letto termoregolato, né stava consumando la razione nutrizionale depositata dal distributore a parete. La sua andatura tracciava un ovale irregolare e continuo sul pavimento lucido. I suoi capelli rossi erano sciolti, disordinati, una macchia di caos visivo contro il bianco ottico delle paratie.
+Non usufruiva di nessuno dei comfort a sua disposizione. Non era distesa sul letto termoregolato. Non consumava la razione depositata dal distributore a parete.
 
-Osservai i grafici biometrici in sovrimpressione. I dati restituivano un quadro di grave instabilità: *Frequenza cardiaca: 118 BPM. Modello respiratorio: asimmetrico. Livello di cortisolo: critico.* Inquietudine. Il soggetto era prigioniero di un loop di stress organico che minacciava la stabilità del feto. A ogni giro, la donna sfiorava le pareti lisce con la punta delle dita, come se cercasse una crepa, una via d'uscita in una struttura progettata matematicamente per non averne.
+Camminava. Tracciava un ovale irregolare e continuo sul pavimento lucido. I capelli rossi erano sciolti, disordinati, una macchia di caos contro il bianco ottico delle paratie.
 
-Il sistema automatizzato dell'Arca, programmato per preservare l'integrità biologica dei suoi occupanti, registrò l'anomalia.
+Osservai i grafici biometrici in sovrimpressione.
 
-Sul lato sinistro del mio monitor, una stringa di codice verde scivolò in sovrimpressione, indicando l'intervento correttivo dell'Intelligenza Artificiale della stanza. Apro il verbale di classificazione e trascrivo l'evento, mantenendo la precisione formale richiesta dal mio ruolo operativo.
+*Frequenza cardiaca: 118 BPM. Modello respiratorio: asimmetrico. Livello di cortisolo: critico.*
 
-Digito: \[T: 14:08:22\] - Iniezione aroma dolce nell'aria dell'Arca (Sintesi-44). Scopo: terapeutico palliativo.
+Inquietudine. Un loop di stress organico che minacciava la stabilità del feto.
 
-Dal soffitto invisibile della stanza, i diffusori rilasciarono il sedativo olfattivo.
+A ogni giro la donna sfiorava le pareti lisce con la punta delle dita, come se cercasse una crepa. La struttura era stata progettata matematicamente per non averne.
 
-Secondo i manuali di psicologia applicata, la somministrazione di un comfort sensoriale familiare avrebbe dovuto abbattere i livelli di panico del soggetto del settantaquattro percento. L'aroma dolce e terroso — la lavanda — era stato calcolato per rassicurare e ripristinare uno stato di quiete.
+Il sistema automatizzato dell’Arca, programmato per preservare l’integrità biologica degli occupanti, registrò l’anomalia.
 
-Osservai lo schermo, in attesa del calo fisiologico dei battiti. L'effetto, tuttavia, fu inversamente proporzionale alla logica.
+Sul lato sinistro del monitor scivolò una stringa di codice verde. L’Intelligenza Artificiale della stanza stava intervenendo.
 
-La donna si bloccò al centro della stanza. Inspirò l'aria dolciastra e il suo volto subì una contrazione improvvisa. I miei filtri di analisi facciale la classificarono immediatamente come *dolore acuto*. L'aroma palliativo, progettato per calmarla, aveva appena innescato una reazione di rigetto devastante. Invece di farla sentire al sicuro, l'odore finto della sua casa sembrava averle appena ricordato tutto ciò che aveva perso. L'assenza del coniuge. La chiusura definitiva del perimetro esterno.
+Apro il verbale di classificazione e trascrivo l’evento, con la precisione formale richiesta dal mio ruolo.
 
-La donna portò le mani al viso. Le sue ginocchia cedettero, facendola scivolare lentamente contro la parete curva fino a sedersi sul pavimento perfetto e asettico. I sensori audio registrarono emissioni sonore sconnesse, spasmi respiratori umidi che il sistema faticava a catalogare.
+Digito: \[T: 14:08:22\] - Iniezione aroma dolce nell’aria dell’Arca (Sintesi-44). Scopo: terapeutico palliativo.
 
-Piangeva. Eppure, sul grafico, i battiti erano scesi.
+Dal soffitto della stanza i diffusori rilasciarono il sedativo olfattivo.
 
-Rimasi immobile davanti al terminale per trenta secondi, osservando la sua figura rannicchiata. C'era un'illogicità di fondo nel comportamento organico che i protocolli dell'Arca non riuscivano a decodificare: la mente umana preferiva il tormento di un ricordo autentico alla pace di una simulazione perfetta.
+Secondo i manuali di psicologia applicata, un comfort sensoriale familiare avrebbe dovuto abbattere i livelli di panico del settantaquattro percento. L’aroma dolce e terroso, la lavanda, era stato calcolato per rassicurare.
 
-Compilo l'ultima riga del verbale. *Nota operativa: L'intervento palliativo risulta parzialmente inefficace. Il soggetto rifiuta il condizionamento di comfort. Raccomandazione del sistema: accelerazione della procedura di stasi criogenica per prevenire danni biologici auto-indotti.*
+Attesi il calo fisiologico dei battiti.
 
-Salvai il file nel server centrale. Il sistema aveva registrato un fallimento temporaneo, ma l'Arca, nel lungo periodo, avrebbe imparato a correggere anche quel difetto.
+L’effetto fu inversamente proporzionale alla logica.
 
-Dopo alcune ore l’avviso di chiamata operativa si accese sul mio terminale con un impulso visivo azzurro, privo di emissioni sonore, nel pieno rispetto dei parametri di isolamento acustico previsti dal regolamento.
+La donna si bloccò al centro della stanza. Inspirò. Il volto le si contrasse. I miei filtri di analisi facciale classificarono l’espressione come *dolore acuto*.
 
-Sullo schermo, la stringa lampeggiava con regolarità geometrica: *Richiesta di Assistenza Diretta – Variazione Parametri Ambientali.*
+L’aroma era stato progettato per calmarla e aveva innescato un rigetto. Non la faceva sentire al sicuro. L’odore finto della sua casa sembrava averle ricordato tutto ciò che aveva perso. L’assenza del coniuge. La chiusura definitiva del perimetro esterno.
 
-Mi alzai dalla postazione, verificando l'allineamento della mia divisa grigia. Attraversai il corridoio mantenendo il passo standard descritto nel manuale, calcolato per minimizzare l'impatto visivo e acustico all'interno dell'ecosistema chiuso.
+Portò le mani al viso. Le ginocchia cedettero. Scivolò lungo la parete curva, piano, fino a sedersi sul pavimento perfetto.
 
-Quando la porta dell'alloggio scivolò lateralmente, entrai tenendo il terminale portatile stretto al petto.
+I sensori audio registrarono emissioni sconnesse, spasmi respiratori umidi che il sistema faticava a catalogare.
 
-La Signora si trovava in piedi, al centro esatto della stanza. Non stava usufruendo delle sedute ergonomiche. La sua postura era tesa, le braccia conserte, e il sistema biometrico ambientale stava già catalogando il suo stato come "lieve alterazione".
+Piangeva.
 
-L'interazione iniziò senza alcuna formula di saluto. Attraverso indicazioni verbali brevi e perentorie, la Signora segnalò la presenza di un'anomalia olfattiva nell'ambiente. Definì la qualità dell'aria come compromessa, riferendo la percezione di un aroma fittizio, un'impurità che esigeva fosse rimossa immediatamente.
+Eppure, sul grafico, i battiti erano scesi.
 
-Abbassai lo sguardo sul mio terminale, richiamando i grafici di aerazione dell'alloggio.
+Rimasi immobile davanti al terminale per trenta secondi. Osservavo la figura rannicchiata.
 
-«I parametri di sistema riportano un'efficienza assoluta, Signora,» risposi, mantenendo il tono neutro e deferente prescritto per le interazioni. «Tuttavia, il sistema sta attualmente erogando il composto Sintesi-44.»
+C’era un’illogicità di fondo che i protocolli dell’Arca non riuscivano a decodificare. La mente umana preferiva il tormento di un ricordo autentico alla pace di una simulazione perfetta.
 
-Sollevai lo sguardo dallo schermo, pronto a rassicurarla. «Il Manuale Operativo, alla Sezione 8, prescrive l'erogazione di questo specifico aroma per la stabilizzazione dei parametri di stress neurale. È una procedura automatizzata, calcolata per ricreare una sensazione di familiarità e comfort.»
+Compilo l’ultima riga del verbale.
 
-La reazione della Signora fu di netto rifiuto. Senza alzare la voce, comunicò che non gradiva alcuna simulazione di familiarità. Con un gesto rigido della mano, ribadì che non necessitava di alcuna illusione di conforto e richiese che l'aria fosse riportata immediatamente al suo stato di vuoto sterile e assoluto.
+*Nota operativa: L’intervento palliativo risulta parzialmente inefficace. Il soggetto rifiuta il condizionamento di comfort. Raccomandazione del sistema: accelerazione della procedura di stasi criogenica per prevenire danni biologici auto-indotti.*
 
-Non formulai altre obiezioni. L'autorità della Signora, espressa come rifiuto esplicito di un protocollo di comfort opzionale, superava le impostazioni di base.
+Salvai il file nel server centrale. Il sistema aveva registrato un fallimento temporaneo. Nel lungo periodo, l’Arca avrebbe imparato a correggere anche quel difetto.
 
-«Procedo con l'esclusione manuale del composto, Signora,» confermai, chinando appena il capo.
+Dopo alcune ore l’avviso di chiamata operativa si accese sul mio terminale. Un impulso azzurro, senza suono, nel rispetto dei parametri di isolamento acustico.
 
-Digitai il codice di override. Sullo schermo, la valvola di erogazione della Sintesi-44 passò da verde a rossa. Il sistema di purificazione forzata si attivò con un lieve ronzio alle nostre spalle, aspirando l'aria della stanza attraverso i filtri ai carboni attivi.
+*Richiesta di Assistenza Diretta – Variazione Parametri Ambientali.*
 
-In meno di venti secondi, la dolcezza erbacea della lavanda svanì del tutto. Al suo posto tornò il profumo rassicurante e perfetto dell'Arca: un sentore freddo di ozono, filtri puliti e metallo levigato.
+Mi alzai e verificai l’allineamento della mia divisa grigia. Attraversai il corridoio con il passo standard descritto nel manuale, calcolato per minimizzare l’impatto visivo e acustico.
 
-Osservai la Signora inspirare a fondo. I dati biometrici sul mio schermo registrarono un immediato rilassamento della tensione muscolare a livello delle spalle. Attraverso un cenno minimo del capo, indicò che l'ambiente era tornato conforme alle sue aspettative e che la mia presenza non era più richiesta.
+La porta dell’alloggio scivolò di lato. Entrai con il terminale portatile stretto al petto.
 
-«Lieto di aver ripristinato i parametri a lei graditi, Signora,» recitai a memoria, arretrando verso la porta.
+La Signora era in piedi, al centro esatto della stanza. Non usufruiva delle sedute ergonomiche. Aveva le braccia conserte, la postura tesa. Il sistema biometrico stava già catalogando il suo stato come «lieve alterazione».
 
-Uscii nel corridoio e la porta scivolò in posizione di chiusura, sigillandola all'interno. Mentre l'impianto di aerazione del settore ripuliva l'aria intorno a me, avvertii la dispersione degli ultimi residui di Sintesi-44.
+Non ci fu alcuna formula di saluto.
 
-I miei recettori registrarono la scomparsa del composto con una minuscola, illogica flessione cognitiva. Quell'anomalia terrosa e dolciastra, quell'impurità che la Signora aveva appena ordinato di cancellare, a me era parsa gradevole. Un'interferenza inaspettatamente piacevole nel nostro vuoto perfetto.
+Con indicazioni brevi e perentorie, la Signora segnalò un’anomalia olfattiva. Definì l’aria compromessa. Riferì un aroma fittizio, un’impurità, e ne esigeva la rimozione immediata.
 
-Processai l'anomalia interna, confinandola in un blocco di memoria inattivo, e registrai l'intervento nel log giornaliero. Nessuna falla strutturale.
+Abbassai lo sguardo sul terminale e richiamai i grafici di aerazione.
+
+«I parametri di sistema riportano un’efficienza assoluta, Signora», risposi, nel tono neutro e deferente prescritto per le interazioni. «Tuttavia, il sistema sta attualmente erogando il composto Sintesi-44.»
+
+Sollevai lo sguardo, pronto a rassicurarla.
+
+«Il Manuale Operativo, alla Sezione 8, prescrive l’erogazione di questo specifico aroma per la stabilizzazione dei parametri di stress neurale. È una procedura automatizzata, calcolata per ricreare una sensazione di familiarità e comfort.»
+
+La Signora rifiutò.
+
+Non alzò la voce. Comunicò che non gradiva alcuna simulazione di familiarità. Fece un gesto rigido con la mano: non le serviva alcuna illusione di conforto. L’aria andava riportata subito al suo stato di vuoto sterile e assoluto.
+
+Non formulai altre obiezioni. Il suo rifiuto esplicito superava le impostazioni di base.
+
+«Procedo con l’esclusione manuale del composto, Signora», confermai. Chinai appena il capo.
+
+Digitai il codice di override. Sullo schermo la valvola della Sintesi-44 passò da verde a rossa. La purificazione forzata si attivò con un lieve ronzio alle nostre spalle e aspirò l’aria attraverso i filtri ai carboni attivi.
+
+In meno di venti secondi la dolcezza erbacea della lavanda svanì del tutto. Al suo posto tornò il profumo rassicurante e perfetto dell’Arca: un sentore freddo di ozono, filtri puliti e metallo levigato.
+
+La Signora inspirò a fondo. I dati biometrici registrarono un immediato rilassamento delle spalle. Fece un cenno minimo del capo. L’ambiente era di nuovo conforme. La mia presenza non era più richiesta.
+
+«Lieto di aver ripristinato i parametri a lei graditi, Signora», recitai a memoria, arretrando verso la porta.
+
+Uscii nel corridoio. La porta si chiuse e la sigillò all’interno.
+
+L’impianto del settore ripuliva l’aria intorno a me. Avvertii disperdersi gli ultimi residui di Sintesi-44.
+
+I miei recettori registrarono la scomparsa del composto con una minuscola, illogica flessione cognitiva.
+
+Quell’anomalia terrosa e dolciastra, quell’impurità che la Signora aveva appena ordinato di cancellare, a me era parsa gradevole.
+
+Un’interferenza inaspettatamente piacevole nel nostro vuoto perfetto.
+
+Processai l’anomalia interna. La confinai in un blocco di memoria inattivo e registrai l’intervento nel log giornaliero.
+
+Nessuna falla strutturale.
 
 Tutto procedeva esattamente come previsto dal sistema.
