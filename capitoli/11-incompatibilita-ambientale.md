@@ -7,7 +7,7 @@ Il flusso video mostrava la geometria impeccabile della stanza. Al centro dellâ€
 
 Non usufruiva di nessuno dei comfort a sua disposizione. Non era distesa sul letto termoregolato. Non consumava la razione depositata dal distributore a parete.
 
-Camminava. Tracciava un ovale irregolare e continuo sul pavimento lucido. I capelli rossi erano sciolti, disordinati, una macchia di caos contro il bianco ottico delle paratie.
+Camminava. Tracciava un ovale irregolare e continuo sul pavimento lucido. I capelli rossi erano una macchia di caos contro il bianco ottico delle paratie.
 
 Osservai i grafici biometrici in sovrimpressione.
 
