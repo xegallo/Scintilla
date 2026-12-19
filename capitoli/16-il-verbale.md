@@ -1,44 +1,84 @@
 <etichetta>Capitolo 16</etichetta>
 # Il verbale
 
-La luce del terminale è l'unica concessione visiva in una stanza progettata per la perfetta concentrazione. Osservo lo schermo. È la quarta volta che lascio scorrere la riproduzione del frammento 017·06.
+La luce del terminale era l’unica nella stanza.
 
-L'uomo nell'abitacolo sta morendo. I dati biometrici in sovrimpressione, inviati dal suo stesso dispositivo, sono inequivocabili: tossicità acuta, ipossia, aritmia grave.
+Osservavo lo schermo. Era la quarta volta che lasciavo scorrere la riproduzione del frammento 017·06.
 
-Il mio compito è la classificazione. Devo esaminare questi pacchetti dati, estrarne le informazioni utili e stabilire se sono idonei a essere conservati nel sistema. Il protocollo esige che la memoria dell'Arca rimanga pura, depurata non solo dai codici obsoleti o corrotti, ma anche dalle derive emotive incontrollate.
+L’uomo nell’abitacolo stava morendo. I dati biometrici in sovrimpressione, inviati dal suo stesso dispositivo, erano inequivocabili: tossicità acuta, ipossia, aritmia grave.
 
-Sullo schermo, l'uomo tossisce, sputando materia scura.
+Il mio compito era la classificazione. Esaminare i pacchetti dati. Estrarre le informazioni utili. Stabilire se fossero idonei alla conservazione.
 
-*«Senti, Mira... ho avuto un contrattempo.»*
+Il protocollo esigeva che la memoria dell’Arca rimanesse pura. Nessun codice corrotto. Nessuna deriva emotiva.
 
-Identificazione del destinatario: *Mira*. Una stringa fonetica che non trova corrispondenza esatta nei miei indici operativi. Probabilmente un identificativo non ufficiale o un acronimo di sistema.
+Sullo schermo l’uomo tossì. Sputò materia scura.
 
-*«Tu devi entrare, capito? Non aspettarmi al portellone. Mostra i tuoi codici, vai nel nostro alloggio e mettiti al sicuro.»*
+«Senti, Mira… ho avuto un contrattempo.»
 
-Prendo nota dell'istruzione. Un comando illogico. I portelloni principali sono sigillati. Nessuno lo aspetterà. Poi, il soggetto si sporge verso l'obiettivo. Il suo volto, lucido di sudore e spasmi, riempie il mio campo visivo.
+Identificazione del destinatario: *Mira*.
 
-*«Raccontagli tu com'era il mondo fuori. Parlagli del cielo azzurro di Bedford, del nostro giardino... Digli che il suo papà ha fatto di tutto per dargli un posto sicuro dove crescere.»*
+Una stringa fonetica. La cercai negli indici operativi. Nessuna corrispondenza. Probabilmente un identificativo non ufficiale.
 
-Mi blocco. Le mie dita si sollevano dai sensori della console. Menziona coordinate non indicizzate e concetti irrazionali. Il "cielo azzurro" dell'Esterno è un dato atmosferico ovvio, ma la sua mente lo associa a "Bedford" e a un "giardino". Si rifugia in concetti obsoleti: frammenti di natura addomesticata, recintata e inutile alla pura sopravvivenza. Considerare l'Esterno un "posto sicuro" dimostra che la sua percezione della realtà è collassata. Delirio terminale da ipossia. Eppure, fa riferimento a una seconda unità biologica in fase di sviluppo. Un bambino.
+La Signora non mi aveva mai detto il suo nome. Non era compito mio chiederlo.
 
-È a questo punto che il mio condizionamento clinico vacilla. Avverto una variazione nel mio battito cardiaco. Il soggetto sa di essere condannato, la sua struttura fisica sta collassando, eppure spreca i suoi ultimi respiri coscienti per trasmettere... cosa? Un'illusione? Un inutile trasferimento di dati affettivi?
+«Tu devi entrare, capito? Non aspettarmi al portellone. Mostra i tuoi codici, vai nel nostro alloggio e mettiti al sicuro.»
 
-*«Ti amo, Mira. Vi amo entrambi. Più di ogni altra cosa.»*
+Presi nota dell’istruzione. Un comando illogico. I portelloni principali erano sigillati. Nessuno lo avrebbe aspettato.
 
-Liquido in eccesso scivola dai suoi occhi. Il video si interrompe subito dopo, con il comando vocale di fine trasmissione.
+Il soggetto si sporse verso l’obiettivo. Il volto, lucido di sudore, riempì lo schermo.
 
-Dovrei attivare la cancellazione definitiva. È la procedura standard per i file saturi di allucinazioni e irrazionalità. Il video contiene un'angoscia che rasenta l'infezione logica, e l'equilibrio interno è il fondamento della nostra sopravvivenza.
+«Raccontagli tu com’era il mondo fuori. Parlagli del cielo azzurro di Bedford, del nostro giardino… Digli che il suo papà ha fatto di tutto per dargli un posto sicuro dove crescere.»
 
-La Signora non dovrebbe vedere questo materiale. Il suo stato richiede calma, lucidità assoluta. L'Arca ha bisogno che la Signora non venga turbata. Mostrarle questo livello di disperazione non processata potrebbe alterare il suo equilibrio, compromettendo tutto ciò che deve gestire.
+Le dita si sollevarono dai sensori della console.
 
-Sollevo la mano per tracciare il comando tattile di eliminazione. Ripulire la cache. Spegnere quella voce per sempre. Ma in quel momento, il mio sguardo viene catturato da una stringa di metadati criptata sul fondo della schermata.
+Il cielo azzurro dell’Esterno era un dato atmosferico. Lui lo associava a coordinate non indicizzate, «Bedford», e a un giardino. Natura recintata, addomesticata, inutile alla sopravvivenza.
+
+E considerava l’Esterno un «posto sicuro». La sua percezione della realtà era collassata.
+
+Annotai: delirio terminale da ipossia.
+
+Eppure faceva riferimento a una seconda unità biologica, in fase di sviluppo.
+
+Un bambino.
+
+Avvertii una variazione nel mio battito cardiaco.
+
+Il soggetto sapeva di essere condannato. La sua struttura fisica stava collassando. Spendeva gli ultimi respiri coscienti per trasmettere… che cosa? Non erano istruzioni. Non erano dati utili.
+
+Riavvolsi. Lo ascoltai di nuovo. Non trovai la categoria.
+
+«Ti amo, Mira. Vi amo entrambi. Più di ogni altra cosa.»
+
+Dagli occhi gli scivolò del liquido in eccesso. Poi il comando vocale di fine trasmissione. Il video si interruppe.
+
+Avrei dovuto attivare la cancellazione definitiva. Era la procedura standard per i file saturi di irrazionalità. Quell’angoscia rasentava l’infezione logica, e l’equilibrio interno era il fondamento della nostra sopravvivenza.
+
+La Signora non avrebbe dovuto vedere quel materiale.
+
+Il suo stato richiedeva calma, lucidità assoluta. L’Arca aveva bisogno che non venisse turbata. Un livello simile di disperazione non processata poteva alterare il suo equilibrio.
+
+Sollevai la mano per tracciare il comando di eliminazione. Ripulire la cache. Spegnere quella voce per sempre.
+
+Poi vidi la stringa di metadati sul fondo della schermata.
 
 \[ORIGINE BYPASS: OVERRIDE LIVELLO 4\]
 
-Rimango immobile. Livello 4. Nessun civile, nessuna unità comune possiede un'autorizzazione del genere. Quel privilegio appartiene unicamente agli Architetti. Ai Creatori del nostro mondo chiuso. L'uomo che sta piangendo e agonizzando su quello schermo, vittima di un cedimento logico ed emotivo assoluto... è uno di loro. Uno di quelli che hanno progettato i server stessi su cui sto lavorando.
+Rimasi immobile.
 
-Non posso cancellare il file di un Architetto. Sarebbe un'eresia contro i protocolli stessi, una cancellazione della nostra genesi.
+Livello 4. Nessun civile possedeva un’autorizzazione del genere. Quel privilegio apparteneva unicamente agli Architetti. Ai Creatori del nostro mondo chiuso.
 
-Ritiro la mano. Il comando di eliminazione svanisce. Apro un canale di trasmissione interno, sicuro e crittografato. Compilo il modulo, allegando il video, i parametri biometrici e il mio verbale incompleto. Non spetta a me gestire un'anomalia di questo calibro. Inoltrerò il pacchetto dati direttamente. Sarà la Signora a prendere la decisione finale. Lei se la prenderebbe con me se le nascondessi questa informazione.
+L’uomo che piangeva su quello schermo era uno di loro. Aveva progettato i server su cui stavo lavorando.
 
-Premo invio. Il file scivola via nel silenzio della rete interna, salendo verso di lei. Ora, devo solo aspettare.
+Non potevo cancellare il file di un Architetto. Sarebbe stata un’eresia contro i protocolli stessi.
+
+Ritirai la mano. Il comando svanì.
+
+Aprii un canale di trasmissione interno, crittografato. Compilai il modulo. Allegai il video, i parametri biometrici e il mio verbale incompleto.
+
+Non spettava a me gestire un’anomalia di quel calibro. Sarebbe stata la Signora a decidere. Se le avessi nascosto quell’informazione, se la sarebbe presa con me.
+
+Premetti invio.
+
+Il file scivolò via nel silenzio della rete interna, verso di lei.
+
+Adesso dovevo solo aspettare.
