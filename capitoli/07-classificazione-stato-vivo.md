@@ -11,6 +11,8 @@ Non avevo informazioni personali su di lei. Sapevo soltanto quale ruolo le era s
 
 Procedeva lungo il corridoio con passo regolare, una mano ferma all’altezza della vita. Volto pallido, capelli rossi raccolti, nessun trucco visibile.
 
+L’aria che si lasciava dietro sapeva di ozono e di metallo, come il corridoio.
+
 Non mostrava segni di affaticamento.
 
 Non mostrava variazioni emotive rilevabili.
