@@ -3,58 +3,90 @@
 
 **\[015·05 — SORVEGLIANZA ALLOGGIO — ARK\_L-022 — G+31 16:02–16:31\]**
 
-La voce metallica del sistema medico riempì la stanza. \[CICLO DI STASI INIZIALIZZATO. TEMPERATURA DEL FLUIDO DI SOSPENSIONE: OTTIMALE. INGRESSO RICHIESTO TRA 15 MINUTI\]
+La voce metallica del sistema medico riempì la stanza.
 
-Mira guardò il sarcofago di polimeri bianchi e vetro antiproiettile che si era aperto al centro della stanza. Sembrava il guscio di un insetto gigante. Dalla base si levava un fumo freddo e inodore.
+\[CICLO DI STASI INIZIALIZZATO. TEMPERATURA DEL FLUIDO DI SOSPENSIONE: OTTIMALE. INGRESSO RICHIESTO TRA 15 MINUTI\]
 
-Si passò una mano sul ventre teso. Sotto la sua mano il tessuto si sollevò appena: il bambino si muoveva, ignaro del gelo che li stava aspettando. Il protocollo dell'ARK\_L-022 era chiaro: le scorte alimentari ed energetiche non potevano sostenere la popolazione per i secoli necessari affinché l'Esterno tornasse abitabile. La soluzione dell'Architetto Marlow era semplice, brutale e matematicamente perfetta. Dormire. Congelare il tempo, azzerare i consumi biologici.
+Il sarcofago si era aperto al centro della stanza. Polimeri bianchi, vetro antiproiettile. Sembrava il guscio di un insetto gigante. Dalla base usciva un fumo basso, che si allargava sul pavimento.
 
-Mira si sedette davanti al terminale a muro. Il display presentava ancora l'incrinatura a forma di ragnatela dove aveva scagliato il vassoio di metallo. Un piccolo difetto perfetto in un mondo altrimenti insopportabilmente liscio.
+Mira lo guardava. Si passò una mano sul ventre teso. Il tessuto si sollevò appena. Il bambino si muoveva.
 
-Attivò la registrazione. Non video, solo testo e audio. Sembrava non volere che nessuno la guardasse mai più: solo lasciare una traccia.
+Il protocollo dell’ARK\_L-022 era chiaro: le scorte alimentari ed energetiche non potevano sostenere la popolazione per i secoli necessari affinché l’Esterno tornasse abitabile. La soluzione dell’Architetto Marlow era semplice, brutale e matematicamente perfetta. Dormire. Congelare il tempo, azzerare i consumi biologici.
 
-*«Diario personale. Utente: Mira Marlow. Non so che giorno sia. Il calendario interno segna l'Anno Zero. Immagino sia così che si misura il tempo adesso. Non si contano i giorni passati, ma quelli da cui ci siamo nascosti.»*
+Mira si sedette davanti al terminale a muro. Sul display c’era ancora la ragnatela di crepe, dove era arrivato il vassoio. Ci passò sopra un dito.
 
-Si fermò, il respiro tremante. Guardò la capsula che sibilava alle sue spalle.
+Attivò la registrazione. Non il video, solo testo e audio. Sembrava non volere che qualcuno la guardasse ancora.
 
-*«Ho passato le ultime ore a odiare Vince. Ho odiato la sua assenza, il suo fanatismo per i protocolli, quel suo stupido bracciale. Ma la rabbia è finita. Mi ha lasciato un vuoto addosso che fa ancora più paura.»* Abbassò lo sguardo sul suo grembo, accarezzandolo lentamente. *«Perché ora riesco a vedere la sua opera per quello che è. L'Arca. Questo posto non è un rifugio, amore mio. È una cassaforte. E le casseforti servono a conservare le cose inerti, non a far crescere quelle vive.»*
+La telecamera nell’angolo continuò a guardarla.
 
-Gli occhi le si riempirono di lacrime, ma le ricacciò indietro, come se non volesse entrare nel gelo con il viso bagnato. *«Tuo padre voleva l'equazione perfetta. Voleva un mondo senza variabili, senza incidenti, senza il caos di fuori. E ci è riuscito. I muri sono spessi tre metri, l'aria è filtrata al novantanove virgola nove percento. Ma si è dimenticato una cosa.»*
+«Diario personale. Utente: Mira Marlow. Non so che giorno sia. Il calendario interno segna l’Anno Zero. Immagino sia così che si misura il tempo adesso. Non si contano i giorni passati, ma quelli da cui ci siamo nascosti.»
 
-La voce di Mira si indurì, diventando un sussurro amaro, quasi profetico.
+Si fermò. Il dito era tornato sulla crepa.
 
-*«Si è dimenticato di lasciarci la libertà. Come farai a sapere chi sei, qui dentro? Ti diranno quando mangiare, quando dormire, cosa studiare. I sensori misureranno il tuo battito, le macchine decideranno il tuo futuro. Non ci sarà mai vento sulla tua faccia, non ci sarà mai il rischio di sbucciarti un ginocchio correndo troppo forte. Sarete perfetti. E sarete in catene. Catene digitali, invisibili, programmate dall'uomo che vi ha salvato la vita.»*
+«Ho rotto lo schermo. È l’unica cosa storta che c’è, qui. Un mondo insopportabilmente liscio.»
 
-Il trillo del sistema medico la interruppe. \[5 MINUTI ALLA PROCEDURA DI STASI. INSERIRE CATETERI NEURALI\]
+Alle sue spalle la capsula sibilava. Mira si voltò a guardarla, poi riprese.
 
-Mira si alzò. La vestaglia bianca le scivolò lungo le spalle. Si avvicinò alla capsula, nuda, rabbrividendo. Si stese sul cuscino in gel polimerico, che si adattò istantaneamente al peso del suo corpo e del bambino. I bracci robotici scesero dal soffitto con la delicatezza di ragni chirurgici, applicandole i sensori sui polsi e sulle tempie.
+«Ho passato le ultime ore a odiare Vince. Ho odiato la sua assenza, il suo fanatismo per i protocolli, quel suo stupido bracciale. Ma la rabbia è finita. Mi ha lasciato un vuoto addosso che fa ancora più paura.»
 
-*«Tuo padre pensava di costruire un'Arca per traghettarci nel futuro,»* mormorò Mira nel vuoto della stanza, mentre il portellone di vetro iniziava a chiudersi sopra di lei, isolandola dai rumori del mondo. *«Ma ho paura che abbia costruito un nuovo Dio. E ho paura che sarete voi a doverlo pregare.»*
+Abbassò lo sguardo sul ventre. Lo accarezzò piano.
 
-Il gas sibilò. Sul monitor, i battiti del suo cuore cominciarono subito a rallentare.
+«Perché ora riesco a vedere la sua opera per quello che è. L’Arca. Questo posto non è un rifugio, amore mio. È una cassaforte. E le casseforti servono a conservare le cose inerti, non a far crescere quelle vive.»
 
-Sopra di lei, il vetro del sarcofago cominciò a sbiancarsi. Una fitta rete geometrica di cristalli di ghiaccio si espanse rapidamente sulla superficie trasparente, divorando la luce artificiale della stanza fino a sfocarla del tutto.
+Gli occhi le si riempirono. Li tenne aperti, finché non si asciugarono.
 
-Mira chiuse gli occhi. Un'ultima lacrima le scivolò lentamente dal ciglio, ma non fece in tempo a cadere: l'aria sotto zero la sorprese a metà strada, congelandola sulla sua guancia. Una perla di ghiaccio perfetta e immobile. Esattamente come il resto del suo mondo.
+«Tuo padre voleva l’equazione perfetta. Voleva un mondo senza variabili, senza incidenti, senza il caos di fuori. E ci è riuscito. I muri sono spessi tre metri, l’aria è filtrata al novantanove virgola nove percento. Ma si è dimenticato una cosa.»
 
-Oltre il vetro ormai bianco, il display del terminale a muro lampeggiò per l'ultima volta, salvando il file nell'archivio. Poi, fu solo buio, e silenzio.
+La voce si abbassò. Si fece dura.
 
-Appena il sistema registrò la stabilità dei parametri vitali, un ronzio idraulico profondo vibrò sotto il pavimento dell'alloggio primario.
+«Si è dimenticato di lasciarci la libertà. Come farai a sapere chi sei, qui dentro? Ti diranno quando mangiare, quando dormire, cosa studiare. I sensori misureranno il tuo battito, le macchine decideranno il tuo futuro. Non ci sarà mai vento sulla tua faccia, non ci sarà mai il rischio di sbucciarti un ginocchio correndo troppo forte. Sarete perfetti. E sarete in catene. Catene digitali, invisibili, programmate dall’uomo che vi ha salvato la vita.»
 
-Senza l'intervento di mani umane, una sezione della parete bianca e perfettamente liscia scivolò di lato con un sibilo pneumatico, rivelando un condotto buio e tecnico nascosto dietro l'estetica asettica del settore. La capsula medica di Mira, ancorata ai suoi binari a scomparsa, iniziò a muoversi automaticamente verso l'apertura.
+Un trillo la interruppe.
 
-Il modulo scivolò fuori dalla stanza, entrando in una zona di stoccaggio ad alta densità. Con un movimento fluido e preciso, i bracci meccanici guidarono il sarcofago verso una struttura a nido d'ape composta da nicchie numerate.
+\[5 MINUTI ALLA PROCEDURA DI STASI. INSERIRE CATETERI NEURALI\]
 
-La **nicchia numero 1** era già sigillata, il suo contenuto celato dietro un pannello opaco e ghiacciato che non lasciava trapelare alcuna forma.
+Mira si alzò. La vestaglia bianca le scivolò dalle spalle. Andò alla capsula a piedi nudi, con le braccia strette al petto.
 
-Il sistema di smistamento non esitò. La capsula di Mira venne spinta con un colpo secco e ammortizzato all'interno della **nicchia numero 2**. Non appena l'aggancio magnetico confermò il posizionamento, la sezione del muro dell'alloggio scivolò nuovamente in posizione, sigillandosi con una precisione tale da non lasciare alcuna traccia visibile della fessura.
+«È gelido», disse. «Non sa di niente.»
 
-La stanza tornò a essere un cubo bianco, vuoto e insopportabilmente liscio. Di Mira e del suo dolore non restava che un file salvato in un server silenzioso.
+Si stese. Il gel prese la forma del suo peso, e di quello del bambino. I bracci robotici scesero dal soffitto, leggeri come ragni, e le posarono i sensori sui polsi e sulle tempie.
 
-Chiusi la finestra del circuito di sorveglianza. Lo schermo del mio terminale tornò nero, inghiottendo l'immagine della stanza vuota e restituendomi il riflesso del mio volto immobile.
+«Tuo padre pensava di costruire un’Arca per traghettarci nel futuro», mormorò. Il portellone di vetro cominciava a chiudersi sopra di lei. «Ma ho paura che abbia costruito un nuovo Dio. E ho paura che sarete voi a doverlo pregare.»
 
-La destinataria aveva attivato la stasi criogenica, isolandosi definitivamente dal sistema. Avevo registrato ogni sua anomalia comportamentale e trascritto la sua illogica profezia finale, eppure le mie dita esitavano sui sensori della console. Non riuscivo a procedere con il salvataggio. L'immagine di quella secrezione salina congelata sul suo viso era un dato anomalo che il mio processore cognitivo faticava a smaltire.
+Il gas sibilò. Sul monitor, i battiti cominciarono subito a rallentare.
 
-Fu in quel preciso istante che avvertii una micro-variazione termica sulla pelle.
+Il vetro si sbiancò. I cristalli di ghiaccio si allargarono sulla superficie, uno attaccato all’altro, in una rete geometrica.
 
-Alzai una mano, sfiorandomi lo zigomo. Le mie dita si bagnarono. Abbassai lo sguardo sui miei polpastrelli lucidi, incapace di processare l'informazione. Un fluido salino. Caldo. Liquido in eccesso.
+Mira chiuse gli occhi. Una lacrima le uscì dal ciglio e non fece in tempo a cadere. Si fermò a metà guancia, congelata.
+
+Il display del terminale lampeggiò un’ultima volta e salvò il file nell’archivio. Poi si spense.
+
+Quando il sistema ebbe registrato parametri stabili, un ronzio idraulico profondo partì da sotto il pavimento. Una sezione della parete scivolò di lato. Dietro c’era un condotto buio. La capsula, sui suoi binari, cominciò a muoversi da sola verso l’apertura.
+
+Arrivò in una zona di stoccaggio. I bracci meccanici la guidarono verso una struttura a nido d’ape, fatta di nicchie numerate.
+
+La **nicchia numero 1** era già sigillata. Dietro il pannello opaco, coperto di ghiaccio, non si vedeva niente.
+
+La capsula di Mira entrò nella **nicchia numero 2**, con un colpo secco e ammortizzato. L’aggancio magnetico confermò la posizione. Nell’alloggio la parete si richiuse, e della fessura non rimase traccia.
+
+La stanza era bianca, liscia, vuota.
+
+Chiusi la finestra del circuito di sorveglianza.
+
+Lo schermo del mio terminale tornò nero e mi restituì il riflesso del mio volto. Era immobile.
+
+La destinataria aveva attivato la stasi criogenica. Da quell’alloggio nessuno avrebbe più richiesto assistenza.
+
+Avevo registrato ogni sua anomalia comportamentale. Avevo trascritto la sua illogica profezia finale. Mancava solo il salvataggio.
+
+Le dita esitavano sui sensori della console.
+
+Quella secrezione salina congelata sul viso era un dato anomalo. Non riuscivo a smaltirlo.
+
+Fu allora che avvertii una micro-variazione termica sulla pelle.
+
+Alzai una mano e mi sfiorai lo zigomo. Le dita si bagnarono. Abbassai lo sguardo sui polpastrelli lucidi.
+
+Un fluido salino. Caldo.
+
+Liquido in eccesso.
