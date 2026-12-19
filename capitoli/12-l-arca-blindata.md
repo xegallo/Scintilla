@@ -1,62 +1,140 @@
 <etichetta>Capitolo 12</etichetta>
-# L'Arca Blindata
+# L’Arca Blindata
 
 **\[017·04 — OCCHIALI RA — VINCE\_MARLOW\_099 — 11:31–12:04\]**
 
 \[REC - AUDIO/VIDEO ON\] \[UPLINK SATELLITARE: DEBOLE\] \[BIOMETRIA UTENTE: BATTITO 132 BPM - TEMP. 39.6°C - ALLARME DISIDRATAZIONE\]
 
-*«Mira…»* La voce di Vince raschiò contro il microfono a conduzione ossea degli occhiali RA. Un colpo di tosse gli squassò il petto, costringendolo ad appoggiarsi al cofano di un SUV abbandonato. *«Mira, amore mio. Sono arrivato. Ho dovuto lasciare l'auto a qualche isolato. È… è un cimitero di lamiere qui fuori. Ma ci sono. Respira, Mira. Io respiro.»*
+«Mira…»
 
-Mentiva: nel microfono, ogni respiro era un rantolo. Attraverso le lenti a realtà aumentata, il mondo pulsava al ritmo della sua tachicardia. Il cielo sopra Washington D.C. era terso, ma l'aria era velata di fumo. Il National Mall non esisteva più. Al suo posto, un oceano in tempesta di teste, tende improvvisate e corpi ammassati.
+La voce di Vince raschiò contro il microfono a conduzione ossea degli occhiali. Un colpo di tosse lo piegò. Si appoggiò al cofano di un SUV abbandonato.
 
-Ma oltre quella marea disperata, l'obiettivo degli occhiali mise a fuoco la meta. Il Campidoglio. La maestosa cupola bianca era ancora lì, ma il resto dell'edificio era stato fagocitato da una mostruosità di cemento armato e acciaio balistico. L’ingresso dell’ARK\_X-000 sporgeva dal sottosuolo come un tumore grigio. Al centro di quella fortezza inespugnabile brillavano, grottesche e solenni, le Porte di Colombo. Sradicate dal loro ingresso storico, i massicci battenti in bronzo, fusi con scene di esplorazione e trionfo, sbarravano ora l'accesso all'unica salvezza dell'umanità.
+«Mira, amore mio. Sono arrivato. Ho dovuto lasciare l’auto a qualche isolato. È… è un cimitero di lamiere qui fuori. Ma ci sono. Respira, Mira. Io respiro.»
 
-Un reticolo verde si sovrappose alla visuale di Vince, calcolando gli spessori dei muri deflettori. \[STRUTTURA: ARK\_X-000. LIVELLO DI SICUREZZA: MAX\] \[TEMPO AL LOCKDOWN DEFINITIVO: 06:28:14\]
+Mentiva. Nel microfono ogni respiro era un rantolo.
 
-Sei ore e mezza. *«Ho tempo, Mira. Sei ore e mezza. Entro, prendo quel maledetto bracciale e guido fino all'L-022. Te lo prometto.»*
+L’immagine pulsava insieme al battito. Sopra Washington D.C. il cielo era terso, ma l’aria era velata di fumo. Il National Mall non esisteva più. Al suo posto c’era un mare di teste, di tende improvvisate, di corpi ammassati.
 
-Vince si staccò dal SUV e si immerse nella folla. L'impatto fu devastante. I corpi si premevano contro di lui in una morsa soffocante. *«Dio, che puzza,»* rantolò nel microfono. Ricevette una gomitata nelle costole, poi uno spintone che quasi lo fece cadere. *«Brucio, Mira. Mi bruciano addosso.»*
+Oltre quel mare, l’obiettivo degli occhiali mise a fuoco il Campidoglio.
 
-L'HUD degli occhiali lampeggiò: \[DENSITÀ FOLLA: CRITICA - RISCHIO SCHIACCIAMENTO\]
+La cupola bianca era ancora lì. Il resto dell’edificio era sparito dentro una mostruosità di cemento armato e acciaio balistico. L’ingresso dell’ARK\_X-000 sporgeva dal sottosuolo come un tumore grigio.
 
-*«Non ci arrivo,»* ansimò. *«Mi calpestano a trecento metri dal mio capolavoro.»* Strinse i denti. *«Pensa da architetto,»* ringhiò al microfono. *«Non da vittima.»* Attivò la visione tattica. Le lenti filtrarono il rumore visivo della folla, zoomando oltre le barricate, sulla linea dei soldati in tenuta antisommossa. Sopra ogni elmetto nero fluttuava un tag rosso sangue: \[PROTOCOLLO LETALE - NESSUNA ECCEZIONE\].
+Al centro brillavano le Porte di Colombo. Due battenti di bronzo massiccio, pieni di scene di esplorazione e di trionfo. Le avevano tolte dal loro ingresso storico e le avevano messe lì, grottesche e solenni, a sbarrare l’unica salvezza rimasta.
 
-Erano già in Livello Rosso. Nessuno sarebbe passato. Ma poi, l'inquadratura scattò verso destra. Un blindato si era appena fermato alle spalle del cordone. Ne stava scendendo una squadra fresca per il cambio turno. Gli occhiali agganciarono il caposquadra, che si stava allacciando il giubbotto tattico. Il tag sopra la sua testa era giallo. \[CAPORALE J. MATTHEWS - STATUS: SINCRONIZZAZIONE RETE IN CORSO...\]
+Un reticolo verde si sovrappose alla visuale e calcolò lo spessore dei muri.
 
-Matthews. Non aveva ancora scaricato l'aggiornamento. Nella sua cache locale, le regole d'ingaggio erano quelle di quattro ore prima: proteggere i VIP. Vince inviò un ping di emergenza di Livello 4 direttamente all'auricolare del Caporale.
+\[STRUTTURA: ARK\_X-000. LIVELLO DI SICUREZZA: MAX\] \[TEMPO AL LOCKDOWN DEFINITIVO: 06:28:14\]
 
-Oltre le barricate, Matthews sussultò. Si portò una mano all'orecchio, cercò nella folla e i suoi occhi incrociarono il flash a infrarossi degli occhiali di Vince. Il soldato sbiancò. *«Architetto Marlow?!»* urlò Matthews, credendo di avere davanti un superiore in pericolo di vita. *«Squadra, a cuneo! Aprite un varco, estraete il Livello 4!»*
+«Ho tempo, Mira. Sei ore e mezza. Entro, prendo quel maledetto bracciale e guido fino all’L-022. Te lo prometto.»
 
-Fu una manovra brutale. I soldati si lanciarono nella calca usando gli scudi balistici come spazzaneve. Frantumarono nasi, calpestarono corpi. Vince fu afferrato per le ascelle e trascinato via di peso. Il vlog registrò la furia cieca della folla. Mani artigliate cercarono di trattenere Vince, strappandogli i vestiti. *«Perché lui?!»* strillò una donna, con il volto rigato di sangue. *«Siamo esseri umani!»*
+Vince si staccò dal SUV ed entrò nella folla.
 
-Vince chiuse gli occhi, come divorato dal senso di colpa, finché non fu scagliato sul cemento liscio e pulito della Zona Sterile, oltre le barricate. Tossì, sputando saliva, mentre le transenne si richiudevano alle sue spalle con un tonfo metallico, tagliando fuori le urla.
+I corpi gli si chiusero addosso.
 
-*«Cristo santo, Architetto, ha un aspetto pessimo,»* disse Matthews, chinandosi su di lui e offrendogli una borraccia d'acqua. *«L'accesso pedonale è ancora fluido, signore. Vada dritto alle Porte di Colombo e strisci il bracciale. Almeno lei è salvo.»*
+«Dio, che puzza», rantolò nel microfono.
 
-Vince annuì, tremando. *«Grazie, Caporale. Grazie.»* Si alzò a fatica. L'inquadratura del vlog si stabilizzò sulle mastodontiche porte di bronzo, a soli venti metri di distanza. Il silenzio della Zona Sterile era surreale. *«Ci sono, Mira. Sono al sicuro,»* sussurrò, avviandosi verso lo scanner principale.
+Prese una gomitata nelle costole, poi uno spintone che quasi lo buttò a terra.
 
-Ma mentre si avvicinava, qualcosa cambiò. Sopra le porte, i sensori ottici lo inquadrarono. Vince aprì la bocca per pronunciare il suo codice vocale, convinto di poter aggirare l'assenza del bracciale dal terminale d'ingresso. L'HUD degli occhiali lampeggiò, accecandolo con un rosso scarlatto. \[PERIMETRO INTERNO: PROTOCOLLO AIR-GAP ATTIVATO\] \[ACCESSI RETE/VOCALI DISABILITATI - RICHIESTO HARDWARE BIOMETRICO\]
+«Brucio, Mira. Mi bruciano addosso.»
 
-Una voce sintetica, perfetta e inumana, rimbombò nel cortile. *«Lockdown Livello Rosso attivo. Presentare hardware biometrico o allontanarsi dalla Zona Sterile.»*
+L’HUD degli occhiali lampeggiò.
 
-*«L'Air-Gap,»* sussurrò Vince. *«Il mio Air-Gap.»* Nessuna voce, nessun volto, nessuna credenziale digitale valeva più nulla.
+\[DENSITÀ FOLLA: CRITICA - RISCHIO SCHIACCIAMENTO\]
 
-L'unica cosa che poteva aprire quei battenti era un bracciale di metallo brunito. Ed era lì. A meno di trecento metri da dove si trovava. Appoggiato sulla testa dondolante di un Darth Vader di plastica, sulla scrivania del suo ufficio, esattamente *dietro* quelle fottute e insormontabili porte di bronzo.
+«Non ci arrivo», ansimò. «Mi calpestano a trecento metri dal mio capolavoro.»
 
-In preda al panico, Vince si voltò di scatto verso il Caporale Matthews. *«Matthews! Matthews, ho bisogno di un override manuale dall'interno! Devi chiamare il...»*
+Strinse i denti.
 
-Le parole gli morirono in gola. L'obiettivo degli occhiali mise a fuoco il Caporale. Matthews era rigido, immobile. Aveva appena finito di collegare il suo elmetto al server del perimetro. Il tag sopra la sua testa non era più giallo. Era diventato rosso. \[PROTOCOLLO LETALE - AGGIORNAMENTO COMPLETATO\]
+«Pensa da architetto», ringhiò. «Non da vittima.»
 
-Matthews abbassò lentamente lo sguardo su Vince. Dietro la visiera del casco, il soldato era sbiancato. Fece un passo indietro, tremando in modo impercettibile, e sollevò il fucile d'assalto puntandolo al petto di Vince.
+Attivò la visione tattica. Le lenti filtrarono la folla e zoomarono oltre le barricate, sulla linea dei soldati in tenuta antisommossa. Sopra ogni elmetto nero c’era lo stesso tag, rosso sangue.
 
-*«Caporale, abbassa quell'arma, sono io!»* gemette Vince.
+\[PROTOCOLLO LETALE - NESSUNA ECCEZIONE\]
 
-«Architetto...» la voce di Matthews attraverso l'interfono del casco era spezzata, frenetica. L'occhio destro gli saettò in alto, verso l'arco di cemento sopra le Porte di Colombo.
+Erano già in Livello Rosso. Non sarebbe passato nessuno.
 
-Vince seguì il suo sguardo. Con un ronzio meccanico, le feritoie corazzate si stavano aprendo. I diffusori sonici a bassa frequenza e gli ugelli per i getti d'acqua ad altissima pressione stavano ruotando per inquadrarli. L'HUD degli occhiali di Vince riconobbe il pattern: Dispersione Attiva. Innesco imminente. Sapeva perfettamente cosa facevano. A cinquanta metri, disperdevano una rivolta. A due metri, il boato sonico ti spappolava le viscere e l'acqua ti spezzava la colonna vertebrale.
+Poi l’inquadratura scattò a destra. Un blindato si era fermato alle spalle del cordone. Ne scendeva una squadra fresca, per il cambio turno. Gli occhiali agganciarono il caposquadra, che si allacciava il giubbotto tattico. Il suo tag era giallo.
 
-«Il Livello Rosso ha armato i soppressori di folla,» ansimò Matthews, il panico evidente nella voce metallica. «Se non si allontana, il sistema ci classificherà entrambi come bersagli ostili e attiverà i flash stroboscopici e l'onda d'urto. Ci massacreranno, signore. E se il sistema mi declassa a complice, i miei stessi uomini avranno l'ordine di spararmi.»
+\[CAPORALE J. MATTHEWS - STATUS: SINCRONIZZAZIONE RETE IN CORSO…\]
 
-Matthews deglutì a fatica. Il suono della sicura del suo fucile d'assalto che scattava sotto le dita tremanti fu più forte delle urla della folla in sottofondo. Era in ostaggio delle macchine, delle regole e delle armi "non letali".
+Matthews non aveva ancora scaricato l’aggiornamento. Nella sua cache locale le regole d’ingaggio erano quelle di quattro ore prima: proteggere i VIP.
 
-«La prego, Architetto,» la voce di Matthews divenne fredda, rassegnata al protocollo e al terrore puro. «Allontanarsi dalla Zona Sterile. Ora.»
+Vince mandò un ping di emergenza di Livello 4, dritto all’auricolare del Caporale.
+
+Oltre le barricate Matthews sussultò. Si portò una mano all’orecchio e cercò nella folla, finché non trovò il flash a infrarossi degli occhiali. Sbiancò.
+
+«Architetto Marlow?!» urlò. «Squadra, a cuneo! Aprite un varco, estraete il Livello 4!»
+
+I soldati si lanciarono nella calca. Usavano gli scudi balistici come spazzaneve. Ruppero nasi, calpestarono corpi. Presero Vince per le ascelle e lo trascinarono via di peso.
+
+Il vlog registrò tutto. Le mani che cercavano di trattenerlo. La stoffa che si strappava.
+
+«Perché lui?!» strillò una donna, con il viso rigato di sangue. «Siamo esseri umani!»
+
+Vince chiuse gli occhi, come chi non vuole sapere la risposta.
+
+Li riaprì sul cemento liscio e pulito della Zona Sterile. Tossì, sputò saliva. Le transenne si richiusero alle sue spalle con un tonfo metallico, e le urla restarono dall’altra parte.
+
+«Cristo santo, Architetto, ha un aspetto pessimo», disse Matthews. Si chinò su di lui e gli porse una borraccia d’acqua. «L’accesso pedonale è ancora fluido, signore. Vada dritto alle Porte di Colombo e strisci il bracciale. Almeno lei è salvo.»
+
+Vince annuì. Tremava.
+
+«Grazie, Caporale. Grazie.»
+
+Si alzò a fatica. L’inquadratura si fermò sulle porte di bronzo, a venti metri. Nella Zona Sterile c’era un silenzio che non sembrava vero.
+
+«Ci sono, Mira. Sono al sicuro», sussurrò, e si avviò verso lo scanner principale.
+
+Sopra le porte i sensori ottici lo inquadrarono.
+
+Vince aprì la bocca per dire il suo codice vocale. Sembrava sicuro che bastasse quello, anche senza bracciale.
+
+L’HUD lampeggiò, rosso scarlatto.
+
+\[PERIMETRO INTERNO: PROTOCOLLO AIR-GAP ATTIVATO\] \[ACCESSI RETE/VOCALI DISABILITATI - RICHIESTO HARDWARE BIOMETRICO\]
+
+Una voce sintetica, perfetta, rimbombò nel cortile.
+
+«Lockdown Livello Rosso attivo. Presentare hardware biometrico o allontanarsi dalla Zona Sterile.»
+
+«L’Air-Gap», sussurrò Vince. «Il mio Air-Gap.»
+
+Nessuna voce, nessun volto, nessuna credenziale digitale valeva più nulla.
+
+Quei battenti li apriva solo un bracciale di metallo brunito. Ed era lì, a meno di trecento metri. Stava sulla testa dondolante di un Darth Vader di plastica, sulla scrivania del suo ufficio.
+
+Dietro le porte di bronzo.
+
+Vince si voltò di scatto.
+
+«Matthews! Matthews, ho bisogno di un override manuale dall’interno! Devi chiamare il…»
+
+Non finì la frase.
+
+Gli occhiali misero a fuoco il Caporale. Era rigido, immobile. Aveva appena collegato l’elmetto al server del perimetro. Il tag sopra la sua testa non era più giallo.
+
+\[PROTOCOLLO LETALE - AGGIORNAMENTO COMPLETATO\]
+
+Matthews abbassò piano lo sguardo su Vince. Dietro la visiera era bianco. Fece un passo indietro, sollevò il fucile d’assalto e glielo puntò al petto. La canna tremava appena.
+
+«Caporale, abbassa quell’arma, sono io!» gemette Vince.
+
+«Architetto…»
+
+La voce, nell’interfono del casco, era spezzata. L’occhio destro gli scattò in alto, verso l’arco di cemento sopra le Porte di Colombo.
+
+Vince seguì lo sguardo.
+
+Le feritoie corazzate si stavano aprendo con un ronzio meccanico. I diffusori sonici a bassa frequenza e gli ugelli dei getti d’acqua ruotavano per inquadrarli. L’HUD riconobbe il pattern: Dispersione Attiva. Innesco imminente.
+
+A cinquanta metri disperdevano una rivolta. A due metri il boato ti spappolava le viscere e l’acqua ti spezzava la schiena.
+
+Vince non si mosse. Sembrava saperlo benissimo.
+
+«Il Livello Rosso ha armato i soppressori di folla», ansimò Matthews. «Se non si allontana, il sistema ci classificherà entrambi come bersagli ostili e attiverà i flash stroboscopici e l’onda d’urto. Ci massacreranno, signore. E se il sistema mi declassa a complice, i miei stessi uomini avranno l’ordine di spararmi.»
+
+Deglutì. La sicura del fucile scattò sotto le dita. Si sentì più forte delle urla, in fondo, oltre le transenne.
+
+Erano in ostaggio tutti e due. Delle macchine, delle regole, delle armi “non letali”.
+
+«La prego, Architetto.» La voce di Matthews adesso era fredda, rassegnata. «Allontanarsi dalla Zona Sterile. Ora.»
