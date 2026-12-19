@@ -21,9 +21,9 @@ Il sistema automatizzato dell’Arca, programmato per preservare l’integrità 
 
 Sul lato sinistro del monitor scivolò una stringa di codice verde. L’Intelligenza Artificiale della stanza stava intervenendo.
 
-Apro il verbale di classificazione e trascrivo l’evento, con la precisione formale richiesta dal mio ruolo.
+Aprii il verbale di classificazione e trascrissi l’evento, con la precisione formale richiesta dal mio ruolo.
 
-Digito: \[T: 14:08:22\] - Iniezione aroma dolce nell’aria dell’Arca (Sintesi-44). Scopo: terapeutico palliativo.
+Digitai: \[T: 14:08:22\] - Iniezione aroma dolce nell’aria dell’Arca (Sintesi-44). Scopo: terapeutico palliativo.
 
 Dal soffitto della stanza i diffusori rilasciarono il sedativo olfattivo.
 
@@ -49,7 +49,7 @@ Rimasi immobile davanti al terminale per trenta secondi. Osservavo la figura ran
 
 C’era un’illogicità di fondo che i protocolli dell’Arca non riuscivano a decodificare. La mente umana preferiva il tormento di un ricordo autentico alla pace di una simulazione perfetta.
 
-Compilo l’ultima riga del verbale.
+Compilai l’ultima riga del verbale.
 
 *Nota operativa: L’intervento palliativo risulta parzialmente inefficace. Il soggetto rifiuta il condizionamento di comfort. Raccomandazione del sistema: accelerazione della procedura di stasi criogenica per prevenire danni biologici auto-indotti.*
 
