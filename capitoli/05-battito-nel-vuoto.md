@@ -59,7 +59,9 @@ Il silenzio la accolse.
 
 E la cancellò.
 
-Mira portò una mano al ventre, quasi senza accorgersene. Ormai era un riflesso. Sotto il palmo la stoffa del vestito si sollevò appena. Prima una pressione timida, poi un calcetto. Poi un lento capovolgersi, come se il bambino cercasse la posizione più comoda nel suo guscio caldo.
+Mira portò una mano al ventre, quasi senza accorgersene. Ormai era un riflesso. Sotto il palmo la stoffa del vestito si sollevò appena, una volta, poi un’altra.
+
+«Scalci», disse piano. «Adesso ti giri. Cerchi il posto comodo.»
 
 Nel silenzio dell’Arca quel movimento sembrava amplificarsi. Era quasi un ritmo segreto, una presenza discreta e insistente contro tutto quel vuoto.
 
@@ -159,7 +161,9 @@ Quando Mira mosse appena la testa, il sensore ambientale della stanza aggiunse u
 
 Mira si portò una ciocca al viso e chiuse gli occhi, come per trattenere qualcosa.
 
-Lavanda, doveva essere. L’ultima cosa rimasta del mondo di prima.
+«Lavanda», mormorò.
+
+Sembrava l’ultima cosa rimasta del mondo di prima.
 
 L’uomo grigio, poco distante, la guardò per un momento.
 
@@ -183,7 +187,7 @@ In quella stanza bianca erano due presenze senza nome nello stesso spazio. Le le
 
 Persino l’identità, lì dentro, sembrava superflua.
 
-Si sedette piano sulla panca ricavata nella parete. Era profonda, più morbida di quanto sembrasse, modellata nella struttura stessa della stanza.
+Si sedette piano sulla panca ricavata nella parete. Era profonda, modellata nella struttura stessa della stanza.
 
 Gli occhi restarono fermi sulle linee curve della panca. Le labbra si mossero.
 
