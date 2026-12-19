@@ -1,341 +1,301 @@
 <etichetta>Capitolo 3</etichetta>
 # Il premio
 
-L’aria all’interno del complesso non somigliava a quella di Bedford. Era più fredda, troppo filtrata, e lasciava sulle narici un retrogusto sottile di ozono e metallo che pizzicava appena quando si respirava troppo a fondo. Per Vince quel sapore era diventato familiare: il gusto della sopravvivenza, secondo i protocolli. Per lui, però, era anche il sapore della sua prigione diurna.
+L’aria del complesso non era quella di Bedford. Più fredda, filtrata troppe volte. Lasciava nel naso un retrogusto di ozono e metallo che pizzicava, se si respirava a fondo.
 
-Si sedette alla scrivania con il respiro ancora leggermente corto per i tre controlli biometrici superati all’ingresso. Scanner oculare, impronta, analisi respiratoria: la piccola liturgia quotidiana dell’Arca.
+Per i protocolli era il sapore della sopravvivenza. Per Vince era quello della sua prigione di giorno.
 
-Dalla tasca estrasse il Lum-Dat, una barretta nera e liscia, lunga quanto un dito, con una linea di giuntura quasi invisibile; sembrava assorbire la luce artificiale dell’ufficio invece di rifletterla. Dentro quell’oggetto minuscolo era archiviata tutta la sua vita professionale.
+Si sedette alla scrivania con il fiato ancora corto. All’ingresso aveva passato i tre controlli biometrici: scanner oculare, impronta, analisi del respiro. La piccola liturgia quotidiana dell’Arca.
+
+Dalla tasca tirò fuori il Lum-Dat. Una barretta nera e liscia, lunga quanto un dito, con una linea di giuntura quasi invisibile. Sembrava bere la luce dell’ufficio invece di rifletterla. Lì dentro c’era tutta la sua vita professionale.
 
 Lo innestò nell’alloggiamento del PC.
 
-La connessione partì con un sibilo elettronico discreto, e lo schermo si accese davanti a lui mentre una griglia ordinata di dati si dispiegava lentamente sulla superficie luminosa, riflettendosi nei suoi occhi ancora stanchi.
+Un sibilo breve. Lo schermo si accese e una griglia di dati si aprì riga per riga.
 
 Cominciò la solita danza.
 
-Le righe di controllo scorrevano sullo schermo una dopo l’altra, ordinate e impersonali, mentre Vince seguiva il ritmo meccanico dei protocolli con la stessa attenzione automatica di chi li ha eseguiti centinaia di volte.
-
 Task 044: Calibrazione pressione differenziale condotti settore C. *Fatto.*
 
-Vince allungò un dito e diede una piccola botta al casco di Lord Vader. La testa del Sith oscillò subito avanti e indietro sulla molla, con un movimento esagerato che contrastava con la rigidità sterile dell’ufficio.
+Vince allungò un dito e diede una botta al casco di Lord Vader. La testa del Sith oscillò sulla molla, avanti e indietro, troppo per un ufficio come quello.
 
 Task 089: Verifica integrità guarnizioni in polimero rinforzato, porta 12-B. *Approvato.*
 
-Clack. Un’altra botterella alla statuina.
+Clack. Un’altra botta.
 
-La bobble-head annuì con lo stesso entusiasmo plastico di sempre.
+La bobblehead annuì con l’entusiasmo di sempre.
 
 Task 112: Revisione protocolli di emergenza per il rilascio di ossigeno in caso di saturazione particolato U.M.D.-Σ. *Smarrito.*
 
-Clack. La molla della bobble-head vibrò ancora per qualche secondo, oscillando sotto la luce fredda dei neon. In quella stanza silenziosa, il piccolo ticchettio della plastica sembrava l’unico ritmo sincero rimasto.
+Clack. La molla vibrò ancora per qualche secondo sotto i neon. In quella stanza era l’unico rumore sincero.
 
-Dopo decine di spunte verdi, l’occhio di Vince si fermò su un’icona diversa dalle altre.
+Decine di spunte verdi. Poi l’occhio di Vince si fermò su un’icona diversa.
 
-Non era una notifica di sistema.
-
-Era un messaggio crittografato proveniente direttamente dall’ufficio del Direttore Sterling.
-
-L’oggetto apparve sullo schermo con la sua solita freddezza burocratica.
+Non era una notifica di sistema. Era un messaggio crittografato, e veniva dall’ufficio del Direttore Sterling.
 
 Nota Riservata – Stato Contrattuale e Riassegnazione.
 
-Aprì il messaggio.
+Lo aprì.
 
 *Vince, ho bisogno di vederti nel mio ufficio alle 12:00. Di persona.*
 
-Rimase immobile.
+La mano gli restò a mezz’aria, fra la tastiera e il casco di Lord Vader. La statuina oscillava ancora per l’ultima botta. Annuiva a una battuta che nessuno aveva fatto.
 
-La mano si fermò a mezz’aria, sospesa tra la tastiera e il casco lucido di plastica nera di Lord Vader. La piccola bobble-head continuava a oscillare lentamente per l’ultima botta ricevuta, come se stesse annuendo a una battuta che nessuno aveva fatto.
+In tre anni di cantiere Sterling gli aveva parlato quasi sempre a distanza. Ologrammi granulosi, videoconferenze, stringhe di testo che arrivavano e sparivano.
 
-In tre anni di cantiere, le comunicazioni con Sterling erano avvenute quasi sempre a distanza: ologrammi granulosi, videoconferenze rigide, stringhe di testo impersonali che arrivavano e sparivano dallo schermo senza lasciare traccia.
+Un incontro di persona era un’altra cosa. In un’epoca in cui il distanziamento era l’unica religione rimasta, non era quasi mai una buona notizia.
 
-Un incontro fisico era un’altra cosa.
+Gli salì dallo stomaco un acido che con l’aria filtrata non c’entrava niente.
 
-E in un’epoca in cui il distanziamento era diventato l’unica religione rimasta, non era quasi mai una buona notizia.
+Poteva essere il lasciapassare per lui e per Mira, la porta di un settore protetto. Oppure il licenziamento. In quel mondo non era molto diverso da una condanna a morte, solo detta con educazione.
 
-L’ansia gli risalì dallo stomaco come una fitta di acido improvvisa, lasciandogli in bocca un retrogusto amaro che non aveva nulla a che fare con l’aria filtrata dell’Arca.
-
-Quell’incontro poteva significare tutto.
-
-Poteva essere il lasciapassare per lui e per Mira, la porta finalmente aperta verso uno dei settori protetti. Oppure poteva essere la lettera di licenziamento, che in quel mondo non era molto diversa da una condanna a morte pronunciata con voce educata.
-
-Vince spostò lo sguardo verso l’angolo dello schermo.
+Guardò l’angolo dello schermo.
 
 10:42.
 
-Mancava poco più di un’ora al momento in cui avrebbe scoperto quale delle due versioni del suo futuro lo stesse aspettando.
+Poco più di un’ora.
 
-Questa volta non ebbe nemmeno la forza di colpire la statuina.
-
-La testa di Lord Vader rimase immobile sulla scrivania mentre un nuovo task appariva nella lista.
+Stavolta non toccò la statuina. Lord Vader rimase fermo, e nella lista comparve un nuovo task.
 
 Task 134: Test di stress sui sensori biometrici del Livello 1. *Approvato.*
 
-Vince approvò il log del test notturno quasi senza guardarlo, lasciando che il dito scorresse sul comando con un gesto automatico, mentre la sua mente era già altrove.
+Vince approvò il log del test notturno quasi senza guardarlo. Il dito andò sul comando da solo. La testa era già altrove.
 
-A Bedford.
+A Bedford. Davanti alla Espy House.
 
-Davanti alla Espy House.
+Mira fra gli scatoloni preparati la sera prima, a piegare coperte e spostare oggetti senza sapere se sarebbero serviti. Forse sgranocchiava un altro biscotto allo zenzero per calmarsi. Forse era ferma alla finestra, ad aspettare un messaggio che lui ancora non poteva mandarle.
 
-Immaginò Mira mentre sistemava quegli stupidi scatoloni di cartone che avevano preparato la sera prima, piegando le coperte e spostando oggetti da un lato all’altro della stanza senza sapere davvero se sarebbero serviti.
+La porta dell’ufficio di Sterling si aprì con un sibilo appena percettibile. Ne uscì un’aria ancora più fredda di quella del corridoio, e un profumo costoso, studiato per dire ordine e autorità. Non copriva del tutto l’odore chimico dei filtri.
 
-Si chiese se stesse sgranocchiando un altro biscotto allo zenzero per calmare i nervi, o se invece fosse ferma davanti alla finestra a fissare la strada, aspettando un suo messaggio che ancora non poteva arrivare.
+Sterling era in piedi dietro la scrivania di vetro scuro.
 
-La porta dell’ufficio di Sterling si aprì con un sibilo pneumatico quasi impercettibile, lasciando filtrare all’esterno una corrente d’aria ancora più fredda di quella del corridoio. Dentro, l’ambiente era saturo di un profumo costoso e preciso, uno di quelli progettati per suggerire ordine e autorità, ma che non riusciva comunque a coprire del tutto l’odore chimico dei filtri dell’Arca.
+La solita giacca blu, stirata. La solita cravatta rossa. Negli anni Vince aveva finito per considerarle un’uniforme: sempre identiche, come se la crisi del mondo non avesse il diritto di lasciarci una piega.
 
-Sterling era in piedi dietro la sua scrivania di vetro scuro.
+Quante ne aveva? Tutte uguali, o una sola che si rigenerava ogni notte?
 
-Indossava la solita giacca blu perfettamente stirata e la cravatta rossa impeccabile, una combinazione che negli anni Vince aveva finito per considerare una vera e propria uniforme di potere, sempre identica a se stessa, come se il tempo e la crisi del mondo non avessero alcun diritto di lasciare pieghe su quel tessuto.
-
-Per un istante, un pensiero sarcastico gli attraversò la mente.
-
-*Ma quante ne possiede? Sono tutte uguali o ne ha una sola che si rigenera ogni notte?*
-
-Sul bavero sinistro della giacca, la spilla dorata a forma di “L” catturava la luce fredda dei neon e la rifletteva con piccoli lampi metallici. Era il simbolo del Collegio, il marchio dei Custodi, di chi apparteneva alla gerarchia che governava le Arche e che, a differenza di tutti gli altri, non doveva chiedere il permesso per respirare.
+Sul bavero sinistro, la spilla dorata a forma di “L” prendeva la luce dei neon e la restituiva a piccoli lampi. Il simbolo del Collegio. Il marchio dei Custodi, quelli che governavano le Arche e non dovevano chiedere il permesso per respirare.
 
 «Chiudi la porta, Vince. E avvicinati.»
 
-La voce di Sterling era bassa, quasi un sussurro, ma possedeva quel tipo di autorità che trasformava il silenzio in un ordine.
+Parlava piano, quasi sottovoce. Bastava.
 
-Vince obbedì senza discutere, sentendo il peso familiare del Lum-Dat nella tasca mentre attraversava la stanza e si fermava a circa un metro dalla scrivania, mantenendo quella distanza di sicurezza che ormai era diventata istintiva, un riflesso condizionato da mesi di protocolli imposti dal virus U.M.D.-Σ.
+Vince obbedì. Si fermò a un metro dalla scrivania, la distanza che mesi di protocolli contro il virus U.M.D.-Σ gli avevano messo nelle gambe.
 
-«I tuoi sforzi non sono passati inosservati,» esordì Sterling, incrociando lentamente le mani nodose sulla superficie lucida della scrivania.
+«I tuoi sforzi non sono passati inosservati», disse Sterling. Incrociò le mani nodose sul vetro.
 
-«L’amministrazione ha analizzato i rapporti. I tagli alle spese che le tue soluzioni architettoniche hanno reso possibili… le tue proposte sulla compartimentazione dei flussi d’aria…» Fece una breve pausa, come se stesse pesando ogni parola. «Ci hanno fatto risparmiare tempo prezioso. E il tempo, oggi, è l’unica valuta che conta.»
+«L’amministrazione ha analizzato i rapporti. I tagli alle spese che le tue soluzioni architettoniche hanno reso possibili… le tue proposte sulla compartimentazione dei flussi d’aria…» Una pausa. «Ci hanno fatto risparmiare tempo prezioso. E il tempo, oggi, è l’unica valuta che conta.»
 
-Poi aprì un piccolo cassetto blindato alla sua destra.
+Aprì un piccolo cassetto blindato alla sua destra. Uno scatto secco.
 
-Il meccanismo scattò con un clic secco.
+Ne tirò fuori un vassoio foderato di velluto scuro e lo fece scivolare verso Vince.
 
-Sterling estrasse un vassoio rivestito di velluto scuro e lo posò con calma sulla scrivania, facendolo scivolare lentamente verso Vince.
+Sopra c’erano due bracciali di metallo opaco, bruniti, pesanti, segnati da incisioni sottili. Accanto, una busta di carta bianca, spessa, chiusa con un sigillo di cera rossa.
 
-Sopra il tessuto erano adagiati due bracciali di metallo opaco, pesanti, bruniti, la superficie segnata da incisioni sottili che riflettevano appena la luce dei neon. Accanto ai bracciali c’era una busta di carta bianca, spessa, sigillata con cera rossa.
+Un oggetto quasi anacronistico, in un mondo di codici e protocolli crittografati.
 
-Un oggetto quasi anacronistico in un mondo dominato da codici digitali e protocolli crittografati.
-
-«Questo è per te e per tua moglie,» disse Sterling.
+«Questo è per te e per tua moglie.»
 
 Il vassoio si fermò a pochi centimetri dalle mani di Vince.
 
-«Non entrerete nell’ARK\_X-000, sai benissimo qui chi si starà, ma la vostra sistemazione sarà all’altezza.»
+«Non entrerete nell’ARK\_X-000, sai benissimo chi ci starà. Ma la vostra sistemazione sarà all’altezza.»
 
-Lasciò passare un istante.
+Lasciò passare un momento.
 
 «Siete stati riassegnati all’ARK\_L-022. Un settore residenziale d’élite. Protezione Livello 1.»
 
-Le sue parole caddero nella stanza con una calma studiata.
+Poi, con calma:
 
-«Lì dentro,» concluse, «il virus non è mai esistito… e non esisterà mai.»
+«Lì dentro il virus non è mai esistito… e non esisterà mai.»
 
-Vince rimase a fissare i due bracciali sul vassoio per qualche secondo, osservando il metallo brunito che rifletteva appena la luce dei neon. A prima vista avevano qualcosa di elegante, quasi prezioso, ma nella sua mente l’immagine che si impose fu un’altra: sembravano manette di lusso.
+Vince guardò i bracciali. Il metallo brunito prendeva appena la luce. Avevano qualcosa di elegante, quasi prezioso. A lui sembrarono manette di lusso.
 
-«ARK\_L-022?» mormorò, sentendo la gola improvvisamente secca.
+«ARK\_L-022?» Aveva la gola secca.
 
-«Direttore…» continuò dopo un istante, e la sua voce uscì più incrinata di quanto avrebbe voluto. «Mira è al quinto mese. È una gravidanza difficile. Ha bisogno di cure costanti, di spazio, di assistenza medica continua. Non so se un settore residenziale standard possa davvero—»
+«Direttore…» La voce gli uscì più incrinata di quanto volesse. «Mira è al quinto mese. È una gravidanza difficile. Ha bisogno di cure costanti, di spazio, di assistenza medica continua. Non so se un settore residenziale standard possa davvero—»
 
-Sterling lo interruppe con un lento movimento della mano, un gesto misurato che sembrava progettato per irradiare una calma assoluta. La spilla dorata a forma di “L” brillò sul bavero della giacca, catturando per un attimo la luce dei neon, quasi a voler ricordare che ogni possibile dubbio era già stato previsto e risolto dal Collegio molto prima che Vince lo esprimesse ad alta voce.
+Sterling alzò una mano, piano. Sul bavero la spilla mandò un lampo.
 
 «Non si preoccupi per questo, Vince. Lo sappiamo.»
 
-Vince e Mira l’avevano detto solo ai genitori, ma quello era il governo, sapevano anche che cosa aveva mangiato a colazione, Vince non ne era affatto sorpreso. Il tono di Sterling era pacato, ma possedeva quella qualità definitiva che non lasciava spazio a ulteriori obiezioni.
+Lo avevano detto solo ai genitori. Ma quello era il governo: sapeva anche che cosa aveva mangiato a colazione. Vince non se ne stupì.
 
-«L’ARK\_L-022 non è un modulo di emergenza,» continuò. «È una struttura a ciclo chiuso progettata per garantire la continuità della specie.»
+«L’ARK\_L-022 non è un modulo di emergenza», continuò Sterling. «È una struttura a ciclo chiuso progettata per garantire la continuità della specie.»
 
-Fece una breve pausa.
+Una pausa.
 
-«Avrà a disposizione tutta l’assistenza medica necessaria e l’attrezzatura ostetrica più avanzata. In effetti,» aggiunse con una calma quasi didattica, «riceverà cure che fuori da quelle mura non esistono più da anni.»
+«Avrà a disposizione tutta l’assistenza medica necessaria e l’attrezzatura ostetrica più avanzata. In effetti», aggiunse, come chi spiega una lezione, «riceverà cure che fuori da quelle mura non esistono più da anni.»
 
-Il direttore inclinò appena la testa.
+Inclinò appena la testa.
 
 «Suo figlio nascerà in un ambiente sterile, Vince. Lontano dal particolato. Lontano dalla paura.»
 
-Vince annuì lentamente, ma il nodo che gli si era formato alla gola non si sciolse. La promessa di un’assistenza medica d’élite avrebbe dovuto suonare come un sollievo assoluto, e in parte lo era, eppure c’era qualcosa di inquietante nella precisione chirurgica con cui Sterling stava descrivendo ogni dettaglio del loro futuro, come se tutto fosse già stato stabilito molto prima che lui entrasse in quella stanza.
+Vince annuì. Il nodo alla gola non si sciolse. Era un sollievo, e lo era davvero. Ma Sterling descriveva il loro futuro con troppa precisione, come una cosa decisa molto prima che lui entrasse.
 
-Allungò la mano e afferrò i due bracciali insieme alla busta sigillata, sentendo finalmente il peso reale degli oggetti tra le dita.
+Prese i due bracciali e la busta.
 
-Per la prima volta il loro futuro non era più una possibilità astratta.
+Per la prima volta il futuro non era un’ipotesi.
 
 Aveva un peso.
 
-Aveva una consistenza.
+«L’ubicazione è nella busta», disse Sterling, senza staccargli gli occhi di dosso. «Leggila, memorizzala e poi distruggila.»
 
-«L’ubicazione è nella busta,» continuò Sterling, mantenendo lo sguardo fermo in quello di Vince. «Leggila, memorizzala e poi distruggila.»
-
-La sua voce non si alzò mai, ma ogni parola cadde nella stanza con la precisione di un ordine già registrato nei protocolli dell’Arca.
+Non alzava mai la voce.
 
 «Non parlarne con nessuno. Nemmeno con i tuoi colleghi di Livello 4.»
 
-Fece una breve pausa, quasi a dare alle istruzioni il tempo di sedimentare.
+Aspettò che le parole si posassero.
 
 «Giovedì, all’alba, prendi Mira e vai lì.»
 
-Sterling indicò appena i bracciali.
+Indicò appena i bracciali.
 
 «Se ti fermano ai posti di blocco, mostra il bracciale. È il tuo lasciapassare.»
 
-Un altro breve silenzio.
+Un altro silenzio.
 
-Poi concluse con una calma assoluta:
+«Sorridi, Vince. È il tuo premio.»
 
-«Sorridi Vince è il tuo premio.»
+La carta della busta era spessa, un po’ ruvida sotto i polpastrelli. Una cosa vera, di quelle che non si vedevano quasi più. Il sigillo di cera sporgeva, duro e irregolare. Vince ne seguì il bordo con il dito, come per controllare che ci fosse.
 
-Vince allungò la mano e prese la busta.
+Poi soppesò i bracciali.
 
-La carta era spessa e leggermente ruvida sotto i polpastrelli, con quella consistenza fibrosa che solo gli oggetti reali possiedono ancora in un mondo dominato da codici digitali e messaggi effimeri. Il sigillo di cera, duro e leggermente irregolare, sporgeva appena sulla superficie, e per un istante Vince ne seguì il bordo con il dito come per assicurarsi che fosse davvero lì.
+Erano freddi, levigati, e lasciavano sulle dita un odore sottile di metallo lavorato. Le incisioni laser correvano lungo la chiusura, precise.
 
-Accanto alla busta, i due bracciali di metallo brunito riposavano sul velluto scuro del vassoio.
+Non sembravano lasciapassare. Sembravano fatti per restare.
 
-Quando li sollevò, sentì subito il loro peso.
+Ringraziò Sterling con parole che gli uscirono confuse. Tornò lungo il corridoio fino al suo cubicolo, con la busta e i bracciali stretti addosso, come se qualcuno potesse ripensarci e venire a riprenderli.
 
-Non erano semplici dispositivi.
+Davanti alla scrivania aprì le mani. I due bracciali erano lì, pesanti, freddi. Il metallo brunito si beveva la luce dell’ufficio.
 
-Erano solidi, freddi, con una superficie levigata che tratteneva appena il calore della pelle e lasciava sulle dita un odore sottile di metallo lavorato. Le incisioni laser correvano lungo la chiusura con una precisione quasi chirurgica, e mentre la luce dei neon scivolava su quelle linee sottili Vince ebbe l’impressione di stringere qualcosa di più di un lasciapassare.
+Erano veri. Era la fine dell’incubo.
 
-Sembravano oggetti progettati per restare.
+Fece per rimetterli nella busta. Una sirena acuta tagliò il silenzio del settore. I neon scattarono sul rosso d’emergenza e presero a pulsare con lei.
 
-Ringraziò Sterling con parole che gli uscirono automatiche e confuse, poi lasciò l’ufficio e tornò lungo il corridoio sterile fino al suo cubicolo, portando con sé la busta e i bracciali come se temesse che qualcuno potesse svegliarsi e reclamarli indietro.
+Sul monitor, a caratteri cubitali: *ALLARME BIOMETRICO - SETTORE C. Rilevata anomalia termica dipendente. Livello rischio: Alto. Chiusura stagna e quarantena in 60 secondi.*
 
-Vince si fermò davanti alla scrivania e aprì i palmi delle mani. I due bracciali riposavano lì, pesanti e freddi. Il metallo brunito sembrava assorbire l'illuminazione dell'ufficio. Erano reali. La fine del loro incubo.
+Vince si sentì gelare. Qualcuno era entrato infetto. O era l’aria. Se le paratie si chiudevano, restava lì dentro. Niente uscita. Niente Arca.
 
-Fece per rimetterli nella busta bianca di Sterling, ma un suono acuto e stridente lacerò il silenzio del settore. Le luci al neon scattarono su un rosso d'emergenza, pulsando a ritmo con la sirena.
+Doveva estrarre il Lum-Dat. Lo schermo diventò nero. *Blocco di sicurezza. Inserire PIN di override manuale per disconnessione.*
 
-Sul monitor del PC lampeggiò un avviso a caratteri cubitali: *ALLARME BIOMETRICO - SETTORE C. Rilevata anomalia termica dipendente. Livello rischio: Alto. Chiusura stagna e quarantena in 60 secondi.*
-
-Vince sentì il sangue gelargli nelle vene. Qualcuno era entrato infetto. O forse l'aria stessa era compromessa. Se le paratie si fossero chiuse, sarebbe rimasto bloccato lì dentro. Niente uscita. Niente Arca.
-
-Doveva estrarre il Lum-Dat, ma lo schermo divenne nero. *Blocco di sicurezza. Inserire PIN di override manuale per disconnessione.*
-
-*Maledizione.* Aveva bisogno della mano destra libera per digitare veloce sul tastierino. Spostò goffamente la busta e il bracciale sinistro nell'altra mano, stringendoli contro il petto, ma il secondo bracciale gli scivolava tra le dita sudate.
+Maledizione. Gli serviva la destra libera, per il tastierino. Spostò la busta e un bracciale nella sinistra, contro il petto. L’altro gli scivolava fra le dita sudate.
 
 *45 secondi.*
 
-Senza pensarci, guidato solo dal panico e dalla memoria muscolare, allungò la destra e infilò il bracciale sulla testa a molla di Darth Vader. La testolina di plastica nera iniziò a oscillare freneticamente sotto le luci rosse.
+Non ci pensò. Allungò la destra e infilò il bracciale sulla testa a molla di Darth Vader. La testolina nera prese a oscillare all’impazzata sotto le luci rosse.
 
-Le sue dita volarono sui tasti. Digito la sequenza. *Invio.*
+Le dita corsero sui tasti. Digitò la sequenza. *Invio.*
 
-Il server sputò fuori il Lum-Dat con un clic metallico. Vince lo afferrò al volo, se lo cacciò nella tasca della giacca insieme alla busta e si lanciò verso il corridoio. L'adrenalina gli urlava nelle orecchie, assordandolo, lasciando spazio a un solo pensiero disperato: uscire prima di sentire il sibilo delle porte stagne.
+Il server sputò fuori il Lum-Dat con un clic metallico. Vince lo prese al volo, se lo cacciò nella tasca della giacca con la busta e si buttò nel corridoio. Nelle orecchie aveva solo il sangue e un pensiero: uscire prima del sibilo delle porte stagne.
 
-Fuggì a passi veloci. Non si guardò indietro.
+Uscì a passi veloci. Non si guardò indietro.
 
-Il viaggio di ritorno verso Bedford passò come un battito di ciglia annebbiato. Vince guidò attraverso i posti di blocco sanitari con una calma nuova, quasi irreale, mentre la mano sinistra restava salda sul volante e la destra scivolava di tanto in tanto verso la borsa accanto al sedile per sfiorare zaino con il suo premio.
+Il ritorno a Bedford passò in fretta, come in una nebbia. Ai posti di blocco sanitari Vince era calmo, di una calma nuova. La sinistra sul volante. Ogni tanto la destra scivolava verso la borsa sul sedile accanto, a toccare il premio.
 
-Ogni volta che le dita incontravano quel peso, il pensiero tornava identico.
+Ogni volta, lo stesso pensiero.
 
-Quella volta era vero.
+Stavolta era vero.
 
-Erano davvero dentro.
+Erano dentro.
 
-Quando Vince entrò in casa, l’odore familiare di lavanda e pane tostato lo colpì subito, caldo e domestico, come un abbraccio che faceva quasi male dopo l’aria sterile dell’Arca.
+Entrando in casa lo prese l’odore di lavanda e di pane tostato. Caldo, di casa. Dopo l’aria dell’Arca faceva quasi male.
 
-Mira era in soggiorno.
+Mira era in soggiorno, davanti alla finestra della Espy House. La schiena un po’ curva, una mano sulla sommità del ventre. Fuori le ombre delle pietre si allungavano sulla strada del tardo pomeriggio. La fine del mondo, da lì, era un rumore lontano.
 
-Stava ferma davanti alla finestra che incorniciava la Espy House, con la schiena leggermente curva e la mano appoggiata sulla sommità del ventre. Fuori, le ombre delle pietre secolari si allungavano sulla strada del tardo pomeriggio, immobili e indifferenti, come se la fine del mondo fosse soltanto un rumore lontano.
+«Vince?»
 
-«Vince?» chiese lei, voltandosi lentamente.
+Si voltò piano. Negli occhi aveva una domanda.
 
-Nei suoi occhi c’era una domanda che non aveva bisogno di parole.
+Vince non rispose subito. Attraversò la stanza, raggiunse il tavolino e spostò da parte una pila di bollette. La carta frusciò.
 
-Vince non rispose subito.
+Poi appoggiò sul legno la busta sigillata e un bracciale.
 
-Attraversò la stanza con passi calmi, raggiunse il tavolino e scostò da un lato una pila di bollette cartacee che frusciarono sotto le sue dita.
-
-Poi appoggiò sul legno la busta bianca sigillata e un bracciale di metallo brunito.
-
-Il suono del metallo contro il tavolino fu breve.
+Il metallo sul tavolino fece un rumore breve.
 
 Secco.
 
 Definitivo.
 
-Per un istante nessuno dei due parlò.
+Nessuno dei due parlò.
 
-Mira si avvicinò lentamente al tavolino, e i suoi occhi verdi corsero dai bracciali al volto del marito come se cercassero conferma che ciò che stava vedendo fosse reale.
+Mira si avvicinò. I suoi occhi verdi andarono dal bracciale al viso di lui, e tornarono indietro.
 
-Le tremarono leggermente le labbra mentre allungava la mano.
-
-Prese la busta sigillata, ne saggiò lo spessore tra le dita, sentendo sotto la carta spessa la rigidità del documento all’interno, poi lasciò scivolare lo sguardo sul metallo brunito del bracciale.
+Le labbra le tremarono. Prese la busta, ne saggiò lo spessore. Sotto la carta si sentiva la rigidità del documento. Poi guardò il bracciale.
 
 «ARK\_L-022?» sussurrò.
 
-La piccola incisione laser sulla chiusura rifletteva appena la luce della stanza mentre lei la leggeva, quasi incredula.
+Leggeva l’incisione sulla chiusura, quasi senza crederci.
 
 Vince annuì.
 
-«Siamo dentro, Mira. Tutti e tre.» La sua voce era più bassa del solito, come se anche lui temesse di rompere qualcosa pronunciando quelle parole ad alta voce. «Il Direttore ha garantito per l’assistenza medica. Avremo tutto.»
+«Siamo dentro, Mira. Tutti e tre.» Parlava più piano del solito, come se a dirlo forte si potesse rompere qualcosa. «Il Direttore ha garantito per l’assistenza medica. Avremo tutto.»
 
-Per un istante Mira rimase immobile.
+Mira restò ferma.
 
-Poi le sfuggì un piccolo grido soffocato, qualcosa a metà tra un singhiozzo e una risata, e senza dire una parola si voltò e si diresse verso la cucina con passi rapidi.
+Poi le sfuggì un grido soffocato, mezzo singhiozzo e mezza risata. Si voltò senza una parola e andò in cucina, svelta.
 
-Vince rimase in soggiorno mentre sentiva il rumore familiare del frigorifero aprirsi.
+Vince sentì la porta del frigorifero. Poi un tappo che saltava.
 
-Subito dopo arrivò il suono inconfondibile di un tappo che saltava.
+Un pop secco, festoso, quasi stonato nel silenzio di Bedford.
 
-Un pop secco e festoso, quasi stonato dentro il silenzio quieto di Bedford.
+Mira tornò con due calici e una mezza bottiglia di Champagne che conservavano da anni. Nel suo versò appena due dita. Quello di Vince lo riempì fin quasi all’orlo. Le bollicine salivano lente lungo il vetro.
 
-Mira tornò pochi secondi dopo con due calici da spumante e una mezza bottiglia di Champagne che conservavano da anni come se fosse un oggetto prezioso.
-
-Versò appena due dita nel suo bicchiere, ma riempì quello di Vince fino quasi all’orlo, mentre le bollicine salivano lente lungo il vetro e l’odore fresco del vino si mescolava all’aria calda della casa.
-
-«Lo so, lo so,» disse Mira, anticipando l’obiezione che stava già nascendo negli occhi di Vince. «Solo un sorso. Per lui. Perché sappia che suo padre l’ha salvato prima ancora che nascesse.»
+«Lo so, lo so», disse, prima che lui potesse obiettare. «Solo un sorso. Per lui. Perché sappia che suo padre l’ha salvato prima ancora che nascesse.»
 
 Vince prese il calice.
 
-Per un momento non bevve. Il suo sguardo scivolò verso la finestra, oltre il vetro, fino alla sagoma familiare della Espy House. Domani, a quell’ora, quella casa sarebbe stata solo un ricordo di pietra lasciato indietro. Le bollette sul tavolo, i biscotti allo zenzero, la polvere sottile sul bancone della cucina… tutto sarebbe rimasto lì, immobile, a marcire lentamente o a essere reclamato dalla vegetazione che prima o poi avrebbe ripreso la città.
+Non bevve subito. Guardò fuori, la sagoma della Espy House. Domani a quell’ora sarebbe stata un ricordo di pietra. Le bollette sul tavolo, i biscotti allo zenzero, la polvere sul bancone della cucina: tutto lì, fermo, a marcire o a farsi riprendere dall’erba.
 
-«Al premio!» disse Vince, sollevando il bicchiere.
+«Al premio!» disse Vince, e alzò il bicchiere.
 
-Nell’altra mano teneva ancora uno dei bracciali. Il metallo brunito era freddo contro il palmo, mentre lo Champagne era vivo e frizzante sulla lingua, con quella punta acida che pizzicava il fondo del naso.
+Nell’altra mano teneva ancora il bracciale. Il metallo era freddo nel palmo. Lo Champagne era vivo sulla lingua, con una punta acida che pizzicava il naso.
 
-Mira sorrise.
+Mira sorrise. Un sorriso vero. Ma negli occhi le restava un filo di preoccupazione che nemmeno un’Arca d’élite riusciva a togliere.
 
-Era un sorriso vero, ma nei suoi occhi rimaneva una traccia sottile di preoccupazione, qualcosa che nemmeno la promessa di un’Arca d’élite riusciva a cancellare del tutto.
+«Giovedì all’alba», mormorò. Guardava il bracciale. «Non voltarti indietro quando usciamo, Vince.»
 
-«Giovedì all’alba,» mormorò, abbassando lo sguardo sul bracciale. «Non voltarti indietro quando usciamo, Vince.»
-
-Fece una piccola pausa.
+Una pausa.
 
 «Promettimelo.»
 
-Vince aprì la bocca per rispondere, ma in quell’istante un solletico improvviso gli invase le narici.
+Vince aprì la bocca. Un solletico improvviso gli prese il naso.
 
-Si voltò di lato.
+Si girò di lato. Uno starnuto violento gli scosse le spalle. Cercò un fazzoletto, tossì piano, si asciugò il naso. Nella piega dei gomiti gli restò un fastidio, un dolorino sotto la pelle. Lo Champagne non c’entrava.
 
-Uno starnuto violento gli scosse le spalle mentre cercava in fretta un fazzoletto. Tossì piano, asciugandosi il naso, ma subito dopo rimase con una strana sensazione di fastidio nella piega dei gomiti, un dolorino interno che non aveva nulla a che fare con lo Champagne.
+Mira lo guardò. Trattenne il respiro.
 
-Mira lo guardò per un istante.
-
-Il respiro sospeso.
-
-Poi abbassò lo sguardo sui regali di Sterling.
+Poi abbassò gli occhi sui regali di Sterling.
 
 Li contò.
 
 Uno.
 
-La sua voce uscì appena sopra un sussurro. «Vince… e il tuo?»
+«Vince…» Era appena più di un sussurro. «E il tuo?»
 
-Gli occhi tornarono sul tavolo. «Dov’è il tuo bracciale?»
+Guardò di nuovo il tavolo.
 
-Vince si bloccò, il fazzoletto a mezz'aria. Il sangue gli si gelò nelle vene mentre la memoria di quei sessanta secondi di allarme gli piombava addosso come un macigno.
+«Dov’è il tuo bracciale?»
 
-Mira lesse quell'espressione. Il suo viso perse colore. «No...» mormorò lei, arretrando di un passo, la voce ora incrinata dal panico, non dalla rabbia. «Dimmi che non lo hai fatto. Dimmi che non l'hai lasciato sulla scrivania, come fai sempre con quel maledetto pupazzo... Vince, ti prego, dimmi che ce l'hai in tasca.»
+Vince si fermò, il fazzoletto a mezz’aria. I sessanta secondi dell’allarme gli tornarono addosso tutti insieme.
 
-Forzò un sorriso.
+Mira gli lesse la faccia. Impallidì.
 
-«È al sicuro in ufficio,» disse.
+«No…» Arretrò di un passo. Nella voce c’era panico, non rabbia. «Dimmi che non lo hai fatto. Dimmi che non l’hai lasciato sulla scrivania, come fai sempre con quel maledetto pupazzo… Vince, ti prego, dimmi che ce l’hai in tasca.»
 
-Fece un piccolo gesto con la mano, come se la cosa fosse insignificante.
+Lui si sforzò di sorridere.
+
+«È al sicuro in ufficio.»
+
+Un gesto della mano, come per una cosa da niente.
 
 «Lord Vader lo tiene d’occhio per me.»
 
-Mira non rispose al sorriso.
+Mira non sorrise.
 
 «Torniamo a prenderlo. Adesso.»
 
 «Adesso il settore è in quarantena fino a domattina.» Vince posò il calice accanto alla busta. «E domattina non c’è tempo per andarci in due.»
 
-Ruppe il sigillo di cera con il pollice. Dentro c’erano due fogli: l’ordine di assegnazione, con gli stemmi in rilievo e la firma di Sterling in calce, e un cartoncino con poche righe. Le coordinate di un pozzo alla periferia di Pittsburgh. Sotto, in stampatello: *Avvicina il bracciale. Attendi l’apertura.*
+Ruppe il sigillo con il pollice. Dentro c’erano due fogli: l’ordine di assegnazione, con gli stemmi in rilievo e la firma di Sterling in calce, e un cartoncino di poche righe. Le coordinate di un pozzo alla periferia di Pittsburgh. Sotto, in stampatello: *Avvicina il bracciale. Attendi l’apertura.*
 
 Vince girò una bolletta sul retro e ci segnò un punto con la penna.
 
@@ -369,12 +329,12 @@ Poi le prese la mano, quella che non stava sul ventre.
 
 Era la sua stessa promessa, restituita.
 
-Mira abbassò gli occhi sulla bolletta: due linee che partivano dallo stesso punto e andavano in direzioni opposte. Rimase a lungo in silenzio. Poi appoggiò la mano sul ventre, e Vince capì che non stava rispondendo a lui.
+Mira guardò la bolletta: due linee che partivano dallo stesso punto e andavano in direzioni opposte. Rimase a lungo in silenzio. Poi appoggiò la mano sul ventre, e Vince capì che non stava rispondendo a lui.
 
-«Ci vediamo più tardi nell’Arca,» disse lui.
+«Ci vediamo più tardi nell’Arca», disse lui.
 
 Uno starnuto lo piegò di nuovo in avanti.
 
-«La polvere degli scatoloni,» si affrettò a dire, prima che lei potesse chiedere.
+«La polvere degli scatoloni», si affrettò a dire, prima che lei potesse chiedere.
 
 Mira non disse niente. Gli riempì di nuovo il bicchiere.
