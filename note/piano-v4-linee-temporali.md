@@ -66,7 +66,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 | 11 | «Il registro di sorveglianza 015·03» | il numero del file che il tecnico apre | la stessa serie delle intestazioni: l'«io» cataloga | nel testo (v4) |
 | 11 | «la signora» (Mira sul nastro) e «la Signora» (nella stanza) nello stesso capitolo | la stessa donna, prima sul monitor e poi dal vivo | due donne: la S maiuscola è la supervisore di Ka-Vin | nel testo (v4) |
-| 11 | il presente del verbale («Apro», «Digito», «Compilo») dentro un racconto al passato | stile da rapporto tecnico | Ka-Vin compila un verbale al terminale (regola del tempo verbale) | nel testo (v4) |
+| 11 | il verbale al passato («Aprii», «Digitai», «Compilai») | stile uniforme, come nel cap. 7 | — (in v5 cade il presente del verbale: decisione dell’autore per i capp. 7 e 11) | nel testo (v5) |
 | 11 | la lavanda sentita dall'«io»: «a me era parsa gradevole»; il «sentore freddo di ozono» | il tecnico ha un gusto personale | l'unico corpo che sente nel libro; prima metà della chiave del cap. 21 | nel testo |
 | 11 | «Raccomandazione del sistema: accelerazione della procedura di stasi» | il tecnico registra la proposta automatica | Ka-Vin trascrive una raccomandazione vecchia di secoli | nel testo (v4) |
 
