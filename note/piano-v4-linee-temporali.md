@@ -50,7 +50,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 6–7 | `015·02 … G+04 12:20–12:58` e `[T: 12:47:03]` | l'ora del giorno: il tecnico guarda in diretta | il contatore del nastro, che parte dalla mezzanotte del G+04 e quindi coincide con l'ora | nel testo (v4) |
 | 6 | «Sembrava che lui comparisse sempre senza essere chiamato… come se guardasse ogni cosa prima ancora che lei decidesse di farla» | il tecnico è inquietante | chi guarda ogni cosa «prima» è Ka-Vin davanti al nastro | nel testo (v4) |
 | 6 | «studente diligente», «un codice con un volto» | ritratto del tecnico | ritratto di Ka-Vin | nel testo |
-| 7 | «capelli rossi raccolti», detto una volta dentro un elenco clinico; mai detta incinta | la stessa donna del cap. 6 | due donne: Mira ha i capelli spettinati (cap. 6) e sciolti (capp. 5, 11). **Unico indizio del capitolo**: passa di sfuggita, nessun confronto nel testo | nel testo (v5) |
+| 7 | «capelli rossi raccolti», detto una volta dentro un elenco clinico; mai detta incinta | la stessa donna del cap. 6 | due donne: Mira ha i capelli spettinati (cap. 6) e liberi sulle spalle (cap. 5); nell’11 se ne dice solo il colore. **Unico indizio del capitolo**: passa di sfuggita, nessun confronto nel testo | nel testo (v5) |
 | 7 | nel video, dietro la donna, «una divisa grigia con un terminale portatile» | il tecnico rivede sé stesso | è il tecnico vero, l’uomo del cap. 6 | nel testo (v5) |
 | 7 | «La posizione della parete corrispondeva a quella della stanza in cui mi trovavo» | il tecnico è nella stanza accanto | Ka-Vin siede, secoli dopo, nella stanza dove Mira toccò il muro | nel testo (v4) |
 | 7 | la chiamata: «Ha richiesto assistenza, Signora.» / «Posso fare altro per lei?» / «No.» | la stessa scena del cap. 6, vista dal tecnico | formule di manuale rimaste uguali per secoli: è la Signora che mette alla prova il novizio. Le domande «più serrate» sono tolte in v5: insospettivano | nel testo (v5) |
@@ -107,7 +107,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 | 21 | la lavanda su Mi-Ran: «Terroso, dolciastro… ancora una volta, mi parve gradevole» | — (dopo la rivelazione) | seconda metà della chiave: chi annusava la lavanda nel cap. 11 era Ka-Vin; da dove venga quella di Mi-Ran resta un vuoto voluto | nel testo (v4) |
 | 21 | il tecnico vero, «divisa grigia, terminale stretto al petto», che segue la criogenia dalla sala di controllo | — | i gesti dell'«io» del cap. 7 appartenevano a un altro uomo | nel testo (v4) |
-| 21 | i capelli di Mi-Ran «sciolti sulle spalle» | — | discendenza da Mira (capp. 5, 11); distinta dalla Signora (capelli raccolti, cap. 7) | nel testo (v4) |
+| 21 | i capelli di Mi-Ran «sciolti sulle spalle» | — | discendenza da Mira (cap. 5); distinta dalla Signora (capelli raccolti, cap. 7) | nel testo (v4) |
 | 21 | la copia di HON-Σ12-017 su DV-04 e la partizione fantasma | — | per il lettore di Abbaglio: il log che condanna Ka-Vin (Verbale TVL-007) e il file che sopravvive | nel testo (v4) |
 
 **Cap. 21, esito dei test:** coerenza sì (`015·05`; criogenia automatica, il tecnico la segue dai monitor; Mi-Ran con la maiuscola; «discendente»; Custode del Fondo; «la Signora»; copia su DV-04 come nel Verbale; turno scaduto da venti minuti = Fi-Lok); la chiave si chiude senza che il narratore la spieghi.
@@ -310,7 +310,7 @@ Principio: **ogni scena è vera in entrambe le letture.** La prima volta inganna
 
 **La chiave (decisa): contatore e lavanda.** In due tempi. Nel cap. 20 il contatore `[T:]` si rivela tempo di riproduzione: il lettore capisce che le «ore» dei capp. 7 e 11 non erano ore del Sigillo, e che l'«io» guardava uno schermo. Nel cap. 21 la lavanda su Mi-Ran: il lettore capisce chi la annusava nel cap. 11. Il primo colpo è logico, il secondo sensoriale. Nessuno dei due va spiegato dal narratore.
 
-**Regola dei sensi (decisa).**
+**Regola dei sensi (decisa; precisata dall’autore il 19/12/2026).** Il narratore su Mira: solo vista, rumori e dati dei sensori. Mira, quando parla o scrive di sé: tutti i sensi. Ka-Vin su Mira (nastro): solo vista e rumori, mai odori o sapori. Ka-Vin sulla Signora: anche gli odori, perché è presente.
 - **T0: narratore onnisciente, la regola non vale.** Nessuno ha potuto registrare Bedford, il premio o lo scarto, quindi non c'è un reperto da cui Ka-Vin ricostruisca: la voce è un'altra. Zenzero, Champagne e lavanda di Bedford restano come sono.
 - **T1, T2, T3: la regola vale.** In T1 e T2 esiste solo ciò che un monitor restituisce (immagine, audio, dati); un odore esiste solo se un personaggio lo dice. In T3 Ka-Vin sente con il corpo.
 - **Effetto in più.** Il lettore ha tre registri: T0 caldo e pieno, T1 e T2 filtrati da uno schermo, T3 sensoriale ma freddo. Il passaggio da T0 a T2 nel cap. 4 diventa percepibile: Mira perde odori e sapori appena entra nella sua linea.
