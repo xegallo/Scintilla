@@ -39,8 +39,6 @@ Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l
 
 **\[T: 17:57:51\]**
 
-L’Architetto Marlow apparteneva a un’era remota. Di quel mondo noi avevamo ereditato soltanto le rovine.
-
 Iniziai a digitare il verbale per l’Alto Supervisore. Allegai il nuovo frammento visivo, appena estratto dai server sommersi.
 
 **REPERTO**: HON-Σ12-017 · seg. 07 (Log occhiali RA – obiettivo a terra)
@@ -51,7 +49,9 @@ Iniziai a digitare il verbale per l’Alto Supervisore. Allegai il nuovo frammen
 
 Rilessi le parole che avevo appena scritto. *Decesso volontario.*
 
-Riavvolsi il video e guardai l’impatto per la decima volta. L’Architetto accelerava contro la barriera di cemento. Lo faceva di proposito. Poi arrivava la folla, sporca, disordinata, e gli correva accanto senza guardarlo.
+Riavvolsi. Il contatore cominciò a scendere. 17:57. 17:56. Il rosso si ritirò dal vetro, la folla corse all’indietro, il SUV tornò intero.
+
+Guardai l’impatto per la decima volta. L’Architetto accelerava contro la barriera di cemento. Lo faceva di proposito. Poi arrivava la folla, sporca, disordinata, e gli correva accanto senza guardarlo.
 
 Che cosa avevo visto? Ero stato addestrato fin dalla decantazione a riconoscere gli schemi e a scartare le anomalie. Lì non trovavo lo schema.
 
@@ -103,10 +103,16 @@ Selezionai il pacchetto dati completo. Il verbale ortodosso, il video dell’Arc
 
 Premetti invio.
 
-Avevo mentito al mio stesso supervisore, la Signora. Mi ero nascosto dietro le parole che lei voleva leggere. Per la prima volta nella mia vita, il Protocollo non mi diede nessun conforto.
+Avevo mentito all’Alto Supervisore. Mi ero nascosto dietro le parole che lei voleva leggere. Per la prima volta nella mia vita, il Protocollo non mi diede nessun conforto.
 
-La barra di caricamento si riempì in silenzio. Il mio battito non era tornato regolare.
+Sul terminale si accese un impulso azzurro, senza suono.
 
-Nel buio della Cella mi guardai i polsi. Erano nudi.
+*Richiesta di Assistenza Diretta.*
+
+Era la Signora.
+
+Nell’altra finestra la donna dai capelli rossi era ancora nella nicchia numero 2, dietro il vetro bianco.
+
+Mi alzai e verificai l’allineamento della mia divisa grigia. Nel sistemare le maniche mi guardai i polsi. Erano nudi.
 
 Sentii lo stesso il freddo del metallo.
