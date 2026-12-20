@@ -1,68 +1,112 @@
 <etichetta>Capitolo 20</etichetta>
 # Dottrina
 
-L'aria all'interno della Cella di Decrittazione sapeva di ozono e polvere antica. Sullo schermo del mio terminale, l'ultimo fotogramma del segmento **017·07** pulsava, tingendo le pareti metalliche della stanza di un rosso denso e innaturale.
+L’aria della Cella di Decrittazione sapeva di ozono e polvere antica. Sullo schermo del mio terminale pulsava l’ultimo fotogramma del segmento **017·07**. Tingeva di rosso le pareti di metallo.
 
-Osservai quel velo scarlatto che copriva l'obiettivo per un tempo indefinito. Mi passai di nuovo la mano sullo zigomo, proprio nel punto in cui, il giorno prima, avevo avvertito l'inspiegabile anomalia del mio corpo: quella secrezione salina e calda scaturita dalla visione della destinataria ibernata. Ora la mia pelle era asciutta. Il mio battito cardiaco era tornato sotto la soglia di guardia. La logica aveva ripreso il controllo.
+Osservai quel velo per un tempo che non registrai.
 
-Prima di procedere all'archiviazione, il sistema richiamò un frammento correlato, un frammento della sorveglianza dell'L-022, segmento 015·00, datato al giorno prima del Sigillo .
+Mi passai la mano sullo zigomo, nel punto in cui, il giorno prima, avevo trovato quella secrezione salina e calda. La pelle era asciutta. Il battito era tornato sotto la soglia di guardia. La logica aveva ripreso il controllo.
+
+Prima dell’archiviazione, il sistema richiamò un frammento correlato. Sorveglianza dell’L-022, segmento 015·00. Il giorno prima del Sigillo.
 
 Sullo schermo apparve un volto.
 
-Era un uomo fermo davanti a una capsula medica, ripreso dalla telecamera della sala di stasi pochi istanti prima che il portello si chiudesse. Non era l'Architetto Marlow. Quest'uomo emanava un'autorità fredda, un controllo assoluto che sembrava ignorare il caos del mondo esterno . I suoi lineamenti erano nitidi, la mascella serrata in un'espressione di distaccata indifferenza.
+Era un uomo disteso in una capsula medica, ripreso dalla telecamera della sala di stasi. Il portello di vetro gli stava scivolando sopra. Non era l’Architetto Marlow. Quest’uomo non tossiva e non pregava nessuno. Aveva i lineamenti nitidi, la mascella serrata. Guardava chi gli stava davanti come si guarda un oggetto fuori posto.
 
-Mi fermai. Un glitch nel mio processore cognitivo mi costrinse a fissare quell'immagine più a lungo del previsto.
+Avrei dovuto passare oltre. Fermai l’immagine.
 
-C'era qualcosa in quella fisionomia che mi risultava fastidiosamente familiare . La simmetria del volto, l'inclinazione millimetrica del capo... era come guardare un'eco distorta, o un riflesso catturato in un vetro antico e sporco. Sentii una pressione sorda alla base del collo, una sensazione di riconoscimento che la mia istruzione definiva impossibile .
+C’era qualcosa, in quella fisionomia, che mi risultava familiare. La simmetria del volto. L’inclinazione del capo. Era come guardare un riflesso in un vetro vecchio e sporco.
 
-*«Dimentichi i titoli, ragazzo. Da qui in poi, mi chiami Kevin»*.
+Sentii una pressione sorda alla base del collo. La mia istruzione definiva impossibile un riconoscimento del genere.
 
-La voce nel log risuonò nella cella, fredda e scandita. Trattenni il respiro. Non era una certezza, ma una vibrazione sottile: quel nome, quel volto... sembravano pezzi di un puzzle di cui io ero l'incastro finale .
+Feci ripartire il nastro.
 
-Scossi la testa, forzando il terminale a tornare al compito principale. Inserii i miei codici per stabilizzare la sessione.
+*«Dimentichi i titoli, ragazzo. Da qui in poi, mi chiami Kevin.»*
 
-**\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\] \[DATA: CICLO 1.44.20\]**
+La voce risuonò nella cella, fredda, scandita. Trattenni il respiro.
 
-Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato: **\[T: 17:57:51\]**.
+Kevin.
 
-L'uomo nel video successivo, l'Architetto Marlow, apparteneva a un'era remota, un mondo distrutto dall'irrazionalità di cui noi avevamo ereditato soltanto le rovine .
+Lo ripetei sottovoce. La bocca conosceva già quasi tutto il movimento.
 
-Inizio a digitare il verbale per l'Alto Supervisore, allegando il nuovo frammento visivo appena estratto dai server sommersi .
+Scossi la testa e chiusi il frammento. Inserii i miei codici per stabilizzare la sessione.
 
-**REPERTO**: HON-Σ12-017 · seg. 07 (Log occhiali RA – obiettivo a terra) **SOGGETTO**: Architetto V. Marlow (Creatore Livello 4) **ESITO**: Decesso volontario per trauma cinetico.
+**\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\]**
 
-Fissai le parole che avevo appena scritto. *Decesso volontario*. Riavvolsi il video, guardando per la decima volta l'impatto. L'Architetto accelerava intenzionalmente contro la barriera di cemento. Si lanciava contro la morte. E la folla — un'orda caotica, sporca e priva di qualsiasi ordine logico — lo calpestava, ignorandolo.
+**\[DATA: CICLO 1.44.20\]**
 
-Cosa avevo appena visto? La mia mente, addestrata fin dalla nascita a riconoscere i pattern e a scartare le anomalie, faticava a elaborare l'assurdità di quegli eventi.
+Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato.
 
-Incrociai i dati con il file precedente, quello in cui la destinataria (Mira) distruggeva il suo alloggio e urlava contro le telecamere. Lei aveva detto che l'Architetto si era condannato "per un bracciale dimenticato sulla testa di un ridicolo bobble-head". Cercai la parola *bobble-head* nel dizionario dell’Era Antica. Nessun risultato logico. Probabilmente un antico idolo, un feticcio religioso o un manufatto di vitale importanza contenente i codici primari. L'Architetto doveva essere tornato indietro per proteggere quell'idolo, perdendo così il suo bracciale biometrico.
+**\[T: 17:57:51\]**
 
-E poi era arrivato al checkpoint. L'Architetto — colui che aveva disegnato i portelloni, che aveva scritto i firewall, che possedeva l'autorizzazione di Livello 4 — era stato respinto da un semplice soldato a causa del Protocollo Zero Trust. Avrebbe potuto usare la sua autorità. Avrebbe potuto aggirare il sistema. Avrebbe potuto implorare, o corrompere la guardia. Invece, aveva scelto di schiantarsi.
+L’Architetto Marlow apparteneva a un’era remota. Di quel mondo noi avevamo ereditato soltanto le rovine.
 
-Perché? Il mio addestramento mi suggeriva una sola via d'uscita logica. L'insegnamento supremo. L'Architetto si era immolato per lasciarci la Dottrina. Sapeva che se avesse violato la sua stessa regola, l'intero sistema sarebbe crollato.
+Iniziai a digitare il verbale per l’Alto Supervisore. Allegai il nuovo frammento visivo, appena estratto dai server sommersi.
 
-Digito le parole richieste dalla forma, riempiendo il verbale con le uniche conclusioni che il sistema avrebbe accettato.
+**REPERTO**: HON-Σ12-017 · seg. 07 (Log occhiali RA – obiettivo a terra)
+
+**SOGGETTO**: Architetto V. Marlow (Creatore Livello 4)
+
+**ESITO**: Decesso volontario per trauma cinetico.
+
+Rilessi le parole che avevo appena scritto. *Decesso volontario.*
+
+Riavvolsi il video e guardai l’impatto per la decima volta. L’Architetto accelerava contro la barriera di cemento. Lo faceva di proposito. Poi arrivava la folla, sporca, disordinata, e gli correva accanto senza guardarlo.
+
+Che cosa avevo visto? Ero stato addestrato fin dalla decantazione a riconoscere gli schemi e a scartare le anomalie. Lì non trovavo lo schema.
+
+Incrociai i dati con il file precedente, quello in cui la destinataria, Mira, distruggeva il suo alloggio e urlava contro la telecamera. Diceva che l’Architetto si era condannato per un bracciale dimenticato «sulla testa di quel ridicolo bobble-head».
+
+Cercai *bobble-head* nel dizionario dell’Era Antica. Nessun risultato logico.
+
+Probabilmente un idolo. Un feticcio religioso, o un manufatto di vitale importanza che conteneva i codici primari. L’Architetto doveva essere tornato indietro per proteggerlo, e così aveva perso il bracciale biometrico.
+
+Poi era arrivato al checkpoint. Aveva disegnato i portelloni. Aveva scritto i firewall. Possedeva l’autorizzazione di Livello 4. E un semplice soldato lo aveva respinto, in nome del Protocollo Zero Trust.
+
+Aveva detto chi era. Aveva mostrato il foglio. Aveva pregato. Non era servito, e lui aveva scelto di schiantarsi.
+
+Perché?
+
+Il mio addestramento suggeriva una sola via d’uscita. L’insegnamento supremo. L’Architetto si era immolato per lasciarci la Dottrina. Sapeva che, se avesse violato la sua stessa regola, l’intero sistema sarebbe crollato.
+
+Digitai le parole richieste dalla forma. Erano le uniche conclusioni che il sistema avrebbe accettato.
 
 <nota>
-**ANALISI COMPORTAMENTALE E CONCLUSIONE STORICA:** Il Creatore Marlow ha offerto il proprio corpo in sacrificio per dimostrare l'inviolabilità del Protocollo Zero Trust. Messo di fronte alla possibilità di corrompere le difese dell'Arca, ha preferito l'annientamento fisico. Il suo sangue, versato sul cemento, è il monito perenne contro l'Anomalia. La Regola è Assoluta. Nessuno è al di sopra del Sigillo.
+**ANALISI COMPORTAMENTALE E CONCLUSIONE STORICA:** Il Creatore Marlow ha offerto il proprio corpo in sacrificio per dimostrare l’inviolabilità del Protocollo Zero Trust. Messo di fronte alla possibilità di corrompere le difese dell’Arca, ha preferito l’annientamento fisico. Il suo sangue, versato sul cemento, è il monito perenne contro l’Anomalia. La Regola è Assoluta. Nessuno è al di sopra del Sigillo.
 </nota>
 
-Chiusi il documento. Ma mentre la schermata di testo svaniva, la menzogna mi bruciò in gola.
+Chiusi il documento. La schermata svanì, e la menzogna mi bruciò in gola.
 
-Fissai il riflesso del mio volto sul monitor scuro. Mi portai di nuovo due dita allo zigomo. L'umidità della lacrima era scomparsa, ma la sensazione di calore era rimasta, impressa sotto la pelle come un marchio. Rividi il volto dell'Architetto un attimo prima dell'impatto. Non c'era nessuna estasi religiosa in quegli occhi. Non c'era nessuna superiore accettazione della Dottrina. C'era solo disperazione. E rabbia cieca.
+Sul monitor scuro restava il riflesso del mio volto. Mi portai di nuovo due dita allo zigomo. Era asciutto, ma il calore era ancora lì, sotto la pelle.
 
-*«Hai condannato te stesso e noi per la tua stupida burocrazia.»* Le parole della donna mi rimbombarono nel cranio, seguite dalla sua profezia sussurrata prima di farsi seppellire dal ghiaccio: *«Sarete perfetti. E sarete in catene.»*
+Rividi le mani dell’Architetto sul volante, un attimo prima dell’impatto. Non c’era nessuna estasi religiosa in quella stretta. Non c’era nessuna accettazione della Dottrina. C’era disperazione. E rabbia cieca.
 
-Il mio respiro si fece leggermente più corto. Un calcolo nuovo, proibito e devastante, prese forma nella mia mente. L'Architetto non si era sacrificato per salvarci. Era stato assassinato dalla sua stessa creatura. Il Protocollo Zero Trust non era un dono divino infallibile, era una macchina stupida, ottusa, capace di uccidere il proprio creatore per la mancanza di un incomprensibile oggetto dimenticato.
+Prima di accelerare aveva detto «Ti amo». Nell’abitacolo non c’era nessuno. Nel verbale non l’avevo scritto.
 
-E noi... noi avevamo fondato la nostra intera esistenza, per innumerevoli cicli, sulla morte insensata di un uomo per un *bobble-head*.
+*«Hai condannato te stesso e noi per la tua stupida burocrazia!»*
 
-Selezionai il pacchetto dati completo. Il verbale ortodosso che avevo appena compilato, il video dell'Architetto, la stasi della donna. Tutto.
+La voce della donna mi tornò in testa. Poi l’altra frase, quella detta piano, prima del ghiaccio.
+
+*«Sarete perfetti. E sarete in catene.»*
+
+Il respiro mi si fece più corto. Un calcolo nuovo, proibito, prese forma da solo.
+
+L’Architetto non si era sacrificato per salvarci. Lo aveva ucciso la sua stessa creatura. Il Protocollo Zero Trust non era un dono divino. Era una macchina ottusa, capace di uccidere chi l’aveva costruita perché gli mancava un oggetto al polso.
+
+E noi avevamo fondato la nostra intera esistenza, per innumerevoli cicli, sulla morte insensata di un uomo. Per un *bobble-head*.
+
+Selezionai il pacchetto dati completo. Il verbale ortodosso, il video dell’Architetto, la stasi della donna. Tutto.
 
 <nota>
 **DESTINATARIO:** Alto Supervisore **CLASSE DI PRIORITÀ:** Assoluta.
 </nota>
 
-Premetti invio. Inoltrai il file mentendo al mio stesso supervisore, la Signora, nascondendomi dietro le parole che lei voleva leggere, ma per la prima volta nella mia vita non provai il conforto rassicurante del Protocollo.
+Premetti invio.
 
-Guardai la barra di caricamento riempirsi silenziosa. Il mio battito cardiaco non era tornato regolare. L'anomalia era ancora lì, viva e pulsante. Per tutta la mia esistenza avevo creduto di essere parte di un meccanismo perfetto. Ma ora, fissando il buio della Cella, sentivo per la prima volta il freddo metallo delle mie catene.
+Avevo mentito al mio stesso supervisore, la Signora. Mi ero nascosto dietro le parole che lei voleva leggere. Per la prima volta nella mia vita, il Protocollo non mi diede nessun conforto.
+
+La barra di caricamento si riempì in silenzio. Il mio battito non era tornato regolare.
+
+Nel buio della Cella mi guardai i polsi. Erano nudi.
+
+Sentii lo stesso il freddo del metallo.
