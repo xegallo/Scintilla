@@ -78,7 +78,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 14 | «Il mio log visivo ha appena registrato i tuoi dati e li sta archiviando nel buffer crittografato» | bluff di Vince | il log finirà davvero in un archivio, nelle mani di Ka-Vin | nel testo |
 
 | 15 | «La stanza l'ho progettata io», «L'ho costruito per proteggerti» | esagerazione affettuosa per calmare Mira | la fonte del fraintendimento di Ka-Vin: l'Architetto che diventa Creatore (capp. 16, 18, 20) nasce dalle parole di Vince | nel testo |
-| 15 | «L'ultimo sguardo di Vince Marlow che il mondo avrebbe mai registrato» | anticipazione del narratore | un archivista che conosce il nastro fino in fondo | nel testo |
+| 15 | «L'ultimo sguardo che Mira avrebbe ricevuto da lui» (v5) | anticipazione del narratore | un archivista che conosce il nastro fino in fondo | nel testo |
 | 15 | intestazione `017·06` | contatore di file | il frammento che Ka-Vin classificherà nel cap. 16 | nel testo (v4) |
 
 | 16 | «la riproduzione del frammento 017·06» | il tecnico riguarda il file appena arrivato | l'archivista cataloga il nastro di Vince (stessa serie delle intestazioni) | nel testo (v4) |
