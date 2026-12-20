@@ -9,7 +9,7 @@ Sullo schermo era rimasto aperto il log di sorveglianza dell’alloggio L-022. N
 
 Non riuscivo a chiudere il file.
 
-L’immagine mostrava un addetto del Pre-Sigillo, il tecnico operativo dell’antica ARK\_L-022. Divisa grigia, terminale stretto al petto. Dalla sala di controllo seguiva sui monitor la criogenizzazione dell’ospite chiamata Mira. La procedura era automatica. Lui guardava e basta.
+L’immagine mostrava un tecnico. Divisa grigia, terminale stretto al petto. Dalla sala di controllo seguiva sui monitor la criogenizzazione dell’ospite chiamata Mira. La procedura era automatica. Lui annotava. Le dita facevano un rumore minimo sullo schermo. Cercava di ridurlo.
 
 Non mi aspettavo tutto questo, quando avevo ricevuto quella busta di carta.
 
@@ -59,7 +59,7 @@ L’Architetto aveva chiuso sua moglie in una gabbia per salvarla. E lei, da que
 
 *Sarete perfetti. E sarete in catene.*
 
-Dopo quel bambino c’erano stati innumerevoli cicli di riproduzione controllata, di genetica epurata dal caos. E adesso c’era Mi-Ran, con una mano sul vetro.
+E adesso c’era Mi-Ran, con una mano sul vetro.
 
 Abbassò la mano. Guardò le pareti della mia Cella.
 
@@ -83,7 +83,7 @@ Nel corridoio la luce si piegava nelle stesse curve che avevo visto nel video. O
 
 Nel punto in cui il passaggio si stringeva, Mi-Ran posò una mano sulla parete per bilanciare il peso. La tenne lì un momento.
 
-Era il gesto della donna nel reperto. La stessa flessione del polso. Ma sotto la luce fredda la pelle di Mi-Ran parve traslucida, come un ghiaccio che non si sarebbe mai sciolto.
+Quel gesto lo avevo già visto. Due volte. La stessa flessione del polso. Ma sotto la luce fredda la pelle di Mi-Ran parve traslucida, come un ghiaccio che non si sarebbe mai sciolto.
 
 Rallentai. Lei proseguì verso la mensa con il suo passo calmo, senza voltarsi. Non sapevo se stavo guardando una donna o il ritorno di un’idea.
 
