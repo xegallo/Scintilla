@@ -3,56 +3,94 @@
 
 **\[017·07 — OCCHIALI RA — VINCE\_MARLOW\_099 — 17:51–17:58\]**
 
-Il SUV nero si fermò a tre metri dalla linea di sbarramento. Il checkpoint era un muro invalicabile di cemento armato, cavalli di frisia e blindati militari disposti a spina di pesce per bloccare l'accesso all'arteria principale. Oltre quella linea, la strada per l'ARK\_L-022 era un nastro d'asfalto vuoto e perfetto. Al di qua, era l'inferno.
+Il SUV nero si fermò a tre metri dalla linea di sbarramento.
 
-Vince toccò la stanghetta dei suoi occhiali RA. \[ATTIVAZIONE LOG DI SICUREZZA AMBIENTALE – SINCRONIZZAZIONE CONTINUA SERVER L-022\]. Una piccola icona rossa iniziò a lampeggiare all'angolo della sua visuale. «Se finisce qui,» mormorò, «che resti registrato tutto.»
+Cemento armato, cavalli di frisia, blindati militari disposti a spina di pesce. Oltre il checkpoint, la strada per l’ARK\_L-022 era un nastro d’asfalto vuoto e perfetto. Al di qua, era l’inferno.
 
-Abbassò il finestrino. Le urla della folla tenuta a bada dai fucili d'assalto invasero l'abitacolo. Un colpo di tosse lo piegò, spruzzandogli di sangue il mento e la camicia.
+Vince toccò la stanghetta degli occhiali.
 
-Un soldato con il volto coperto da una maschera antigas si staccò dalla barricata e si avvicinò al finestrino, tenendo il fucile spianato. «Spenga il motore e faccia inversione! L'area è interdetta ai civili!» urlò il militare, la voce metallica distorta dall'altoparlante della maschera.
+\[ATTIVAZIONE LOG DI SICUREZZA AMBIENTALE – SINCRONIZZAZIONE CONTINUA SERVER L-022\]
 
-Vince sollevò le mani dal volante, tremando, e allungò il foglio di assegnazione stropicciato verso l'obiettivo dei propri occhiali prima di porgerlo alla guardia. «Vince... Vince Marlow,» ansimò, la voce impastata dalla febbre. «Lead Architect della sicurezza perimetrale. Codice autorizzazione Livello 4. Mia moglie è già dentro. Devo passare.»
+Una piccola icona rossa cominciò a lampeggiare nell’angolo della visuale.
 
-Il soldato abbassò lo sguardo sul documento cartaceo, poi illuminò il volto sudato di Vince con la torcia tattica. «Il cartaceo non ha validità sotto Direttiva di Contenimento,» rispose l'uomo, freddo come una macchina. «Protocollo Zero Trust. Sollevi il polso e mostri il bracciale biometrico. Se il sensore dà luce verde, la faccio passare.»
+«Se finisce qui», mormorò, «che resti registrato tutto.»
 
-Vince fissò il soldato. «Zero Trust,» ripeté piano, con una mezza risata che finì in tosse. «Non... non ce l'ho,» sussurrò Vince. «L'ho lasciato in ufficio. Ma io sono l'Architetto. Ho i codici di bypass...»
+Abbassò il finestrino. Le urla della folla invasero l’abitacolo. Un colpo di tosse lo piegò, e sulla camicia finirono degli schizzi rossi.
 
-«Nessun bracciale, nessun accesso. È il protocollo,» lo tagliò corto il soldato, indietreggiando di un passo e rialzando l'arma.
+Un soldato si staccò dalla barricata e venne verso di lui, il fucile spianato. Aveva il volto coperto da una maschera antigas.
 
-L'HUD degli occhiali di Vince lampeggiò in rosso. \[ORARIO LOCALE: 17:56\] Quattro minuti. Mancavano quattro minuti alla sigillatura stagna dell'Arca, ed era bloccato a un chilometro dalla salvezza.
+«Spenga il motore e faccia inversione! L’area è interdetta ai civili!»
 
-«La prego,» implorò Vince, sputando altro sangue. «Mancano quattro minuti. Controlli il mio ID facciale sul server...»
+L’altoparlante della maschera gli distorceva la voce.
 
-«Faccia inversione, signore!» urlò il soldato, puntandogli il fucile al viso. «Liberi l'area o apro il fuoco!»
+Vince sollevò le mani dal volante. Prese il foglio di assegnazione, stropicciato, e lo tenne un momento davanti agli occhiali. Poi lo porse alla guardia.
 
-Vince rimase immobile. Guardò il soldato, poi guardò oltre la barricata, verso il vuoto della strada sicura. Mira era là in fondo. Abbassò la testa, annuendo debolmente, come se la sua resistenza si fosse spezzata di colpo.
+«Vince… Vince Marlow», ansimò. «Lead Architect della sicurezza perimetrale. Codice autorizzazione Livello 4. Mia moglie è già dentro. Devo passare.»
 
-«D'accordo,» mormorò. «Me ne vado.»
+Il soldato guardò il foglio. Poi accese la torcia tattica e gliela puntò in faccia. L’immagine diventò bianca.
 
-Spostò la mano sulla console centrale. Inserì la retromarcia. Il SUV emise un segnale acustico e indietreggiò lentamente di cinque, dieci metri, allontanandosi dal blocco. Il soldato abbassò l'arma, soddisfatto, e si voltò per tornare alla sua postazione.
+«Il cartaceo non ha validità sotto Direttiva di Contenimento», rispose. «Protocollo Zero Trust. Sollevi il polso e mostri il bracciale biometrico. Se il sensore dà luce verde, la faccio passare.»
 
-Vince chiuse gli occhi per una frazione di secondo. «Ti amo,» sussurrò, a nessuno.
+«Zero Trust», ripeté piano Vince. Gli uscì una mezza risata, che finì in tosse. «Non… non ce l’ho. L’ho lasciato in ufficio. Ma io sono l’Architetto. Ho i codici di bypass…»
 
-Sgranò gli occhi, afferrò il volante con entrambe le mani e inserì la marcia avanti.
+«Nessun bracciale, nessun accesso. È il protocollo.»
 
-Schiacciò il pedale a tavoletta. Il pesante SUV nero scattò in avanti coprendo la distanza in un istante. Non ci fu tempo per mirare. Non ci fu tempo per sparare.
+Il soldato indietreggiò di un passo e rialzò l’arma.
 
-L'impatto fu un boato assordante. L'auto centrò in pieno lo spigolo del blocco di cemento armato, sollevando il muso. L'energia cinetica era spaventosa: il posteriore del SUV si alzò da terra, scaraventando la vettura in un ribaltamento feroce. Le lamiere stridettero sull'asfalto sprizzando scintille, il parabrezza si disintegrò in una nuvola di diamanti affilati.
+\[ORARIO LOCALE: 17:56\]
 
-La violenza del testacoda strappò le portiere dai cardini. Vince fu sbalzato fuori dall'abitacolo come una bambola rotta, schiantandosi contro il ruvido asfalto della carreggiata oltre il blocco. L'urto scaraventò gli occhiali RA dal suo viso. La montatura volò per diversi metri, atterrando di piatto sulla strada e scivolando fino a fermarsi.
+Mancavano quattro minuti alla sigillatura dell’Arca. Era a un chilometro.
 
-L'icona rossa continuò a lampeggiare impassibile. La lente destra, seppur incrinata, riprese tutto.
+«La prego.» Vince sputò altro sangue. «Mancano quattro minuti. Controlli il mio ID facciale sul server…»
 
-Dalla prospettiva rasoterra dell'obiettivo, l'inquadratura era fissa e perfetta. In primo piano, a due metri di distanza, c'era Vince. Giaceva su un fianco, immobile, voltato di schiena rispetto all'obiettivo. Il suo braccio destro, inerte, indicava la strada vuota verso l'Arca. Sullo sfondo, il varco era aperto.
+«Faccia inversione, signore! Liberi l’area o apro il fuoco!»
 
-La folla disperata vide la breccia e si riversò in avanti come un'onda nera. Centinaia di gambe frenetiche attraversarono l'inquadratura correndo alla cieca verso la salvezza. Superarono i rottami fumanti, passarono accanto al corpo dell'Architetto e lo ignorarono completamente. Nessuno si fermò. Nessuno rallentò. L'uomo che aveva progettato il loro rifugio era già stato inghiottito dall'oblio.
+Vince rimase immobile. Guardò il soldato. Poi guardò oltre la barricata, la strada vuota.
 
-Mentre l'umanità scorreva via, una pozza scura iniziò ad allargarsi da sotto il corpo di Vince. Il sangue scivolava sull'asfalto, denso e scuro. Si faceva strada tra i detriti e la polvere, strisciando lento e inesorabile proprio verso l'obiettivo degli occhiali.
+Mira era là in fondo.
 
-L'inquadratura rimase fissa sul corpo di schiena, con in fondo, minuscola, la Citi Car rossa di Mira parcheggiata accanto al pozzo; sul frastuono sordo della folla in fuga, e su quell'onda scarlatta che si avvicinava silenziosa. Millimetro dopo millimetro. Finché il sangue non raggiunse la montatura.
+Abbassò la testa e annuì, due volte.
 
-Il liquido scuro bagnò il vetro, coprendo l'immagine di Vince e della folla sotto uno spesso velo rosso.
+«D’accordo», mormorò. «Me ne vado.»
 
-L'HUD lampeggiò per l'ultima volta. \[ERRORE OTTICO. CHIUSURA LOG\] \[CLOUD SYNC\]
+Inserì la retromarcia. Il SUV emise un segnale acustico e indietreggiò piano. Cinque metri, dieci. Il soldato abbassò l’arma e si voltò per tornare alla sua postazione.
+
+Vince chiuse gli occhi.
+
+«Ti amo», sussurrò, a nessuno.
+
+Afferrò il volante con tutte e due le mani. Inserì la marcia avanti e schiacciò il pedale a tavoletta.
+
+Il SUV coprì la distanza in un istante. Nessuno fece in tempo a mirare. Nessuno fece in tempo a sparare.
+
+L’auto prese in pieno lo spigolo del blocco di cemento. Il muso si sollevò. Il posteriore si staccò da terra e la vettura si ribaltò. Le lamiere stridettero sull’asfalto, in una scia di scintille. Il parabrezza si disintegrò.
+
+Le portiere saltarono dai cardini. Vince fu sbalzato fuori e finì sulla carreggiata, oltre il blocco.
+
+Gli occhiali gli volarono via dal viso. L’immagine girò su sé stessa, cielo, asfalto, cielo. Atterrarono di piatto e scivolarono per qualche metro, finché non si fermarono.
+
+L’icona rossa continuava a lampeggiare. La lente destra era incrinata, ma riprendeva.
+
+Adesso l’inquadratura era fissa, rasoterra.
+
+In primo piano, a due metri, c’era Vince. Giaceva su un fianco, di schiena, immobile. Il braccio destro era steso in avanti, verso la strada vuota e l’Arca. Alle spalle dell’obiettivo, il varco era aperto.
+
+La folla vide la breccia.
+
+Si riversò in avanti come un’onda nera. Centinaia di gambe attraversarono l’inquadratura, di corsa. Superarono i rottami fumanti e passarono accanto al corpo dell’Architetto.
+
+Nessuno si fermò.
+
+Nessuno rallentò.
+
+In fondo alla strada, minuscola, c’era la Citi Car rossa di Mira. Era ancora parcheggiata accanto al pozzo.
+
+Da sotto il corpo di Vince cominciò ad allargarsi una pozza scura. Si fece strada tra i detriti e la polvere. Veniva piano verso l’obiettivo, un millimetro dopo l’altro.
+
+Raggiunse la montatura. Salì sul vetro.
+
+Coprì l’auto rossa, la folla, la schiena di Vince. Rimase solo un velo rosso, e il rumore dei passi.
+
+\[ERRORE OTTICO. CHIUSURA LOG\] \[CLOUD SYNC\]
 
 **\[VERSATO AL FONDO: HON-Σ12-017\]**
