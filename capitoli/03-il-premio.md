@@ -115,7 +115,7 @@ Vince guardò i bracciali. Il metallo brunito prendeva appena la luce. Avevano q
 
 Sterling alzò una mano, piano. Sul bavero la spilla mandò un lampo.
 
-«Non si preoccupi per questo, Vince. Lo sappiamo.»
+«Non preoccuparti per questo, Vince. Lo sappiamo.»
 
 Lo avevano detto solo ai genitori. Ma quello era il governo: sapeva anche che cosa aveva mangiato a colazione. Vince non se ne stupì.
 
@@ -127,7 +127,7 @@ Una pausa.
 
 Inclinò appena la testa.
 
-«Suo figlio nascerà in un ambiente sterile, Vince. Lontano dal particolato. Lontano dalla paura.»
+«Tuo figlio nascerà in un ambiente sterile, Vince. Lontano dal particolato. Lontano dalla paura.»
 
 Vince annuì. Il nodo alla gola non si sciolse. Era un sollievo, e lo era davvero. Ma Sterling descriveva il loro futuro con troppa precisione, come una cosa decisa molto prima che lui entrasse.
 
@@ -165,11 +165,11 @@ Non sembravano lasciapassare. Sembravano fatti per restare.
 
 Ringraziò Sterling con parole che gli uscirono confuse. Tornò lungo il corridoio fino al suo cubicolo, con la busta e i bracciali stretti addosso, come se qualcuno potesse ripensarci e venire a riprenderli.
 
-Davanti alla scrivania aprì le mani. I due bracciali erano lì, pesanti, freddi. Il metallo brunito si beveva la luce dell’ufficio.
+Davanti alla scrivania aprì le mani. I due bracciali erano lì, pesanti, freddi. Il metallo brunito era opaco sotto i neon.
 
 Erano veri. Era la fine dell’incubo.
 
-Fece per rimetterli nella busta. Una sirena acuta tagliò il silenzio del settore. I neon scattarono sul rosso d’emergenza e presero a pulsare con lei.
+Fece per metterli nella tasca della giacca. Una sirena acuta tagliò il silenzio del settore. I neon scattarono sul rosso d’emergenza e presero a pulsare con lei.
 
 Sul monitor, a caratteri cubitali: *ALLARME BIOMETRICO - SETTORE C. Rilevata anomalia termica dipendente. Livello rischio: Alto. Chiusura stagna e quarantena in 60 secondi.*
 
@@ -189,7 +189,7 @@ Il server sputò fuori il Lum-Dat con un clic metallico. Vince lo prese al volo,
 
 Uscì a passi veloci. Non si guardò indietro.
 
-Il ritorno a Bedford passò in fretta, come in una nebbia. Ai posti di blocco sanitari Vince era calmo, di una calma nuova. La sinistra sul volante. Ogni tanto la destra scivolava verso la borsa sul sedile accanto, a toccare il premio.
+Il ritorno a Bedford passò in fretta, come in una nebbia. Ai posti di blocco sanitari Vince era calmo, di una calma nuova. La sinistra sul volante. Ogni tanto la destra scivolava verso la giacca sul sedile accanto, a toccare il premio.
 
 Ogni volta, lo stesso pensiero.
 

@@ -99,7 +99,7 @@ Non era possibile determinare se sapesse di essere osservata.
 
 La chiamata arrivò mentre la sequenza stava ancora scorrendo. Un avviso di priorità: ASSISTENZA TECNICA. Chiusi l’interfaccia.
 
-Segnalazioni di questo tipo erano frequenti durante il monitoraggio. La procedura era semplice. Raggiungere il punto di interazione. Mantenere un tono neutro. Attenersi alle formulazioni del manuale.
+Il manuale dava per frequenti segnalazioni di questo tipo. La procedura era semplice. Raggiungere il punto di interazione. Mantenere un tono neutro. Attenersi alle formulazioni del manuale.
 
 Attraversai il corridoio e ripassai sul terminale le frasi standard. Erano poche, senza varianti. Non doveva essere possibile commettere errori rilevanti.
 

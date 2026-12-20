@@ -49,7 +49,7 @@ Chiuse gli occhi. Per un attimo il viso, sullo schermo, si distese, come davanti
 
 «Non c’è niente che non rifarei per te. Ti amo, Mira. Vi amo entrambi. Più di ogni altra cosa.»
 
-Riaprì gli occhi e guardò dritto nell’obiettivo. L’ultimo sguardo di Vince Marlow che il mondo avrebbe mai registrato.
+Riaprì gli occhi e guardò dritto nell’obiettivo. L’ultimo sguardo che Mira avrebbe ricevuto da lui.
 
 «Ora vai. Entra in quell’Arca e non voltarti indietro. Fine trasmissione.»
 
@@ -67,7 +67,7 @@ Guardò fuori. Le auto ferme. I lampeggianti. I soldati che presidiavano l’inc
 
 Stavano cercando tutti un riparo. Lui era chiuso in una scatola di metallo ed ecopelle, con la febbre e un documento inutile in tasca.
 
-Un colpo di tosse lo piegò in due. Sul volante finirono dei grumi scuri.
+La tosse gli buttò la fronte contro il volante. Ci rimasero dei grumi scuri.
 
 Quando si rialzò, il viso riflesso nel parabrezza era un altro. Aveva i denti scoperti. Del burocrate educato non era rimasto niente.
 

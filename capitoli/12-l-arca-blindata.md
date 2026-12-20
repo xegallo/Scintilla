@@ -7,7 +7,7 @@
 
 «Mira…»
 
-La voce di Vince raschiò contro il microfono a conduzione ossea degli occhiali. Un colpo di tosse lo piegò. Si appoggiò al cofano di un SUV abbandonato.
+La voce di Vince raschiò contro il microfono a conduzione ossea degli occhiali. La tosse lo costrinse ad appoggiarsi al cofano di un SUV abbandonato.
 
 «Mira, amore mio. Sono arrivato. Ho dovuto lasciare l’auto a qualche isolato. È… è un cimitero di lamiere qui fuori. Ma ci sono. Respira, Mira. Io respiro.»
 

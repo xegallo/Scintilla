@@ -77,7 +77,7 @@ Quando alzò lo sguardo, non era più sola.
 
 A pochi passi da lei c’era un uomo. Non era Vince.
 
-Lo vide prima come un dettaglio fuori posto nel campo visivo, poi come una persona. Alto, in una tuta grigio chiaro che si beveva la luce lattiginosa della stanza. Il viso sereno e difficile da leggere, come se ogni emozione fosse stata smussata prima di arrivare in superficie.
+Lo vide prima come un dettaglio fuori posto nel campo visivo, poi come una persona. Alto, in una tuta grigio chiaro, senza una piega. Il viso sereno e difficile da leggere, come se ogni emozione fosse stata smussata prima di arrivare in superficie.
 
 L’uomo non si mosse subito.
 

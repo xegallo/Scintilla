@@ -45,7 +45,7 @@ Sterling non lesse il curriculum. Non sapeva che cosa facesse quell’uomo. Copi
 
 Richiuse l’astuccio di velluto con un clic.
 
-«Ecco fatto», mormorò. Cercava di ritrovare il tono di sempre. «Ora il buco è coperto. Nessuno cercherà Vance, se il suo posto è occupato da un eroe del lavoro.»
+«Ecco fatto», mormorò. Cercava di ritrovare il tono di sempre. «Ora il buco è coperto. Nessuno cercherà la famiglia di Vance, se i loro posti sono occupati da un eroe del lavoro.»
 
 Sul terminale comparve la notifica: RIASSEGNAZIONE OPERATIVA – DESTINATARIO: V. MARLOW.
 
