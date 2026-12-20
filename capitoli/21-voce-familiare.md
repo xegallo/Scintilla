@@ -1,60 +1,110 @@
 <etichetta>Capitolo 21</etichetta>
 # Voce familiare
 
-Luce bianca, uniforme. Il mio turno di classificazione era terminato da oltre venti minuti, ma ero ancora lì, immobile davanti al terminale.
+Luce bianca, uniforme. Il mio turno di classificazione era terminato da oltre venti minuti. Ero ancora lì, davanti al terminale.
 
-Sullo schermo, la finestra del log di sorveglianza dell'alloggio L-022 era rimasta aperta. Sull'angolo in alto a destra lampeggiava una stringa incompleta: 015·05 – stato: stabile
+Sullo schermo era rimasto aperto il log di sorveglianza dell’alloggio L-022. Nell’angolo in alto a destra lampeggiava una stringa incompleta.
 
-Non riuscivo a chiudere il file. L’immagine in riproduzione mostrava un addetto del Pre-Sigillo — il tecnico operativo dell’antica ARK\_L-022, divisa grigia, terminale stretto al petto — che dalla sala di controllo seguiva sui monitor la procedura automatica di criogenizzazione dell’ospite chiamata Mira. Non mi aspettavo tutto questo, quando avevo ricevuto quella busta di carta.
+\[015·05 – STATO: STABILE\]
 
-Nel video, l'antico tecnico si allontanò dai monitor e l'inquadratura tornò sulla donna. Il suo respiro rallentava. La brina saliva lungo il vetro della capsula. Poi, il silenzio. Il suo volto era diventato pallido, una singola secrezione salina congelata sulla guancia. Conoscevo la procedura di stasi, avevo catalogato decine di moduli simili. Eppure — in quel caso specifico — qualcosa non tornava. Forse la posizione delle mani. Forse il modo in cui il vetro scuro della capsula, attraverso lo schermo, sembrava riflettere me.
+Non riuscivo a chiudere il file.
 
-Il terminale emise un lieve ronzio. La sala intorno a me era muta, scandita solo dal respiro regolato dei condotti d'aria e dal fruscio invisibile dei dati nei cavi a parete. Il tempo, qui, non passava. Si riavviava, ciclo dopo ciclo.
+L’immagine mostrava un addetto del Pre-Sigillo, il tecnico operativo dell’antica ARK\_L-022. Divisa grigia, terminale stretto al petto. Dalla sala di controllo seguiva sui monitor la criogenizzazione dell’ospite chiamata Mira. La procedura era automatica. Lui guardava e basta.
 
-Una frequenza vocale mi raggiunse alle spalle. Limpida, priva di spigoli. «Ka-Vin, vieni alla mensa?»
+Non mi aspettavo tutto questo, quando avevo ricevuto quella busta di carta.
 
-Mi voltai. Mi-Ran mi aspettava sulla soglia della Cella di Decrittazione. Camminava con il suo solito passo calmo, il baricentro leggermente inclinato in avanti per via del ventre gonfio. Stava gestando una nuova unità biologica.
+Nel video il tecnico si allontanò dai monitor e l’inquadratura tornò sulla donna. Il respiro rallentava. La brina saliva lungo il vetro della capsula. Poi, il silenzio.
 
-La osservai. Aveva l’aspetto di chi non sperimenta mai variazioni termiche o sbalzi di pressione. I capelli erano di una tonalità ramata, sciolti sulle spalle: l’unica cosa in lei che non sembrava regolata. Le spalle dritte. Il viso chiaro, tirato, quasi trasparente sotto i neon. Non portava ornamenti. Non mostrava alcun segno di usura cellulare, né privazione di sonno. Sembrava forgiata con un polimero diverso rispetto al materiale caotico di cui erano fatti gli antichi. Non sembrava stanca. Ma, all'improvviso, pensai che non sembrasse nemmeno viva.
+Il volto era diventato pallido. Sulla guancia c’era una sola secrezione salina, congelata.
 
-Un nodo irrazionale mi strinse lo stomaco. C’era qualcosa, in quell'immobilità perfetta, che riconobbi con una violenza improvvisa. Un modo impercettibile di inclinare la testa. La luce fredda che scivolava sui suoi capelli, accendendo gli stessi identici riflessi.
+Conoscevo la procedura di stasi. Avevo catalogato decine di moduli simili. Eppure in quello qualcosa non tornava. Forse la posizione delle mani. Forse il modo in cui il vetro della capsula, attraverso lo schermo, sembrava riflettere me.
 
-Mi-Ran accennò un sorriso millimetrico, come se avesse registrato il mio picco cardiaco. «Vieni?» ripeté, facendo un passo all'interno della stanza.
+Il terminale emise un lieve ronzio. Intorno c’erano solo il respiro regolato dei condotti d’aria e il fruscio dei dati nei cavi a parete. Il tempo, qui, non passava. Si riavviava, ciclo dopo ciclo.
 
-Quando mi passò accanto, l’aria si mosse e mi portò un odore. Terroso, dolciastro. Il registro ambientale della Cella non segnalava nessuna erogazione. Lo respirai di nuovo e, ancora una volta, mi parve gradevole.
+Una voce mi raggiunse alle spalle. Limpida, priva di spigoli.
 
-Mi spostai di lato, rivelando lo schermo del terminale alle mie spalle. L'immagine della capsula congelata illuminò la penombra. Mi-Ran si fermò. Il suo sguardo fu catturato dal display. Fece un altro passo avanti, sollevando una mano fino a sfiorare la superficie del monitor.
+«Ka-Vin, vieni alla mensa?»
 
-Il vetro dello schermo rifletté il suo viso, sovrapponendolo in trasparenza a quello della donna ibernata nei secoli passati. La linea del mento era la stessa. La curva della bocca, identica. Solo gli occhi erano diversi: quelli della donna nel ghiaccio erano chiusi e segnati dalla disperazione; quelli di Mi-Ran erano aperti, limpidi, svuotati di qualsiasi emozione non processata dai protocolli dell'Arca.
+Mi voltai. Mi-Ran aspettava sulla soglia della Cella di Decrittazione. Teneva il baricentro un po’ in avanti, per via del ventre gonfio. Stava gestando una nuova unità biologica.
 
-«Le… somiglio,» sussurrò Mi-Ran, con un tono che registrava un vago stupore statistico, nulla di più.
+La osservai.
 
-Trattenni il respiro. Per un istante, nel riflesso del vetro, le due figure si fusero in un unico organismo spaziotemporale. Una viva, l’altra sospesa. Sembravano respirare allo stesso ritmo. L'Architetto aveva chiuso sua moglie in una gabbia per salvarla. E quella donna aveva profetizzato il futuro del bambino che portava in grembo. *Sarete perfetti, e sarete in catene*.
+Aveva l’aspetto di chi non ha mai avuto freddo. Il viso chiaro, tirato, quasi trasparente sotto i neon. Le spalle dritte. Nessun ornamento, nessun segno di usura, nessuna privazione di sonno. I capelli erano di una tonalità ramata, sciolti sulle spalle. Erano l’unica cosa in lei che non sembrasse regolata.
 
-Mi-Ran era la risposta a quella profezia. Era il risultato di innumerevoli cicli di riproduzione controllata, di genetica epurata dal caos. Era l'esatta copia di Mira, ma a cui era stata asportata l'anima.
+Non sembrava stanca. All’improvviso pensai che non sembrava nemmeno viva.
 
-Mi-Ran abbassò la mano e si voltò verso di me, osservando le pareti lisce e asettiche della mia Cella. «È bello qui,» disse, con voce serena. «Tutto è così… pulito.»
+Mi si strinse lo stomaco. C’era qualcosa, in quell’immobilità, che riconoscevo. Un modo appena percettibile di inclinare la testa. La luce fredda che le scivolava sui capelli e accendeva gli stessi riflessi.
 
-Quella parola mi trafisse come un frammento affilato. L'avevo appena letta nei log della sua antenata. *Un mondo insopportabilmente liscio.* Mira aveva odiato quella pulizia, vi aveva riconosciuto la fine della libertà. Ma qui, adesso, sulle labbra della sua discendente, la stessa parola suonava come una lode. Un ringraziamento al sistema.
+Mi-Ran accennò un sorriso millimetrico, come se avesse registrato il mio picco cardiaco.
 
-Non trovai alcuna stringa verbale per risponderle. Mi-Ran abbassò lo sguardo, poi aggiunse: «Vieni? I cicli di distribuzione dei nutrienti terminano a breve.»
+«Vieni?» ripeté, e fece un passo dentro la stanza.
 
-L'assecondai in silenzio. Nel corridoio, la luce artificiale si piegava in curve identiche a quelle che avevo appena visto nel video. Ogni nostro passo produceva un’eco breve, calibrata, familiare.
+Quando mi passò accanto, l’aria si mosse e mi portò un odore. Terroso, dolciastro. Il registro ambientale della Cella non segnalava nessuna erogazione.
 
-Nel punto in cui il passaggio si stringeva, Mi-Ran posò la mano sulla parete per bilanciare il peso. Fu lo stesso identico gesto della donna nel reperto. La stessa flessione del polso. Ma la pelle di Mi-Ran, sotto la luce fredda, parve traslucida. Attraversata da un riflesso inorganico, come se fosse fatta di ghiaccio destinato a non sciogliersi mai.
+Lo respirai di nuovo. Ancora una volta, mi parve gradevole.
 
-Rallentai il passo, restando indietro. Non sapevo se stavo guardando una donna... o il ritorno ciclico e spietato di un’idea.
+Mi spostai di lato. Dietro di me, lo schermo rimase scoperto.
 
-Alle mie spalle, le porte della Cella si sigillarono con un sibilo. Ero di nuovo solo. Mi-Ran si stava incamminando verso la mensa, verso la vita programmata e infallibile dell'Arca. Il mondo, silenziosamente, stava ricominciando da capo.
+Mi-Ran vide la capsula e si fermò. Poi fece un altro passo. Sollevò una mano, fino a sfiorare la superficie del monitor.
 
-Ma io no.
+Il vetro rifletté il suo viso e lo sovrappose a quello della donna ibernata. La linea del mento era la stessa. La curva della bocca, identica. Solo gli occhi erano diversi. Quelli della donna nel ghiaccio erano chiusi. Quelli di Mi-Ran erano aperti, limpidi, e non c’era dentro niente.
 
-Mi voltai e tornai sui miei passi, riavvicinandomi al terminale immerso nel buio. Sfiorai il pannello di controllo, riattivando lo schermo al minimo della luminosità. Le mie dita volarono sulla console logica. Non usai i protocolli standard. Inserii una sequenza di codici obsoleti, aprendo una partizione fantasma, un minuscolo settore cieco nei server di cui solo un Custode del Fondo poteva conoscere l'esistenza.
+«Le… somiglio», sussurrò Mi-Ran.
 
-Selezionai i reperti. Il sangue dell'Architetto sul cemento. La lacrima della sua donna nel ghiaccio. Tutto il caos e l'imperfezione che la Signora voleva seppellire per sempre.
+Nella voce c’era un vago stupore statistico. Nulla di più.
 
-Avviai la copia del nastro HON-Σ12-017 sull’unità DV-04, verso un supporto ausiliario. Il resto — il volto dell’Architetto, la lacrima, la voce della donna — lo deviai nella partizione fantasma, dove nessun registro l’avrebbe seguito.
+Trattenni il respiro. Nel riflesso, per un istante, i volti furono uno solo. Sembravano respirare allo stesso ritmo.
 
-\[DV-04: SCRITTURA SU SUPPORTO AUSILIARIO COMPLETATA\] \[PARTIZIONE FANTASMA: FILE OCCULTATO\]
+L’Architetto aveva chiuso sua moglie in una gabbia per salvarla. E lei, da quella gabbia, aveva detto al bambino che portava in grembo che cosa sarebbe diventato.
 
-Spensi definitivamente lo schermo. L'oscurità inghiottì di nuovo la stanza. Per la prima volta dalla mia decantazione, avevo infranto la Dottrina. Avevo rubato il passato.
+*Sarete perfetti. E sarete in catene.*
+
+Dopo quel bambino c’erano stati innumerevoli cicli di riproduzione controllata, di genetica epurata dal caos. E adesso c’era Mi-Ran, con una mano sul vetro.
+
+Abbassò la mano. Guardò le pareti della mia Cella.
+
+«È bello qui», disse, con voce serena. «Tutto è così… pulito.»
+
+Conoscevo quella parola. L’avevo trovata nel diario della sua antenata.
+
+*Le stanze sono troppo pulite. Le pareti troppo lisce.*
+
+Settimane dopo, Mira aveva passato un dito su una crepa e l’aveva detto meglio. Un mondo insopportabilmente liscio.
+
+Mi-Ran lo diceva come si ringrazia.
+
+Cercai una stringa verbale per risponderle. Non ne trovai.
+
+«Vieni?» disse lei. «I cicli di distribuzione dei nutrienti terminano a breve.»
+
+La seguii in silenzio.
+
+Nel corridoio la luce si piegava nelle stesse curve che avevo visto nel video. Ogni passo produceva un’eco breve, calibrata.
+
+Nel punto in cui il passaggio si stringeva, Mi-Ran posò una mano sulla parete per bilanciare il peso. La tenne lì un momento.
+
+Era il gesto della donna nel reperto. La stessa flessione del polso. Ma sotto la luce fredda la pelle di Mi-Ran parve traslucida, come un ghiaccio che non si sarebbe mai sciolto.
+
+Rallentai. Lei proseguì verso la mensa con il suo passo calmo, senza voltarsi. Non sapevo se stavo guardando una donna o il ritorno di un’idea.
+
+Il suono dei suoi passi si allontanò. Tutto, in silenzio, stava ricominciando da capo.
+
+Io no.
+
+Tornai indietro. Le porte della Cella si sigillarono alle mie spalle con un sibilo. Ero di nuovo solo. Le luci si erano abbassate.
+
+Riattivai lo schermo al minimo della luminosità. Non usai i protocolli standard. Inserii una sequenza di codici obsoleti e aprii una partizione fantasma, un minuscolo settore cieco nei server. Solo un Custode del Fondo poteva sapere che esisteva.
+
+Selezionai i reperti. Il sangue dell’Architetto sul cemento. La lacrima della sua donna nel ghiaccio. Tutto quello che la Signora voleva seppellire per sempre.
+
+Avviai la copia del nastro HON-Σ12-017 sull’unità DV-04, verso un supporto ausiliario. Il resto lo deviai nella partizione fantasma, dove nessun registro l’avrebbe seguito. Il volto dell’Architetto, la lacrima, la voce della donna.
+
+\[DV-04: SCRITTURA SU SUPPORTO AUSILIARIO COMPLETATA\]
+
+\[PARTIZIONE FANTASMA: FILE OCCULTATO\]
+
+Spensi lo schermo. La stanza tornò buia.
+
+Per la prima volta dalla mia decantazione, avevo infranto la Dottrina.
+
+Avevo rubato il passato.
