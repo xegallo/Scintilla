@@ -26,7 +26,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | Cap. | Indizio | Prima lettura | Seconda lettura | Stato |
 | --- | --- | --- | --- | --- |
 | 1 | «Registrai un picco anomalo di battiti», «recettori della mia pelle» | tecnico freddo e disciplinato | lessico clinico di Ka-Vin, l'unico che ha un corpo che sente | nel testo |
-| 1 | la busta «quasi anacronistica», contro «le nostre abituali comunicazioni digitali» | la carta è rara in un mondo digitale | la carta è un reperto dell'Era Antica per un uomo della Luce | nel testo |
+| 1 | la busta «così anacronistica» (nel cap. 3 resta «quasi»: per Vince la carta è rara, per Ka-Vin è di un altro mondo), contro «le nostre abituali comunicazioni digitali» | la carta è rara in un mondo digitale | la carta è un reperto dell'Era Antica per un uomo della Luce | nel testo |
 | 1 | «prendere in carico i registri di sorveglianza, e poi azzerarli» | il tecnico salva i dati prima della bonifica | l'archivista cataloga i reperti: origine delle segnature `017·xx` | nel testo (v4) |
 | 1 | «La Signora arriverà a breve» | Mira sta per entrare nell'Arca | arriva la supervisore di Ka-Vin | nel testo |
 | 1 | la spilla a L sul bavero di un uomo del vertice | il Collegio del cap. 3, lo stesso di Sterling | il simbolo è sopravvissuto alla catastrofe: secoli dopo, lo stesso potere | nel testo |
