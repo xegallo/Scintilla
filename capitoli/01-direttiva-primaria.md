@@ -11,13 +11,13 @@ Il portello pneumatico scivolò di lato con un sibilo. Per un istante la pressio
 
 L’uomo che entrò non portava la mia uniforme. Portava una giacca scura, di taglio rigoroso, in un tessuto quasi vellutato che si beveva il chiarore della sala. Sul bavero sinistro aveva una spilla dorata a forma di "L". Prese la luce e la restituì in un piccolo lampo. Era l’unica cosa di lui che attirasse l’attenzione.
 
-Riconobbi il simbolo. Il vertice della gerarchia.
+Riconobbi il simbolo. Lo portavano tutti quelli che comandavano, sempre sul bavero sinistro. Ci avevano insegnato a guardare prima la spilla e poi l’uomo. Quasi nessuno arrivava all’uomo.
 
-Registrai un picco anomalo di battiti nel petto. Lo soppressi. Chinai appena il capo e restai in silenzio, come si richiede a un novizio.
+Registrai un picco anomalo di battiti nel petto. Lo soppressi. Abbassai gli occhi e restai in silenzio, come si richiede a un novizio.
 
 L’uomo si fermò a un metro da me. Non salutò. Dalla tasca interna della giacca tirò fuori una busta di carta bianca, spessa, sigillata.
 
-Un oggetto quasi anacronistico.
+Un oggetto così anacronistico.
 
 Ne sentii l’odore secco, di fibra. Una cosa fisica, di quelle che le nostre abituali comunicazioni digitali avevano reso superflue.
 
