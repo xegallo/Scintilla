@@ -29,11 +29,7 @@ Kevin.
 
 Lo ripetei sottovoce. La bocca conosceva già quasi tutto il movimento.
 
-Scossi la testa e chiusi il frammento. Inserii i miei codici per stabilizzare la sessione.
-
-**\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\]**
-
-**\[DATA: CICLO 1.44.20\]**
+Scossi la testa e chiusi il frammento.
 
 Nell’angolo del riproduttore, il contatore del nastro era rimasto fermo dove l’avevo lasciato.
 
@@ -93,13 +89,21 @@ Il respiro mi si fece più corto. Un calcolo nuovo, proibito, prese forma da sol
 
 L’Architetto non si era sacrificato per salvarci. Lo aveva ucciso la sua stessa creatura. Il Protocollo Zero Trust non era un dono divino. Era una macchina ottusa, capace di uccidere chi l’aveva costruita perché gli mancava un oggetto al polso.
 
-E noi avevamo fondato la nostra intera esistenza, per innumerevoli cicli, sulla morte insensata di un uomo. Per un *bobble-head*.
+E noi avevamo fondato la nostra intera esistenza sulla morte insensata di un uomo. Per un *bobble-head*.
 
 Selezionai il pacchetto dati completo. Il verbale ortodosso, il video dell’Architetto, la stasi della donna. Tutto.
 
 <nota>
 **DESTINATARIO:** Alto Supervisore **CLASSE DI PRIORITÀ:** Assoluta.
 </nota>
+
+Mancava la firma. Inserii i miei codici.
+
+**\[UTENTE IDENTIFICATO: KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA\]**
+
+**\[DATA: CICLO 1.44.20\]**
+
+Mossi le labbra, senza voce.
 
 Premetti invio.
 
