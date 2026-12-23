@@ -47,7 +47,7 @@ Un incontro di persona era un’altra cosa. In un’epoca in cui il distanziamen
 
 Gli salì dallo stomaco un acido che con l’aria filtrata non c’entrava niente.
 
-Poteva essere il lasciapassare per lui e per Mira, la porta di un settore protetto. Oppure il licenziamento. In quel mondo non era molto diverso da una condanna a morte, solo detta con educazione.
+Pensò subito al licenziamento. In quel mondo non era molto diverso da una condanna a morte, solo detta con educazione.
 
 Guardò l’angolo dello schermo.
 
