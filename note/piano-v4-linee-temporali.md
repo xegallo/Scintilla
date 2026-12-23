@@ -102,7 +102,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 | 19 | «passarono accanto al corpo dell'Architetto» (maiuscola) | enfasi del narratore | Ka-Vin venera l'uomo che la folla ignora | nel testo |
 | 19 | «SINCRONIZZAZIONE CONTINUA SERVER L-022» | Vince vuole lasciare una traccia | è così che il nastro arriva a Ka-Vin | nel testo |
 
-| 20 | intestazione «KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA – CICLO 1.44.20» e, subito sotto, il contatore fermo `[T: 17:57:51]` | — (capitolo della rivelazione) | prima metà della chiave: i `[T:]` dei capp. 7 e 11 erano tempi di riproduzione; nella v5 il contatore scende col nastro | nel testo (v4) |
+| 20 | intestazione «KA-VIN – CUSTODE NOVIZIO – LABORATORIO DI ANALISI PRIMARIA – CICLO 1.44.20» alla firma del verbale, nell'ultima pagina; prima, da solo, il contatore fermo `[T: 17:57:51]` | — (capitolo della rivelazione) | prima metà della chiave: i `[T:]` dei capp. 7 e 11 erano tempi di riproduzione; nella v5 il contatore scende col nastro | nel testo (v4) |
 | 20 | «Richiesta di Assistenza Diretta. Era la Signora», mentre Mira è nella nicchia numero 2 | — | ribalta capp. 7, 11, 16 e la chiusa del 18 («nessuno avrebbe più richiesto assistenza»): la Signora non era Mira | nel testo (v5) |
 | 20 | `015·00` (Vance nella sala di stasi) e `HON-Σ12-017 · seg. 07` nel reperto | — | le segnature di tutti i capitoli-reperto erano la catalogazione di Ka-Vin | nel testo (v4) |
 
@@ -114,7 +114,7 @@ Gli indizi in piena vista, capitolo per capitolo. Si aggiorna a ogni capitolo ri
 
 **Cap. 21, esito dei test:** coerenza sì (`015·05`; criogenia automatica, il tecnico la segue dai monitor; Mi-Ran con la maiuscola; «discendente»; Custode del Fondo; «la Signora»; copia su DV-04 come nel Verbale; turno scaduto da venti minuti = Fi-Lok); la chiave si chiude senza che il narratore la spieghi.
 
-**Cap. 20, esito dei test:** coerenza sì (data 1.44.20, titolo canonico, «il giorno prima», fonte del volto di Vance, voce di Vance distinta da quella di Mi-Ran, reperto = timbro del cap. 19, «dizionario dell'Era Antica»; tagliato «Noi eravamo i figli del buio…»; verbale al presente); rivelazione in tre colpi mostrati: nome, contatore, Signora.
+**Cap. 20, esito dei test:** coerenza sì (data 1.44.20, titolo canonico, «il giorno prima», fonte del volto di Vance, voce di Vance distinta da quella di Mi-Ran, reperto = timbro del cap. 19, «dizionario dell'Era Antica»; tagliato «Noi eravamo i figli del buio…»; verbale al presente); rivelazione in tre colpi mostrati, nell'ordine della v5: contatore, nome e ciclo (alla firma), Signora; «Kevin» resta nel primo terzo, senza risposta.
 
 **Cap. 19, esito dei test:** coerenza sì (intestazione `017·07` 17:51–17:58; Citi Car lontana accanto al pozzo, Vince oltre il blocco; bracciale brunito; titolo «Lead Architect»; ironia sulla regola ridotta alla risata su «Zero Trust»); occhio esterno sì per il lettore comune; cartoline: quattro.
 
